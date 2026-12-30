@@ -39,3 +39,58 @@ main{max-width:760px;margin:auto;padding:20px 18px 36px;min-height:60vh}main:foc
 }
 .is-telegram body{padding-left:var(--tg-left);padding-right:var(--tg-right)}
 .is-telegram .header{padding-top:var(--tg-top)}
+
+/* Text resize/reflow: preserve the 16px layout at 100%, and let large text
+   wrap instead of imposing an intrinsic width wider than the screen. */
+body{font-size:1rem;overflow-wrap:anywhere}
+main,.header-inner,.footer{min-width:0;max-width:min(760px,100%)}
+.page,.card,.question-card,.study-head,.feedback,.result-review,
+.result-list,.mode-set,.mode-choices,.actions,.subj,.stats,.reasons{min-width:0;max-width:100%}
+.page,.question-card,.feedback,.result-review,.result-list,.reasons,.actions,.subj,.mode-choices{
+  grid-template-columns:minmax(0,1fr)
+}
+.header-inner,.section-heading,.study-meta,.mode-card-top,.actions-bottom,.review-tabs{
+  flex-wrap:wrap
+}
+.brand,.brand>span:not(.brand-mark),.head-progress,.head-progress>span:not(.head-dot),
+.section-heading>*,.study-meta>*,.mode-card-top>*,.option-text,.choice-tag,.feedback-banner>div,
+.action-copy>*,.subject-card>span,.reason>div,.blueprint-list div>span{
+  min-width:0;max-width:100%;overflow-wrap:anywhere
+}
+.brand-mark{flex:none;font-size:32px}
+.brand-mark span{font-size:29px}
+.head-dot{flex:none}
+.head-progress,.mode-pill,.choice-tag{white-space:normal}
+.hero h1{overflow-wrap:anywhere;hyphens:auto}
+.primary,.secondary,.quiet,.filter-chip,.bookmark,.mode-start,.nav-number{
+  min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere
+}
+.stats{grid-template-columns:repeat(auto-fit,minmax(min(100%,5.5rem),1fr))}
+.subject-card{grid-template-columns:minmax(0,1fr) auto}
+.action-icon{font-size:18.4px;line-height:1}
+.options{grid-template-columns:minmax(0,1fr)}
+.option{flex-wrap:wrap}
+.option-text{flex:1 1 min(8rem,55%)}
+.choice-tag{margin-left:auto}
+.letter{width:max(32px,1.9rem);height:max(32px,1.9rem);line-height:1}
+.reason{grid-template-columns:max(31px,1.85rem) minmax(0,1fr)}
+.reason-letter{width:max(28px,1.65rem);height:max(28px,1.65rem);line-height:1}
+.navigator{grid-template-columns:repeat(auto-fit,minmax(min(100%,max(42px,2.6rem)),1fr))}
+.review-tabs button{flex:1 1 min(8em,100%)}
+.blueprint-list div{flex-wrap:wrap}
+.filter-chip{flex-wrap:wrap}
+.filter-count{flex:none}
+@media(min-width:600px){
+  .actions,.subj,.mode-choices{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+/* Keep long navigation labels intact when text is enlarged: at narrow widths
+   the controls stack instead of squeezing a word into one-letter lines. */
+.actions-bottom > .secondary,
+.actions-bottom > .quiet,
+.correction-nav > .secondary {
+  flex: 1 1 min(100%, 6rem);
+}
+.actions-bottom > .primary,
+.correction-nav > .primary {
+  flex: 1 1 min(100%, 9rem);
+}
