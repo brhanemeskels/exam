@@ -22,7 +22,7 @@ Store provenance, license/permission, topic, stable question and option IDs, ver
 
 ## Hosting
 
-The public static app is in `docs/`. In GitHub repository Settings → Pages, choose Deploy from a branch, `main`, and `/docs`. The site will use the project-specific HTTPS address. No build command, server, database, or Telegram bot token is needed. To preview locally, run `python -m http.server 8000 --directory docs`.
+The public static app is in `docs/`. Cloudflare Workers Static Assets (Free) is connected to the GitHub `main` branch and deploys the directory using `npx wrangler deploy --assets=./docs --name=kid-exam --compatibility-date=2026-12-30`. There is no separate build command, backend, database, or Telegram bot token. GitHub Pages is an optional alternative. To preview locally, run `python -m http.server 8000 --directory docs`.
 
 ## Local verification
 Run `node tests/regression.cjs` (no dependencies or network needed). This harness checks quiz state, mode selection, deferred scoring, question filters and navigation, bookmark/progress persistence, and compatibility with the original saved session format. It uses a minimal DOM shim; separately verify layout, accessibility, touch, service worker and browser behavior in a real browser.
@@ -43,7 +43,7 @@ Owner setup (after authorizing a student-accessible HTTPS deployment):
 3. For a prominent Launch app button and shareable direct link, configure the bot's **Main Mini App** in Bot Settings / Configure Mini App and supply that same HTTPS URL. A configured Main Mini App can be opened as `https://t.me/<botusername>?startapp`; replace the placeholder with the actual bot username. BotFather menu wording may vary with Telegram client updates.
 4. Open the bot from another authorized Telegram account on mobile and check that Kid opens, the in-page and native Back controls work, answers stay hidden in Test mode, and progress resumes locally after closing and reopening.
 
-No BotFather configuration, bot registration, public sharing or deployed access change is performed by this code. The GitHub Pages deployment provides the public HTTPS student-accessible URL. Core learning works without Bot API calls, a bot token, or a server-side authentication service. A public bot chat that sends custom replies to commands would require additional bot hosting, which this integration does not implement.
+No BotFather configuration, bot registration, public sharing or deployed access change is performed by this code. The selected static host provides the public HTTPS student-accessible URL. Core learning works without Bot API calls, a bot token, or a server-side authentication service. A public bot chat that sends custom replies to commands would require additional bot hosting, which this integration does not implement.
 
 Reference: [Telegram Mini Apps official documentation](https://core.telegram.org/bots/webapps#launching-mini-apps-from-the-menu-button). Test locally with `node tests/telegram.cjs`; the simulation checks the SDK load gate, browser fallback, native Back, privacy and progress. Actual Telegram clients and BotFather launch still require live end-to-end testing.
 
@@ -75,7 +75,7 @@ The original 500 records remained unchanged in the V7 release. Browser smoke tes
 empty-state behavior, a one-question deferred Test with a confidence flag, reload/resume, a
 due review, per-course results and progress, local backup download and canceled import,
 and normal 320px plus 390px/200% text layout. These tests are not a complete accessibility
-audit or validation of official exam alignment. Test real GitHub Pages/Telegram deployment,
+audit or validation of official exam alignment. Test the real hosted site and Telegram launch,
 actual offline behavior and a confirmed restore on a disposable device before a wider rollout.
 
 ## V8 question-bank expansion
@@ -83,3 +83,7 @@ actual offline behavior and a confirmed restore on a disposable device before a 
 300 new original questions across the same 16 courses are appended without changing any previous item ID, wording, answer order or study-progress record. All 800 questions use the same weighted mock structure and existing filters. Historical blueprint weights are not confirmation of the current official exam. Difficulty labels are editorial judgments, not empirically calibrated measurements. The new items are internally reviewed, not independently validated by subject-matter instructors.
 
 Run the V7 regression commands above plus `python -B tests/expand-bank.py`. The V8 cache version serves the expanded bank and existing app assets together.
+
+## V9 in-app confirmations
+
+Kid replaces the browser’s five native confirmation popups with accessible branded dialogs for starting a new session, moving past an unchecked answer, submitting a test or mock exam, and restoring a backup. Cancel is focused by default; Escape and Telegram Back cancel without replacing work. Timed mock expiration safely resolves an open confirmation and finishes once. The 800-question bank is unchanged. The six added automated regression groups pass (66 total including the bank expansion checks); browser preview checks verified the appearance, safe cancellation and explicit acceptance. Actual Telegram-client behavior remains to be verified.

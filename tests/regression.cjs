@@ -16,21 +16,25 @@ const check=(label,fn)=>{fn();checks.push(label);console.log('PASS',label);};
 async function browser(initial=null){
   let saved=initial,confirms=[],confirmChoice=true;const handlers={},kv=new Map(initial?[['kid-study-v1',initial]]:[]);
   const els={main:{innerHTML:'',focus(){}},footer:{innerHTML:''},feedback:{focus(){},scrollIntoView(){}}};
+  const modal=require('./dialog-shim.cjs')(els);
   const context=vm.createContext({
     document:{getElementById:id=>els[id]||null,querySelectorAll:()=>[],querySelector:()=>null,addEventListener:(event,fn)=>handlers[event]=fn},
-    window:{scrollTo(){},scrollY:0,confirm(msg){confirms.push(msg);return confirmChoice;}},
+    window:{scrollTo(){},scrollY:0,confirm(){throw Error('Native confirmation is prohibited');}},
     localStorage:{getItem:key=>kv.get(key)??null,setItem:(key,value)=>{saved=value;kv.set(key,value);}},
     fetch:async()=>({ok:true,json:async()=>data}),navigator:{},setInterval:()=>0,URL,console
   });
   vm.runInContext(storageCode,context);vm.runInContext(code,context);
   await new Promise(r=>setImmediate(r));
-  const run=s=>vm.runInContext(s,context);
-  const click=(action,value='')=>handlers.click({target:{closest:()=>({dataset:{action,value},disabled:false})}});
+  const raw=s=>vm.runInContext(s,context);
+  const rawClick=(action,value='')=>handlers.click({target:{closest:()=>({dataset:{action,value},disabled:false})}});
+  const respond=()=>{if(modal.dialog.open){confirms.push(els['confirm-message'].textContent);rawClick(confirmChoice?'confirm-accept':'confirm-cancel');}};
+  const run=s=>{const result=raw(s);respond();return result;};
+  const click=(action,value='')=>{rawClick(action,value);respond();};
   const choose=n=>handlers.change({target:{matches:()=>true,value:String(n)}});
   const has=text=>els.main.innerHTML.includes(text);
   const viewRows=()=>[...els.main.innerHTML.matchAll(/data-action="result-question" data-value="([^"]+)"/g)].map(m=>m[1]);
   const disabled=action=>new RegExp('data-action="'+action+'"[^>]*\\bdisabled\\b').test(els.main.innerHTML);
-  return {run,click,choose,els,has,viewRows,disabled,confirms,setConfirm:v=>{confirmChoice=v;},state:()=>JSON.parse(saved||'null')};
+  return {run,click,raw,rawClick,modal,choose,els,has,viewRows,disabled,confirms,setConfirm:v=>{confirmChoice=v;},state:()=>JSON.parse(saved||'null')};
 }
 
 function assertFilterUI(b,{all,incorrect,correct,skipped}){
@@ -180,6 +184,56 @@ function setupFixture(b,ids){
     e.click('home');e.run(`makeSession(["${oldId}"],"Single practice");`);
     e.choose(oldQuestion.correct);e.click('check');e.click('next');
     assert.equal(e.run('state.resultFilter'),'all');assert.deepEqual(e.viewRows(),[oldId]);
+  });
+  const m=await browser(JSON.stringify(old));
+  check('new session modal preserves data until explicit action; Escape and cancel keep unfinished work',()=>{
+    const before=m.raw('JSON.stringify(state)');
+    m.rawClick('start-mixed');m.rawClick('begin-mode','test');
+    assert(m.modal.dialog.open);assert.equal(m.els['confirm-title'].textContent,'Start a new session?');
+    assert.equal(m.els['confirm-cancel'].textContent,'Keep current session');
+    assert.equal(m.raw('JSON.stringify(state)'),before);
+    m.rawClick('home');assert.equal(m.raw('screen'),'mode-picker');
+    let prevented=false;m.modal.events.cancel({preventDefault(){prevented=true;}});
+    assert(prevented&&!m.modal.dialog.open);assert.equal(m.raw('JSON.stringify(state)'),before);
+    m.rawClick('begin-mode','test');m.rawClick('confirm-cancel');assert.equal(m.raw('JSON.stringify(state)'),before);
+    m.rawClick('begin-mode','test');m.rawClick('confirm-accept');
+    assert(!m.modal.dialog.open);assert.equal(m.raw('state.session.mode'),'test');
+    assert.equal(m.raw('state.attempts[bank[0].id].count'),1);
+    assert(m.raw('state.saved.includes(bank[0].id)'));
+  });
+  check('unchecked Learn answer requires explicit move-on; cancellation does not change index',()=>{
+    m.run('makeSession([bank[0].id,bank[1].id],"Learn fixture")');
+    m.choose(0);m.rawClick('next');assert(m.modal.dialog.open);assert.equal(m.raw('state.session.index'),0);
+    m.rawClick('confirm-cancel');assert.equal(m.raw('state.session.index'),0);
+    m.rawClick('next');m.rawClick('confirm-accept');assert.equal(m.raw('state.session.index'),1);
+    assert.equal(m.raw('state.attempts[bank[0].id].count'),1);
+  });
+  check('unanswered mock submit is explicit; time expiry dismisses stale modal and completes once',()=>{
+    m.run('makeSession([bank[0].id,bank[1].id],"Mock fixture","mock")');
+    m.rawClick('finish-mock');assert(m.modal.dialog.open);
+    m.rawClick('confirm-cancel');assert.equal(m.raw('state.session.finished'),false);
+    m.rawClick('finish-mock');m.raw('state.session.deadline=Date.now()-1;timerUpdate()');
+    assert(!m.modal.dialog.open);assert.equal(m.raw('state.session.finished'),true);
+    assert.equal(m.raw('state.lastResult.reason'),'time');
+    const snapshot=m.raw('JSON.stringify(state)');m.rawClick('confirm-accept');
+    assert.equal(m.raw('JSON.stringify(state)'),snapshot);
+    m.run('makeSession([bank[0].id,bank[1].id],"Mock fixture","mock")');
+    m.rawClick('finish-mock');m.rawClick('confirm-accept');assert.equal(m.raw('state.lastResult.reason'),'finished');
+  });
+  const backup=await browser(JSON.stringify(old));
+  backup.rawClick('progress');
+  const snapshot=backup.raw('JSON.stringify(state)');
+  await backup.raw('importBackup({size:100,text:async()=>store.exportBackup(defaults())})');
+  check('backup restore modal requires confirmation; canceled restore leaves current data intact',()=>{
+    assert(backup.modal.dialog.open);assert.equal(backup.els['confirm-title'].textContent,'Restore this backup?');
+    backup.rawClick('confirm-cancel');assert.equal(backup.raw('JSON.stringify(state)'),snapshot);
+    assert(backup.has('Import canceled.'));
+  });
+  await backup.raw('importBackup({size:100,text:async()=>store.exportBackup(defaults())})');
+  check('explicit backup restore updates progress only after confirmation',()=>{
+    assert(backup.modal.dialog.open);assert.equal(backup.raw('JSON.stringify(state)'),snapshot);
+    backup.rawClick('confirm-accept');assert.equal(backup.raw('Object.keys(state.attempts).length'),0);
+    assert(backup.has('Backup restored.'));
   });
   console.log('\n'+checks.length+' regression groups passed.');
 })().catch(e=>{console.error(e);process.exit(1);});

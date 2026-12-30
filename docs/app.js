@@ -63,9 +63,32 @@ const storageNote=()=>telegramContext()?'Progress is stored locally in this Tele
 const renderFooter=()=>{footer.innerHTML=`<p><strong>Kid · Study prototype</strong> · ${storageNote()}</p>${storageRecoveryMessage&&storageRecoveryMessage!==storageMessage?`<p class="notice" role="status">${esc(storageRecoveryMessage)}</p>`:''}${storageMessage||!storageOK?`<p class="error" role="status">${esc(storageMessage||'Browser storage is unavailable. Progress may be lost when you leave.')}${storageConflict?' Unsaved work in this tab may be lost on reload. Export a backup from My progress before reloading if needed.':''}</p>${storageConflict?btn('Reload latest progress','reload-storage','','secondary wide'):''}`:''}<p>Original practice questions, not official past exam papers. ${btn('About this bank','about','','quiet','style="min-height:44px;padding:0 3px;font-size:.79rem;text-decoration:underline"')}</p>`;};
 const preserveScroll=fn=>{const y=window.scrollY;fn();window.scrollTo(0,y);};
 function show(next,focus=true){screen=next;render();if(focus){window.scrollTo({top:0,behavior:'instant'});main.focus({preventScroll:true});}}
-function makeSession(ids,label,mode='practice'){
+// In-app confirmation: actions only run after the learner explicitly accepts.
+let pendingConfirm=null;
+const confirmDialog=document.getElementById('kid-confirm');
+function askConfirm(title,message,acceptLabel,onAccept,onCancel=null,cancelLabel='Cancel'){
+  if(pendingConfirm||!confirmDialog)return;
+  const cancel=document.getElementById('confirm-cancel'),accept=document.getElementById('confirm-accept');
+  document.getElementById('confirm-title').textContent=title;
+  document.getElementById('confirm-message').textContent=message;
+  accept.textContent=acceptLabel;cancel.textContent=cancelLabel;
+  pendingConfirm={onAccept,onCancel,returnFocus:document.activeElement};
+  try{confirmDialog.showModal();cancel.focus();window.KidTelegram?.setBack(true,telegramBack);}
+  catch(e){pendingConfirm=null;onCancel?.();}
+}
+function resolveConfirm(accepted=false){
+  if(!pendingConfirm)return;
+  const current=pendingConfirm;pendingConfirm=null;
+  if(confirmDialog.open)confirmDialog.close();
+  window.KidTelegram?.setBack(screen!=='home',telegramBack);
+  if(current.returnFocus?.isConnected)current.returnFocus.focus({preventScroll:true});
+  if(accepted)current.onAccept();else current.onCancel?.();
+}
+confirmDialog?.addEventListener('cancel',e=>{e.preventDefault();resolveConfirm(false);});
+confirmDialog?.addEventListener('close',()=>{if(!confirmDialog.open&&pendingConfirm)resolveConfirm(false);});
+function makeSession(ids,label,mode='practice',approved=false){
   ids=[...new Set(ids.filter(id=>byId.has(id)))];if(!ids.length)return;
-  if(active()&&!window.confirm('Start a new session? Your past attempts and saved questions will be kept, but the current session will be replaced.'))return;
+  if(active()&&!approved){const previous=state.session;askConfirm('Start a new session?','Your past attempts and saved questions will be kept. Your unfinished session will be replaced.','Start new session',()=>{if(state.session===previous)makeSession(ids,label,mode,true);},null,'Keep current session');return;}
   const seconds=90*ids.length;
   state.session={ids,index:0,label,mode,answers:{},checked:{},flags:[],uncertain:{},finished:false,deadline:mode==='mock'?Date.now()+seconds*1000:null};
   save();show('quiz');
@@ -167,7 +190,7 @@ function checkAnswer(){
   document.getElementById('feedback')?.scrollIntoView({block:'nearest',behavior:'auto'});
   document.getElementById('feedback')?.focus({preventScroll:true});
 }
-function nextQuestion(){const s=state.session,q=getQuestion();if(!s||s.finished)return;if(s.mode==='mock'&&s.deadline<=Date.now()){finish('time');return;}if(s.mode==='practice'&&q&&!s.checked[q.id]&&Number.isInteger(s.answers[q.id])&&!window.confirm('Move on without checking this answer? It will not be counted.'))return;if(s.index<s.ids.length-1){s.index++;save();show('quiz');}else if(isDeferred(s)){show('mock-summary');}else finish();}
+function nextQuestion(approved=false){const s=state.session,q=getQuestion();if(!s||s.finished)return;if(s.mode==='mock'&&s.deadline<=Date.now()){finish('time');return;}if(s.mode==='practice'&&q&&!s.checked[q.id]&&Number.isInteger(s.answers[q.id])&&!approved){askConfirm('Move to the next question?','This answer has not been checked and will not count toward your progress.','Move on',()=>{if(state.session===s&&getQuestion()===q)nextQuestion(true);},null,'Keep answering');return;}if(s.index<s.ids.length-1){s.index++;save();show('quiz');}else if(isDeferred(s)){show('mock-summary');}else finish();}
 function prevQuestion(){const s=state.session;if(!s||!s.index)return;s.index--;save();show('quiz');}
 function jump(index){const s=state.session;if(!s||!isDeferred(s)||!Number.isInteger(index)||index<0||index>=s.ids.length)return;s.index=index;save();show('quiz');}
 function toggleFlag(){const s=state.session,q=getQuestion();if(!s||!q||!isDeferred(s))return;s.flags=s.flags.includes(q.id)?s.flags.filter(x=>x!==q.id):[...s.flags,q.id];save();preserveScroll(render);}
@@ -182,7 +205,7 @@ function setUncertain(value){
 function formatClock(ms){const sec=Math.max(0,Math.ceil(ms/1000));return [Math.floor(sec/60),sec%60].map(n=>String(n).padStart(2,'0')).join(':');}
 function timerUpdate(){
   if(!active()||state.session.mode!=='mock')return;const left=state.session.deadline-Date.now();
-  if(left<=0){sessionResult('time');if(['quiz','mock-summary','result','result-question'].includes(screen))show('result');else render();return;}
+  if(left<=0){if(pendingConfirm)resolveConfirm(false);sessionResult('time');if(['quiz','mock-summary','result','result-question'].includes(screen))show('result');else render();return;}
   const t=document.getElementById('timer');if(t){t.textContent=formatClock(left);t.classList.toggle('urgent',left<=60000);}
 }
 function pageTitle(title,sub,back='home'){return `<div class="page-title">${btn('Back',''+back,'','back')}<h1>${title}</h1><p>${sub}</p></div>`;}
@@ -332,16 +355,19 @@ async function importBackup(file){
     const next=store.parseBackup(await file.text());
     const ids=[...Object.keys(next.attempts),...next.saved,...Object.keys(next.schedule),...(next.session?.ids||[]),...(next.lastResult?.rows||[]).map(row=>row.id)];
     if(ids.some(id=>!byId.has(id)))throw Error('Backup contains questions missing from this version of Kid.');
-    if(!window.confirm('Replace this device’s current study progress with this backup? Export your current progress first if you want to keep it.')){backupMessage='Import canceled.';preserveScroll(render);return;}
-    const result=store.save(next);applyStorageStatus(result);if(!result.ok)throw Error(result.message||'Storage rejected the import.');
-    state={...defaults(),...next};state.custom=normalizeCustom(state.custom);if(migrateSchedule())save();
-    storageRecoveryMessage='';backupMessage='Backup restored.';show('progress');
+    askConfirm('Restore this backup?','This will replace the study progress on this device. Export your current progress first if you want to keep it.','Restore backup',()=>{
+      try{const result=store.save(next);applyStorageStatus(result);if(!result.ok)throw Error(result.message||'Storage rejected the import.');
+        state={...defaults(),...next};state.custom=normalizeCustom(state.custom);if(migrateSchedule())save();
+        storageRecoveryMessage='';backupMessage='Backup restored.';show('progress');
+      }catch(e){backupMessage='Import failed: '+(e?.message||'Invalid backup.');preserveScroll(render);}
+    },()=>{backupMessage='Import canceled.';preserveScroll(render);});
   }catch(e){backupMessage='Import failed: '+(e?.message||'Invalid backup.');preserveScroll(render);}
 }
 function progress(){const s=stats(),totalAttempts=Object.entries(state.attempts).filter(([id])=>byId.has(id)).reduce((n,[,a])=>n+a.count,0);return `<div class="page">${pageTitle('My progress','You don’t need to study everything at once. Each attempt is a step forward.')}${statsCards()}${nextStep()}<section class="card"><h2>${s.correct} questions currently correct</h2><p style="margin-top:8px">Across ${totalAttempts} total answers, including retries. First-attempt accuracy reflects your original answer for each question.</p></section><section><div class="section-heading"><h2>Progress by subject</h2></div><div class="subj">${subjectCards()}</div></section>${courseProgress()}${backupCard()}${state.lastResult?btn('View last session results','result','','secondary wide'):''}${btn('Review mistakes','review','wrong','primary wide')}</div>`;}
 function about(){return `<div class="page">${pageTitle('About Kid','A mobile-first practice space for Management students.')}<section class="card page"><h2>Question bank</h2><p>These ${bank.length} questions are original practice items prepared to teach Management concepts. They are not official past exam papers. Questions are organized by five reference themes and 16 courses rather than exam year.</p><div class="notice">The 2015 E.C. Management reference blueprint provides a starting point. The ${bank.length} questions have internal checks but not independent instructor validation; the latest official blueprint has not been confirmed. Difficulty labels are editorial, not calibrated exam difficulty.</div><div class="blueprint-list">${THEMES.map((t,i)=>`<div><span>${esc(t)}</span><strong>${WEIGHTS[i]}%</strong></div>`).join('')}</div><p><a href="https://www.studocu.com/row/document/addis-ababa-university/business-administration/ministry-of-education-test-blueprint-for-ba-in-management-2015-ec/154283791" target="_blank" rel="noopener noreferrer">2015 E.C. reference blueprint reproduction</a></p><h2>Study references</h2><ul class="about-list"><li><a href="https://openstax.org/books/principles-management/pages/preface" target="_blank" rel="noopener noreferrer">OpenStax: Principles of Management</a></li><li><a href="https://openstax.org/books/principles-marketing/pages/preface" target="_blank" rel="noopener noreferrer">OpenStax: Principles of Marketing</a></li><li><a href="https://openstax.org/books/organizational-behavior/pages/preface" target="_blank" rel="noopener noreferrer">OpenStax: Organizational Behavior</a></li><li><a href="https://openstax.org/books/introductory-business-statistics-2e/pages/1-introduction" target="_blank" rel="noopener noreferrer">OpenStax: Introductory Business Statistics</a></li><li><a href="https://openstax.org/books/principles-finance/pages/preface" target="_blank" rel="noopener noreferrer">OpenStax: Principles of Finance</a></li></ul><h2>Due review schedule</h2><p>Committed correct answers become due in 1 day, then after due-and-correct repetitions in 3, 7 and 14 days. Wrong or Not sure answers reset the next review to 1 day. Early correct answers keep the previous due time. Days are rolling 24-hour intervals; existing attempts are due immediately when first migrated. This is a simple heuristic, not a validated prediction of exam readiness.</p><h2>Your data</h2><p>Kid stores study progress and bookmarks locally. No login or personal details are required. ${telegramContext()?'Progress in Telegram may be separate from your regular browser. Kid does not read or use your Telegram profile for authentication or progress. ':''}Clearing browser data or switching devices may remove or hide your progress.</p></section></div>`;}
 // The Telegram header Back button follows the same safe in-page routes.
 function telegramBack(){
+  if(pendingConfirm){resolveConfirm(false);return;}
   if(screen==='home')return;
   if(screen==='quiz'){save();show('home');return;}
   if(screen==='mock-summary'){if(active())show('quiz');else show(state.lastResult?'result':'home');return;}
@@ -354,6 +380,8 @@ function telegramBack(){
 function render(){const views={home,subjects,courses,custom,quiz,'mode-picker':modePicker,'mock-intro':mockIntro,'mock-summary':mockSummary,result,review,'result-question':resultQuestion,progress,about};main.innerHTML=(views[screen]||home)();renderFooter();window.KidTelegram?.setBack(screen!=='home',telegramBack);}
 document.addEventListener('click',e=>{
   const b=e.target.closest('button[data-action]');if(!b||b.disabled)return;const action=b.dataset.action,v=b.dataset.value;
+  if(action==='confirm-cancel'||action==='confirm-accept'){resolveConfirm(action==='confirm-accept');return;}
+  if(pendingConfirm)return;
   if(['home','subjects','courses','custom','mock-intro','mock-summary','result','progress','about'].includes(action)){show(action);return;}
   switch(action){
     case 'continue': if(active()){if(state.session.mode==='mock'&&state.session.deadline<=Date.now())finish('time');else show('quiz');}else show(state.lastResult?'result':'home');break;
@@ -379,8 +407,8 @@ document.addEventListener('click',e=>{
       const remaining=s.ids.length-countAnswers(s);
       if(s.mode==='mock'&&s.deadline<=Date.now()){finish('time');break;}
       if(s.mode==='test'){
-        if(window.confirm(remaining?`Submit your test with ${remaining} unanswered question${remaining===1?'':'s'}? You will see your score and corrections.`:'Submit your test? You will see your score and corrections.'))finish();
-      }else if(!remaining||window.confirm('Submit with unanswered questions?'))finish();
+        askConfirm('Submit your test?',remaining?`You have ${remaining} unanswered question${remaining===1?'':'s'}. After submitting, you will see your score and corrections.`:'After submitting, you will see your score and corrections.','Submit test',()=>{if(state.session===s&&active())finish();},null,'Keep answering');
+      }else if(!remaining)finish();else askConfirm('Submit your mock exam?',`You have ${remaining} unanswered question${remaining===1?'':'s'}. After submitting, you will see your score and corrections.`,'Submit exam',()=>{if(state.session===s&&active())finish(s.deadline<=Date.now()?'time':undefined);},null,'Keep answering');
       break;
     }
     case 'review':reviewTab=v==='saved'?'saved':'wrong';show('review');break;
@@ -395,6 +423,7 @@ document.addEventListener('click',e=>{
   }
 });
 document.addEventListener('change',e=>{
+  if(pendingConfirm)return;
   const el=e.target;
   if(el.dataset?.custom){updateCustom(el.dataset.custom,el.value);return;}
   if(el.name==='confidence'){setUncertain(el.checked);return;}

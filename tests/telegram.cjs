@@ -31,6 +31,7 @@ async function harness({hash='',search='',sdk=null,proxy=false}={}){
     feedback:{focus(){},scrollIntoView(){}},
     'telegram-context':{hidden:true,textContent:''},
   };
+  const modal=require('./dialog-shim.cjs')(elements);
   const doc={
     getElementById:id=>elements[id]||null,
     documentElement:{classList:{add:c=>classes.add(c)}},
@@ -39,7 +40,7 @@ async function harness({hash='',search='',sdk=null,proxy=false}={}){
     addEventListener:(event,fn)=>{events[event]=fn;},
     querySelector:()=>null,querySelectorAll:()=>[],
   };
-  const win={location:{search,hash},confirm:()=>true,scrollY:0,scrollTo(){}};
+  const win={location:{search,hash},confirm:()=>{throw Error('Native confirmation is prohibited');},scrollY:0,scrollTo(){}};
   if(sdk)win.Telegram={WebApp:sdk.app};
   if(proxy)win.TelegramWebviewProxy={postEvent(){}};
   const ctx=vm.createContext({document:doc,window:win,navigator:{},console,
@@ -49,8 +50,10 @@ async function harness({hash='',search='',sdk=null,proxy=false}={}){
   });
   vm.runInContext(adapter,ctx);vm.runInContext(storageCode,ctx);vm.runInContext(quiz,ctx);
   await new Promise(r=>setImmediate(r));
-  return {scripts,classes,elements,win,run:input=>vm.runInContext(input,ctx),
-    click:(action,value='')=>events.click({target:{closest:()=>({dataset:{action,value},disabled:false})}}),
+  const rawClick=(action,value='')=>events.click({target:{closest:()=>({dataset:{action,value},disabled:false})}});
+  const respond=()=>{if(modal.dialog.open)rawClick('confirm-accept');};
+  return {scripts,classes,elements,win,modal,rawClick,run:input=>{const r=vm.runInContext(input,ctx);respond();return r;},
+    click:(action,value='')=>{rawClick(action,value);respond();},
     choose:value=>events.change({target:{matches:()=>true,value:String(value)}}),
     getSaved:()=>saved};
 }
@@ -139,6 +142,15 @@ async function harness({hash='',search='',sdk=null,proxy=false}={}){
     legacy.click('subjects');legacy.click('home');
     assert.equal(legacy.run('screen'),'home');
     assert.equal(old.calls.profileReads,0);
+  });
+  const safe=fakeTelegram(),safeHarness=await harness({sdk:safe});
+  check('Telegram native back cancels the confirmation without navigating or replacing progress',()=>{
+    safeHarness.click('start-mixed');safeHarness.click('begin-mode','practice');
+    safeHarness.click('home');safeHarness.click('start-mixed');
+    const previous=safeHarness.run('JSON.stringify(state.session)');
+    safeHarness.rawClick('begin-mode','test');assert(safeHarness.modal.dialog.open);
+    safe.back();assert(!safeHarness.modal.dialog.open);
+    assert.equal(safeHarness.run('screen'),'mode-picker');assert.equal(safeHarness.run('JSON.stringify(state.session)'),previous);
   });
   console.log('\n'+groups+' Telegram adapter test groups passed.');
 })().catch(err=>{console.error(err);process.exit(1);});

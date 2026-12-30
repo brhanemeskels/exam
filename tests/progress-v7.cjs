@@ -17,10 +17,11 @@ async function browser(initial=null,initialKey='kid-study-v1'){
   let confirmChoice=true;const handlers={},confirms=[],saved=new Map();
   if(initial!==null)saved.set(initialKey,initial);
   const els={main:{innerHTML:'',focus(){}},footer:{innerHTML:''},feedback:{focus(){},scrollIntoView(){}}};
+  const modal=require('./dialog-shim.cjs')(els);
   const context=vm.createContext({
     document:{getElementById:id=>els[id]||null,querySelectorAll:()=>[],querySelector:()=>null,
       addEventListener:(event,fn)=>handlers[event]=fn},
-    window:{location:{pathname:'/exam/'},scrollTo(){},scrollY:0,confirm(msg){confirms.push(msg);return confirmChoice;}},
+    window:{location:{pathname:'/exam/'},scrollTo(){},scrollY:0,confirm(){throw Error('Native confirmation is prohibited');}},
     localStorage:{getItem:key=>saved.get(key)??null,setItem:(key,value)=>{saved.set(key,value);}},
     fetch:async()=>({ok:true,json:async()=>data}),navigator:{},setInterval:()=>0,URL,console,
     Blob,TextEncoder,TextDecoder
@@ -29,12 +30,15 @@ async function browser(initial=null,initialKey='kid-study-v1'){
   if(fs.existsSync(storagePath)) vm.runInContext(fs.readFileSync(storagePath,'utf8'),context);
   vm.runInContext(code,context);
   await new Promise(r=>setImmediate(r));
-  const run=s=>vm.runInContext(s,context);
-  const click=(action,value='')=>handlers.click({target:{closest:()=>({dataset:{action,value},disabled:false})}});
+  const raw=s=>vm.runInContext(s,context);
+  const rawClick=(action,value='')=>handlers.click({target:{closest:()=>({dataset:{action,value},disabled:false})}});
+  const respond=()=>{if(modal.dialog.open){confirms.push(els['confirm-message'].textContent);rawClick(confirmChoice?'confirm-accept':'confirm-cancel');}};
+  const run=s=>{const result=raw(s);respond();return result;};
+  const click=(action,value='')=>{rawClick(action,value);respond();};
   const choose=n=>handlers.change({target:{matches:selector=>selector==='input[name="answer"]',value:String(n)}});
   const has=text=>els.main.innerHTML.includes(text);
   const disabled=action=>new RegExp('data-action="'+action+'"[^>]*\\bdisabled\\b').test(els.main.innerHTML);
-  return {run,click,choose,els,has,disabled,confirms,setConfirm:v=>{confirmChoice=v;},state:()=>plain(run('state')),persisted:key=>saved.get(key)??null};
+  return {run,click,raw,rawClick,modal,choose,els,has,disabled,confirms,setConfirm:v=>{confirmChoice=v;},state:()=>plain(run('state')),persisted:key=>saved.get(key)??null};
 }
 const correct=id=>data.find(q=>q.id===id).correct;
 const wrong=id=>(correct(id)+1)%4;
