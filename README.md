@@ -1,0 +1,48 @@
+# Kid — Management Exit Exam
+
+Free mobile-first Management exit exam practice app. Original authored sample questions, not official past exam papers or a guarantee of current Ministry alignment. No account, payment, or live examination service. Device-local progress only.
+
+## Reference coverage
+2015 E.C. BA Management reference blueprint (public reproductions; confirm latest with institution):
+
+| Theme | Weight |
+|---|---:|
+| Fundamentals of Management & Marketing | 22% |
+| HR & Organizational Behaviour | 21% |
+| Innovation, Strategy & Project Management | 22% |
+| Managerial Statistics & Business Research | 15% |
+| Management Science & Finance | 20% |
+
+Blueprint reference: https://www.studocu.com/row/document/addis-ababa-university/business-administration/ministry-of-education-test-blueprint-for-ba-in-management-2015-ec/154283791
+
+Learning references for source checking: https://openstax.org/new-subjects/business-books ; https://ocw.mit.edu/courses/15-760a-operations-management-spring-2002/ ; https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/ .
+
+## Expansion
+Store provenance, license/permission, topic, stable question and option IDs, verified answer, rationale for each option, difficulty, and review state. Keep unauthorized third-party papers as source links, do not republish their text. Normalize exact duplicates, flag near-duplicates for review, independently solve calculations, verify against trusted source chapters, and publish only reviewed items. Expand toward 50 then 500+ questions; a full weighted practice mock requires 100 reviewed questions.
+
+## Hosting
+
+The public static app is in `docs/`. In GitHub repository Settings → Pages, choose Deploy from a branch, `main`, and `/docs`. The site will use the project-specific HTTPS address. No build command, server, database, or Telegram bot token is needed. To preview locally, run `python -m http.server 8000 --directory docs`.
+
+## Local verification
+Run `node tests/regression.cjs` (no dependencies or network needed). This harness checks quiz state, mode selection, deferred scoring, question filters and navigation, bookmark/progress persistence, and compatibility with the original saved session format. It uses a minimal DOM shim; separately verify layout, accessibility, touch, service worker and browser behavior in a real browser.
+
+## Expanded bank and full mock
+
+Kid's 500-question practice bank uses the 2015 E.C. reference weights (5× each course's 100-question allocation). The full practice mock randomly draws 100 questions, with exactly the reference course allocation, and allows 150 minutes (90 seconds per question, a practice setting rather than a claim about the current exam duration). The 20-question short mock remains available. The materials are newly authored, with educational references and internal answer/structure checks; not official exam items or a substitute for review by an instructor.
+
+Run `python validate_bank.py` and `node tests/regression.cjs` to verify the bank and app behavior. `scripts/merge_bank.py` builds the combined bank from six authoring batches and the unchanged initial 50.
+
+## Optional Telegram Mini App launch
+
+Kid also supports Telegram's Mini App webview without accounts, bot chat commands or a backend. The browser/PWA version stays the same. Kid loads Telegram's official JavaScript SDK only when Telegram launch hints or a webview bridge are present. It does not read or send Telegram profile or launch authentication data; the integration is for the UI and native Back button only. Progress and bookmarks remain local to the device/webview and may be separate from a regular browser. Offline study still depends on the device having previously cached Kid's own files; Telegram itself may need a connection to open the Mini App.
+
+Owner setup (after authorizing a student-accessible HTTPS deployment):
+1. Open the official [@BotFather](https://t.me/BotFather) from the owner's Telegram account. Create or select the chosen Kid bot. Keep the bot token private; the static study app does not need it.
+2. Configure **Bot Settings > Menu Button** (or use `/setmenubutton`) and enter a label such as **Study with Kid** and the authorized HTTPS Kid deployment URL.
+3. For a prominent Launch app button and shareable direct link, configure the bot's **Main Mini App** in Bot Settings / Configure Mini App and supply that same HTTPS URL. A configured Main Mini App can be opened as `https://t.me/<botusername>?startapp`; replace the placeholder with the actual bot username. BotFather menu wording may vary with Telegram client updates.
+4. Open the bot from another authorized Telegram account on mobile and check that Kid opens, the in-page and native Back controls work, answers stay hidden in Test mode, and progress resumes locally after closing and reopening.
+
+No BotFather configuration, bot registration, public sharing or deployed access change is performed by this code. The GitHub Pages deployment provides the public HTTPS student-accessible URL. Core learning works without Bot API calls, a bot token, or a server-side authentication service. A public bot chat that sends custom replies to commands would require additional bot hosting, which this integration does not implement.
+
+Reference: [Telegram Mini Apps official documentation](https://core.telegram.org/bots/webapps#launching-mini-apps-from-the-menu-button). Test locally with `node tests/telegram.cjs`; the simulation checks the SDK load gate, browser fallback, native Back, privacy and progress. Actual Telegram clients and BotFather launch still require live end-to-end testing.
