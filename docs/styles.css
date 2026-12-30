@@ -224,3 +224,69 @@ main,.header-inner,.footer{min-width:0;max-width:min(760px,100%)}
 .confirm-content p{line-height:1.5}
 .confirm-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 .confirm-actions>button{flex:1 1 min(100%,8rem);min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+
+/* Compact phone layout: use space more efficiently without shrinking the
+   answer text or interfering with the reader's preferred text size. */
+@media(max-width:599px){
+  .header-inner{padding:6px 12px;gap:8px}
+  .brand{font-size:1.1rem;min-height:44px;gap:7px}
+  .brand-mark{width:36px;height:36px;border-radius:10px;font-size:27px}
+  .brand-mark span{font-size:24px;right:5px;bottom:5px}
+  .brand small{font-size:.75rem;margin-top:2px}
+  .head-progress{padding:6px 10px;gap:5px;font-size:.82rem}
+  main{padding:12px 12px 24px}
+  .page{gap:14px}
+  h1,.page-title h1{font-size:1.6rem;line-height:1.2}
+  h2{font-size:1.15rem}
+  h3{font-size:1rem}
+  .page-title{gap:5px}
+  .section-heading{margin-bottom:8px;gap:6px}
+  .hero{padding:17px 15px}
+  .hero h1{margin:5px 0 6px;font-size:1.7rem}
+  .hero p{font-size:.93rem;line-height:1.45}
+  .hero .primary{margin-top:12px}
+  .primary,.secondary,.quiet,.mode-start{min-height:44px;padding:9px 12px}
+  .card,.question-card,.mode-card{padding:13px;border-radius:14px}
+  .action-card{min-height:56px;padding:10px;gap:9px;border-radius:12px}
+  .action-icon{width:34px;height:34px;border-radius:9px}
+  .actions,.subj{gap:7px}
+  .subject-card{min-height:56px;padding:10px 12px;gap:6px}
+  .stats{gap:6px}
+  .stat{padding:9px 8px}
+  .stats .stat strong{font-size:1.18rem}
+  .stat span{font-size:.78rem}
+  .notice{padding:9px 11px}
+  .due-card,.next-step,.course-progress-card{padding:12px;gap:10px}
+  .due-card h2,.next-step h2{font-size:1.12rem}
+  .due-card p,.next-step p{font-size:.93rem}
+  .custom-form,.custom-fields,.course-progress-grid{gap:9px}
+  .custom-summary{padding:10px 12px}
+  .course-metrics>div,.course-metrics>span{padding:8px}
+  .mode-card{gap:8px}
+  .mode-card strong{font-size:1.12rem}
+  .study-head{gap:6px}
+  .study-meta{gap:6px}
+  .question-card{gap:10px}
+  .question{font-size:1.08rem;line-height:1.45}
+  .options{gap:7px}
+  .option{min-height:48px;padding:9px;gap:8px;font-size:1rem;line-height:1.4}
+  .letter{border-radius:7px}
+  .chip{padding:4px 8px}
+  .bookmark{padding:6px 9px}
+  .confidence-row{min-height:44px;padding:8px 10px}
+  .actions-bottom{padding:8px 0 calc(8px + var(--safe));margin:-4px 0 0;gap:6px}
+  .feedback{gap:10px}
+  .feedback-banner{padding:10px 12px}
+  .explanation h2{font-size:1.12rem;margin-bottom:7px}
+  .reasons{margin-top:12px;gap:8px}
+  .reason{padding-top:8px}
+  .result-hero{padding:15px 12px}
+  .result-score{font-size:2.3rem}
+  .result-list{gap:7px}
+  .result-row{min-height:44px;padding:10px}
+  .filter-chip{padding:7px 10px}
+  details{padding:9px 11px}
+  summary{min-height:44px;display:list-item;padding-block:8px}
+  .empty{padding:20px 12px;gap:9px}
+  .footer{padding-inline:12px}
+}
