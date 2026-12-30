@@ -94,3 +94,119 @@ main,.header-inner,.footer{min-width:0;max-width:min(760px,100%)}
 .correction-nav > .primary {
   flex: 1 1 min(100%, 9rem);
 }
+
+/* V7 study tools. Keep components intrinsic-width safe at narrow viewports
+   and enlarged text, with native form controls and explicit text states. */
+.custom-form,.custom-fields,.field,.custom-summary,.due-card,.course-progress-grid,
+.course-progress-card,.course-metrics,.course-result-list,.course-breakdown-row,
+.confidence-row,.next-step,.backup-card,.backup-actions,.backup-settings{
+  min-width:0;max-width:100%;overflow-wrap:anywhere;
+}
+.custom-form,.due-card,.course-progress-card,.next-step,.backup-card,.backup-settings{
+  display:grid;grid-template-columns:minmax(0,1fr);gap:14px;
+}
+.custom-fields,.course-progress-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:12px;
+}
+.field{
+  display:grid;grid-template-columns:minmax(0,1fr);gap:6px;
+  color:var(--ink);font-size:.95rem;font-weight:650;line-height:1.4;
+}
+.field select,.field input:not([type=checkbox]):not([type=radio]){
+  font:inherit;font-weight:500;color:var(--ink);background:var(--paper);
+  border:1px solid #a9bdb5;border-radius:12px;min-height:48px;
+  width:100%;min-width:0;max-width:100%;padding:10px 12px;
+}
+.field select{padding-inline-end:24px;cursor:pointer}
+.field select:focus-visible,.field input:focus-visible,.backup-card input:focus-visible{
+  outline:3px solid #578f79;outline-offset:3px;
+}
+.field select:disabled{opacity:.6;cursor:not-allowed}
+.field small,.custom-summary small{color:var(--muted);font-weight:500;font-size:.9rem;line-height:1.45}
+.custom-summary{
+  background:var(--subtle);border:1px solid var(--line);border-radius:12px;
+  padding:12px 14px;font-size:.93rem;line-height:1.5;
+}
+.custom-summary strong{font-weight:750;color:var(--primary)}
+.custom-summary p{color:var(--muted)}
+.custom-actions,.due-actions,.course-actions,.backup-actions{
+  display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;min-width:0;max-width:100%;
+}
+.custom-actions>button,.due-actions>button,.course-actions>button,.backup-actions>button,
+.custom-actions>a,.due-actions>a,.course-actions>a,.backup-actions>a{
+  flex:1 1 min(100%,8rem);min-width:0;max-width:100%;min-height:48px;
+  overflow-wrap:anywhere;white-space:normal;
+}
+.due-card{
+  background:var(--subtle);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 18px;
+}
+.due-card h2,.next-step h2{font-size:1.25rem;line-height:1.3}
+.due-card p,.next-step p{font-size:.95rem;line-height:1.5}
+.due-card .label{color:var(--primary)}
+.due-card .due-actions{margin-top:2px}
+.course-progress-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr))}
+.course-progress-card{
+  background:var(--paper);border:1px solid var(--line);border-radius:14px;
+  padding:16px;box-shadow:var(--shadow);align-content:start;
+}
+.course-progress-card h3{font-size:1.06rem;line-height:1.35}
+.course-progress-card>.small-track{height:5px;background:var(--line);border-radius:10px;overflow:hidden}
+.course-metrics{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,6rem),1fr));gap:8px;
+}
+.course-metrics>div,.course-metrics>span{
+  min-width:0;background:var(--subtle);border-radius:10px;padding:10px;
+  font-size:.85rem;color:var(--muted);line-height:1.4;
+}
+.course-metrics strong{display:block;color:var(--primary);font-size:1.12rem;font-weight:750;line-height:1.25;letter-spacing:-.025em}
+.course-metrics small,.course-metrics span{overflow-wrap:anywhere}
+.course-actions{margin-top:2px}
+.course-actions .primary,.course-actions .secondary,.course-actions .quiet{padding-inline:12px;font-size:.9rem}
+.course-result-list{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.course-breakdown-row{
+  display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;
+  gap:6px 14px;padding:11px 0;border-bottom:1px solid var(--line);line-height:1.45;
+}
+.course-breakdown-row>*{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.course-breakdown-row>strong{flex:1 1 min(100%,12rem);font-size:.98rem}
+.course-breakdown-row>span,.course-breakdown-row>small{font-size:.9rem;color:var(--muted)}
+.course-breakdown-row:last-child{border-bottom:0}
+.confidence-row{
+  display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap;min-height:48px;
+  padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--subtle);
+  font-size:.95rem;color:var(--primary);line-height:1.4;cursor:pointer;
+}
+.confidence-row input[type=checkbox]{
+  inline-size:max(20px,1.2rem);block-size:max(20px,1.2rem);flex:none;
+  margin:2px 0 0;accent-color:var(--primary);
+}
+.confidence-row span{flex:1 1 min(100%,8rem);min-width:0}
+.confidence-row:has(input:checked){border-color:#4f896d;box-shadow:inset 0 0 0 1px #4f896d}
+.confidence-row:has(input:disabled){cursor:default}
+.confidence-tag{
+  display:inline-flex;align-items:center;justify-self:start;gap:4px;
+  border-radius:8px;background:#f4f1e5;color:#715b20;padding:4px 8px;
+  font-size:.82rem;font-weight:700;line-height:1.35;
+}
+.next-step{
+  background:var(--subtle);color:var(--primary);border:1px solid var(--line);
+  border-radius:14px;padding:16px;
+}
+.next-step>.primary,.next-step>.secondary{justify-self:stretch;max-width:100%}
+.backup-card input[type=file],.backup-settings input[type=file]{
+  display:block;width:100%;min-width:0;max-width:100%;font:inherit;color:var(--muted);
+  min-height:48px;white-space:normal;overflow-wrap:anywhere;
+}
+.backup-card input::file-selector-button,.backup-settings input::file-selector-button{
+  font:inherit;color:var(--primary);background:var(--subtle);border:1px solid var(--line);
+  border-radius:10px;padding:10px 12px;min-height:44px;max-width:100%;cursor:pointer;
+}
+@media(max-width:360px){
+  .due-card,.next-step,.course-progress-card{padding:14px}
+  .custom-summary{padding:11px}
+  .course-actions .primary,.course-actions .secondary,.course-actions .quiet{padding-inline:10px}
+}
+/* Keep numeric summaries legible in a narrow three-card row. At enlarged
+   text, the cards can still reflow instead of reducing the user's text size. */
+.stats .stat strong{font-size:clamp(1.05rem,5.5vw,1.45rem)}

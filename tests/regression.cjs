@@ -8,20 +8,21 @@
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
 const dist=path.resolve(__dirname,'../docs');
 const code=fs.readFileSync(path.join(dist,'app.js'),'utf8');
+const storageCode=fs.readFileSync(path.join(dist,'storage.js'),'utf8');
 const data=JSON.parse(fs.readFileSync(path.join(dist,'questions.json'),'utf8'));
 const checks=[];
 const check=(label,fn)=>{fn();checks.push(label);console.log('PASS',label);};
 
 async function browser(initial=null){
-  let saved=initial,confirms=[],confirmChoice=true;const handlers={};
+  let saved=initial,confirms=[],confirmChoice=true;const handlers={},kv=new Map(initial?[['kid-study-v1',initial]]:[]);
   const els={main:{innerHTML:'',focus(){}},footer:{innerHTML:''},feedback:{focus(){},scrollIntoView(){}}};
   const context=vm.createContext({
     document:{getElementById:id=>els[id]||null,querySelectorAll:()=>[],querySelector:()=>null,addEventListener:(event,fn)=>handlers[event]=fn},
     window:{scrollTo(){},scrollY:0,confirm(msg){confirms.push(msg);return confirmChoice;}},
-    localStorage:{getItem:()=>saved,setItem:(_,value)=>{saved=value;}},
+    localStorage:{getItem:key=>kv.get(key)??null,setItem:(key,value)=>{saved=value;kv.set(key,value);}},
     fetch:async()=>({ok:true,json:async()=>data}),navigator:{},setInterval:()=>0,URL,console
   });
-  vm.runInContext(code,context);
+  vm.runInContext(storageCode,context);vm.runInContext(code,context);
   await new Promise(r=>setImmediate(r));
   const run=s=>vm.runInContext(s,context);
   const click=(action,value='')=>handlers.click({target:{closest:()=>({dataset:{action,value},disabled:false})}});

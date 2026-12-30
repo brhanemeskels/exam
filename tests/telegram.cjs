@@ -3,6 +3,7 @@
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
 const dist=path.resolve(__dirname,'../docs');
 const adapter=fs.readFileSync(path.join(dist,'telegram.js'),'utf8');
+const storageCode=fs.readFileSync(path.join(dist,'storage.js'),'utf8');
 const quiz=fs.readFileSync(path.join(dist,'app.js'),'utf8');
 const bank=JSON.parse(fs.readFileSync(path.join(dist,'questions.json'),'utf8'));
 let groups=0;
@@ -23,7 +24,7 @@ function fakeTelegram({back=true}={}){
   return {app,calls,back:()=>backHandler?.()};
 }
 async function harness({hash='',search='',sdk=null,proxy=false}={}){
-  const scripts=[],classes=new Set(),events={};let saved=null;
+  const scripts=[],classes=new Set(),events={},kv=new Map();let saved=null;
   const elements={
     main:{innerHTML:'',focus(){}},
     footer:{innerHTML:''},
@@ -43,10 +44,10 @@ async function harness({hash='',search='',sdk=null,proxy=false}={}){
   if(proxy)win.TelegramWebviewProxy={postEvent(){}};
   const ctx=vm.createContext({document:doc,window:win,navigator:{},console,
     fetch:async()=>({ok:true,json:async()=>bank}),
-    localStorage:{getItem:()=>saved,setItem:(_,v)=>{saved=v;}},
+    localStorage:{getItem:key=>kv.get(key)??null,setItem:(key,v)=>{saved=v;kv.set(key,v);}},
     setInterval:()=>0,
   });
-  vm.runInContext(adapter,ctx);vm.runInContext(quiz,ctx);
+  vm.runInContext(adapter,ctx);vm.runInContext(storageCode,ctx);vm.runInContext(quiz,ctx);
   await new Promise(r=>setImmediate(r));
   return {scripts,classes,elements,win,run:input=>vm.runInContext(input,ctx),
     click:(action,value='')=>events.click({target:{closest:()=>({dataset:{action,value},disabled:false})}}),

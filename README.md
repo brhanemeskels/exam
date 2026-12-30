@@ -46,3 +46,34 @@ Owner setup (after authorizing a student-accessible HTTPS deployment):
 No BotFather configuration, bot registration, public sharing or deployed access change is performed by this code. The GitHub Pages deployment provides the public HTTPS student-accessible URL. Core learning works without Bot API calls, a bot token, or a server-side authentication service. A public bot chat that sends custom replies to commands would require additional bot hosting, which this integration does not implement.
 
 Reference: [Telegram Mini Apps official documentation](https://core.telegram.org/bots/webapps#launching-mini-apps-from-the-menu-button). Test locally with `node tests/telegram.cjs`; the simulation checks the SDK load gate, browser fallback, native Back, privacy and progress. Actual Telegram clients and BotFather launch still require live end-to-end testing.
+
+## V7 study improvements
+
+See [research and implementation plan](research/V7-research-plan.md) and
+[content quality and blueprint review](research/CONTENT-QUALITY.md).
+
+- Custom practice filters by theme, course, editorial difficulty, and question status, then supports an exact capped count and Learn or Test mode. A small matching pool never silently includes unrelated questions.
+- Daily due review uses a transparent 1/3/7/14-day schedule, not an adaptive model. Wrong or voluntarily marked "Not sure" answers return the next day; confidence does not affect scoring. Older attempted questions are initially eligible for review.
+- Course progress reports unique coverage, first- and latest-attempt accuracy, unseen/mistake/due counts, and targeted study actions. The last completed session shows course-level results including skips. These are past-study measures, not exam-readiness predictions.
+- A local JSON backup can be exported from My progress and restored on a device only after validation and explicit confirmation. No account or cloud sync is required. A storage-path migration preserves valid older data; invalid stored fields are salvaged where safe. Concurrent tabs can prevent a stale save; no claim of atomic multi-tab synchronization.
+- The scoped service worker caches only known app assets, strips URL query strings from cache keys, and falls back to cached assets on network failure or server errors. First successful online load is needed; browser data clearance and actual Telegram webview storage/offline behavior remain environment-dependent.
+
+### V7 automated regression checks
+
+From the repository root:
+
+```sh
+node tests/regression.cjs
+node tests/telegram.cjs
+node tests/progress-v7.cjs
+node tests/storage.cjs
+node tests/sw.cjs
+python -B validate_bank.py
+```
+
+The original bank is unchanged. Browser smoke testing exercised custom short-pool and
+empty-state behavior, a one-question deferred Test with a confidence flag, reload/resume, a
+due review, per-course results and progress, local backup download and canceled import,
+and normal 320px plus 390px/200% text layout. These tests are not a complete accessibility
+audit or validation of official exam alignment. Test real GitHub Pages/Telegram deployment,
+actual offline behavior and a confirmed restore on a disposable device before a wider rollout.
