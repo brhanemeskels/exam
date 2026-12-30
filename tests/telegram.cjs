@@ -3,6 +3,7 @@
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
 const dist=path.resolve(__dirname,'../docs');
 const adapter=fs.readFileSync(path.join(dist,'telegram.js'),'utf8');
+const shell=fs.readFileSync(path.join(dist,'index.html'),'utf8');
 const storageCode=fs.readFileSync(path.join(dist,'storage.js'),'utf8');
 const quiz=fs.readFileSync(path.join(dist,'app.js'),'utf8');
 const bank=JSON.parse(fs.readFileSync(path.join(dist,'questions.json'),'utf8'));
@@ -77,7 +78,7 @@ async function harness({hash='',search='',sdk=null,proxy=false}={}){
     assert.equal(native.calls.mainHide,1);assert.equal(native.calls.secondaryHide,1);
     assert.equal(native.calls.onClick,1);assert.equal(native.calls.profileReads,0);
     assert(app.classes.has('is-telegram'));
-    assert(app.elements['telegram-context'].textContent.includes('Telegram Mini App'));
+    assert(app.elements['telegram-context'].hidden);
     assert(app.elements.footer.innerHTML.includes('may be separate'));
   });
   check('Telegram Back follows app navigation without dropping active progress',()=>{
@@ -108,7 +109,7 @@ async function harness({hash='',search='',sdk=null,proxy=false}={}){
     assert.equal(script.async,true);
     assert.equal(script.referrerPolicy,'no-referrer');
     assert.equal(hints.win.KidTelegram.isReady(),false);
-    assert(hints.elements['telegram-context'].textContent.includes('Telegram launch'));
+    assert(hints.elements['telegram-context'].hidden);
     const sdk=fakeTelegram();
     hints.click('subjects');
     hints.win.Telegram={WebApp:sdk.app};
@@ -151,6 +152,10 @@ async function harness({hash='',search='',sdk=null,proxy=false}={}){
     safeHarness.rawClick('begin-mode','test');assert(safeHarness.modal.dialog.open);
     safe.back();assert(!safeHarness.modal.dialog.open);
     assert.equal(safeHarness.run('screen'),'mode-picker');assert.equal(safeHarness.run('JSON.stringify(state.session)'),previous);
+  });
+  check('Telegram status banner is absent; safe-area styling remains',()=>{
+    assert(!shell.includes('id="telegram-context"'));
+    for(const h of [app,hints,failure,proxy,legacy,safeHarness]){assert(h.classes.has('is-telegram'));assert(h.elements['telegram-context'].hidden);}
   });
   console.log('\n'+groups+' Telegram adapter test groups passed.');
 })().catch(err=>{console.error(err);process.exit(1);});

@@ -17,14 +17,7 @@
   const available=()=>{const w=existing();return !!(w&&typeof w.ready==='function'&&typeof w.expand==='function');};
   let detected=hint()||available();
   function markContext(){
-    const node=doc.getElementById?.('telegram-context');
-    if(detected){
-      doc.documentElement?.classList?.add('is-telegram');
-      if(node){
-        node.hidden=false;
-        node.textContent=initialized?'Telegram Mini App · Progress stays on this device':'Telegram launch · Progress stays on this device';
-      }
-    }
+    if(detected)doc.documentElement?.classList?.add('is-telegram');
   }
   function handleBack(){
     if(backVisible&&typeof onBack==='function')attempt(()=>onBack());

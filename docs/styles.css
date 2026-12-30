@@ -29,8 +29,6 @@ main{max-width:760px;margin:auto;padding:20px 18px 36px;min-height:60vh}main:foc
 .correction-nav .secondary,.correction-nav .primary{flex:1;padding-inline:10px}
 @media(max-width:360px){.filter-chip{padding-inline:10px;font-size:.8rem}.correction-nav .secondary,.correction-nav .primary{font-size:.87rem}}
 /* Optional Telegram webview insets supplement the normal browser safe area. */
-.telegram-context[hidden]{display:none}
-.telegram-context{padding:5px 18px;text-align:center;background:var(--subtle);color:var(--primary);font-weight:650;font-size:.76rem;line-height:1.4;border-top:1px solid var(--line)}
 .is-telegram{
   --safe:max(env(safe-area-inset-bottom,0px),calc(var(--tg-safe-area-inset-bottom,0px) + var(--tg-content-safe-area-inset-bottom,0px)));
   --tg-top:max(env(safe-area-inset-top,0px),calc(var(--tg-safe-area-inset-top,0px) + var(--tg-content-safe-area-inset-top,0px)));
