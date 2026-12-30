@@ -18,7 +18,7 @@ Blueprint reference: https://www.studocu.com/row/document/addis-ababa-university
 Learning references for source checking: https://openstax.org/new-subjects/business-books ; https://ocw.mit.edu/courses/15-760a-operations-management-spring-2002/ ; https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/ .
 
 ## Expansion
-Store provenance, license/permission, topic, stable question and option IDs, verified answer, rationale for each option, difficulty, and review state. Keep unauthorized third-party papers as source links, do not republish their text. Normalize exact duplicates, flag near-duplicates for review, independently solve calculations, verify against trusted source chapters, and publish only reviewed items. Expand toward 50 then 500+ questions; a full weighted practice mock requires 100 reviewed questions.
+Store provenance, license/permission, topic, stable question and option IDs, verified answer, rationale for each option, difficulty, and review state. Keep unauthorized third-party papers as source links, do not republish their text. Normalize exact duplicates, flag near-duplicates for review, independently solve calculations, verify against trusted source chapters, and publish only reviewed items. The 800-item bank retains the original pilot and adds new practice material; a full weighted practice mock requires 100 reviewed questions.
 
 ## Hosting
 
@@ -29,9 +29,9 @@ Run `node tests/regression.cjs` (no dependencies or network needed). This harnes
 
 ## Expanded bank and full mock
 
-Kid's 500-question practice bank uses the 2015 E.C. reference weights (5× each course's 100-question allocation). The full practice mock randomly draws 100 questions, with exactly the reference course allocation, and allows 150 minutes (90 seconds per question, a practice setting rather than a claim about the current exam duration). The 20-question short mock remains available. The materials are newly authored, with educational references and internal answer/structure checks; not official exam items or a substitute for review by an instructor.
+Kid's 800-question practice bank uses the 2015 E.C. reference weights (8× each course's 100-question allocation). The full practice mock randomly draws 100 questions, with exactly the reference course allocation, and allows 150 minutes (90 seconds per question, a practice setting rather than a claim about the current exam duration). The 20-question short mock remains available. The materials are newly authored, with educational references and internal answer/structure checks; not official exam items or a substitute for review by an instructor.
 
-Run `python validate_bank.py` and `node tests/regression.cjs` to verify the bank and app behavior. `scripts/merge_bank.py` builds the combined bank from six authoring batches and the unchanged initial 50.
+Run `python -B validate_bank.py` and `node tests/regression.cjs` to verify the bank and app behavior. The historical baseline builder `scripts/merge_bank.py` creates the original 500-question bank. `scripts/expand_bank.py` validates five new batches and appends only after explicit `--write`; it checks the unchanged ordered 500-record digest before expansion. See [V8 expansion report](research/V8-bank-expansion.md) for review evidence and limitations.
 
 ## Optional Telegram Mini App launch
 
@@ -71,9 +71,15 @@ node tests/sw.cjs
 python -B validate_bank.py
 ```
 
-The original bank is unchanged. Browser smoke testing exercised custom short-pool and
+The original 500 records remained unchanged in the V7 release. Browser smoke testing exercised custom short-pool and
 empty-state behavior, a one-question deferred Test with a confidence flag, reload/resume, a
 due review, per-course results and progress, local backup download and canceled import,
 and normal 320px plus 390px/200% text layout. These tests are not a complete accessibility
 audit or validation of official exam alignment. Test real GitHub Pages/Telegram deployment,
 actual offline behavior and a confirmed restore on a disposable device before a wider rollout.
+
+## V8 question-bank expansion
+
+300 new original questions across the same 16 courses are appended without changing any previous item ID, wording, answer order or study-progress record. All 800 questions use the same weighted mock structure and existing filters. Historical blueprint weights are not confirmation of the current official exam. Difficulty labels are editorial judgments, not empirically calibrated measurements. The new items are internally reviewed, not independently validated by subject-matter instructors.
+
+Run the V7 regression commands above plus `python -B tests/expand-bank.py`. The V8 cache version serves the expanded bank and existing app assets together.

@@ -9,6 +9,7 @@ const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),asse
 const docs=path.resolve(__dirname,'../docs');
 const code=fs.readFileSync(path.join(docs,'app.js'),'utf8');
 const data=JSON.parse(fs.readFileSync(path.join(docs,'questions.json'),'utf8'));
+const BANK_SIZE=data.length;assert([500,800].includes(BANK_SIZE),'Expected approved baseline or V8 expansion');
 const plain=value=>JSON.parse(JSON.stringify(value));
 let passed=0;
 const check=(label,fn)=>{fn();passed++;console.log('PASS',label);};
@@ -44,16 +45,17 @@ const b=await browser();
 const courses=plain(b.run('COURSES.map(c=>({name:c.name,ids:courseQuestions(c)}))'));
 const a=courses[0],c=courses[1];
 const [a1,a2,a3]=a.ids;const [c1,c2]=c.ids;
-check('500 unchanged questions and exactly 16 courses, each item assigned once',()=>{
-  assert.equal(data.length,500);assert.equal(b.run('bank.length'),500);assert.equal(courses.length,16);
+check('approved bank size and exactly 16 courses, each item assigned once',()=>{
+  assert.equal(data.length,BANK_SIZE);assert.equal(b.run('bank.length'),BANK_SIZE);assert.equal(courses.length,16);
   const ids=courses.flatMap(c=>c.ids);
-  assert.equal(ids.length,500);assert.equal(new Set(ids).size,500);
+  assert.equal(ids.length,BANK_SIZE);assert.equal(new Set(ids).size,BANK_SIZE);
+  assert(b.run('COURSES.every(c=>courseQuestions(c).length===c.weight*bank.length/100)'));
   assert.deepEqual([...ids].sort(),data.map(q=>q.id).sort());
 });
 check('empty progress is 0 unique attempted and has no fabricated mastery percentage',()=>{
   assert.equal(b.run('stats().attempted'),0);
   b.click('progress');
-  assert(b.has('0/500'));assert(b.has('—'));
+  assert(b.has('0/'+BANK_SIZE));assert(b.has('—'));
   assert(!/\b(guaranteed (to )?pass|pass probability|likelihood of passing)\b/i.test(b.els.main.innerHTML));
 });
 check('retry preserves first accuracy, changes latest; stale IDs are excluded',()=>{
@@ -90,7 +92,7 @@ check('course metrics use true denominators and unique latest/first outcomes, no
   const empty=plain(b.run('courseStats(COURSES[2])'));
   assert.equal(empty.attempted,0);assert.equal(empty.unseen,empty.total);
   assert.equal(empty.firstAccuracy,null);assert.equal(empty.latestAccuracy,null);
-  assert.equal(b.run('COURSES.reduce((n,c)=>n+courseStats(c).total,0)'),500);
+  assert.equal(b.run('COURSES.reduce((n,c)=>n+courseStats(c).total,0)'),BANK_SIZE);
   assert.equal(b.run('COURSES.reduce((n,c)=>n+courseStats(c).attempted,0)'),4);
 });
 check('course session breakdown is frozen to completed rows; skipped questions count in assigned totals',()=>{

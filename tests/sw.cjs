@@ -3,7 +3,8 @@
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
 const code=fs.readFileSync(path.resolve(__dirname,'../docs/sw.js'),'utf8');
 const scope='https://example.com/exam/';
-const cacheName='kid-study:%2Fexam%2F:pilot-7';
+const version=code.match(/const CACHE=PREFIX\+'(pilot-[78])';/)?.[1];assert(version,'Expected V7 or V8 protected cache namespace');
+const cacheName='kid-study:%2Fexam%2F:'+version;
 const response=(status,body)=>({status,ok:status>=200&&status<300,body,clone(){return response(status,body);}});
 function harness(){
   const handlers={},buckets=new Map(),calls=[],puts=[],deleted=[];let fetching=async()=>response(200,'network'),skipped=false,claimed=false;
