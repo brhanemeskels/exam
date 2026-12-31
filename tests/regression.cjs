@@ -13,14 +13,15 @@ const data=JSON.parse(fs.readFileSync(path.join(dist,'questions.json'),'utf8'));
 const checks=[];
 const check=(label,fn)=>{fn();checks.push(label);console.log('PASS',label);};
 
-async function browser(initial=null){
+async function browser(initial=null,readingInitial=null,readingBlocked=false){
   let saved=initial,confirms=[],confirmChoice=true;const handlers={},kv=new Map(initial?[['kid-study-v1',initial]]:[]);
-  const els={main:{innerHTML:'',focus(){}},footer:{innerHTML:''},feedback:{focus(){},scrollIntoView(){}}};
+  if(readingInitial!==null)kv.set('kid-reading-size-v1',readingInitial);
+  const els={main:{innerHTML:'',attrs:{},setAttribute(k,v){this.attrs[k]=v},focus(){}},footer:{innerHTML:''},feedback:{focus(){},scrollIntoView(){}}};
   const modal=require('./dialog-shim.cjs')(els);
   const context=vm.createContext({
     document:{getElementById:id=>els[id]||null,querySelectorAll:()=>[],querySelector:()=>null,addEventListener:(event,fn)=>handlers[event]=fn},
     window:{scrollTo(){},scrollY:0,confirm(){throw Error('Native confirmation is prohibited');}},
-    localStorage:{getItem:key=>kv.get(key)??null,setItem:(key,value)=>{saved=value;kv.set(key,value);}},
+    localStorage:{getItem:key=>{if(readingBlocked&&key==='kid-reading-size-v1')throw Error('blocked');return kv.get(key)??null;},setItem:(key,value)=>{if(readingBlocked&&key==='kid-reading-size-v1')throw Error('blocked');if(key!=='kid-reading-size-v1')saved=value;kv.set(key,value);}},
     fetch:async()=>({ok:true,json:async()=>data}),navigator:{},setInterval:()=>0,URL,console
   });
   vm.runInContext(storageCode,context);vm.runInContext(code,context);
@@ -34,7 +35,7 @@ async function browser(initial=null){
   const has=text=>els.main.innerHTML.includes(text);
   const viewRows=()=>[...els.main.innerHTML.matchAll(/data-action="result-question" data-value="([^"]+)"/g)].map(m=>m[1]);
   const disabled=action=>new RegExp('data-action="'+action+'"[^>]*\\bdisabled\\b').test(els.main.innerHTML);
-  return {run,click,raw,rawClick,modal,choose,els,has,viewRows,disabled,confirms,setConfirm:v=>{confirmChoice=v;},state:()=>JSON.parse(saved||'null')};
+  return {run,click,raw,rawClick,modal,choose,els,has,viewRows,disabled,confirms,readingStored:()=>kv.get('kid-reading-size-v1'),setConfirm:v=>{confirmChoice=v;},state:()=>JSON.parse(saved||'null')};
 }
 
 function assertFilterUI(b,{all,incorrect,correct,skipped}){
@@ -234,6 +235,38 @@ function setupFixture(b,ids){
     assert(backup.modal.dialog.open);assert.equal(backup.raw('JSON.stringify(state)'),snapshot);
     backup.rawClick('confirm-accept');assert.equal(backup.raw('Object.keys(state.attempts).length'),0);
     assert(backup.has('Backup restored.'));
+  });
+  const font=await browser();
+  check('reading size has five bounds and reset; settings persist only separate key',()=>{
+    font.click('settings');assert(font.has('Reading text size'));assert.equal(font.els.main.attrs['data-reading-size'],'100');
+    font.click('reading-smaller');font.click('reading-smaller');assert.equal(font.readingStored(),'90');assert(font.disabled('reading-smaller'));
+    for(let i=0;i<6;i++)font.click('reading-larger');assert.equal(font.readingStored(),'130');assert(font.disabled('reading-larger'));
+    font.click('reading-reset');assert.equal(font.readingStored(),'100');assert.equal(font.els.main.attrs['data-reading-size'],'100');
+  });
+  const larger=await browser(null,'120');
+  check('reading size survives reload and does not expose answers or mutate study state',()=>{
+    assert.equal(larger.els.main.attrs['data-reading-size'],'120');larger.click('start-mixed');larger.click('begin-mode','test');
+    smallerReview();
+    function smallerReview(){
+      larger.choose(1);const before=larger.run('JSON.stringify(state)');larger.click('reading-toggle');assert(larger.has('aria-expanded="true"'));larger.click('reading-smaller');
+      assert.equal(larger.els.main.attrs['data-reading-size'],'110');assert.equal(larger.run('JSON.stringify(state)'),before);assert(!larger.has('id="feedback"'));
+      larger.click('reading-toggle');assert(larger.has('aria-expanded="false"'));
+    }
+  });
+  const invalid=await browser(null,'999');
+  const blocked=await browser(null,null,true);
+  check('invalid or unavailable reading preference defaults safely and can be changed in memory',()=>{
+    assert.equal(invalid.els.main.attrs['data-reading-size'],'100');
+    blocked.click('settings');blocked.click('reading-larger');assert.equal(blocked.els.main.attrs['data-reading-size'],'110');assert(blocked.has('Size could not be saved'));
+    blocked.click('home');blocked.click('start-mixed');blocked.click('begin-mode','practice');blocked.choose(1);blocked.click('check');assert(blocked.has('id="feedback"'));assert.equal(blocked.run('Object.keys(state.attempts).length'),1);
+  });
+  check('reading adjustment works on results and corrections without changing scores',()=>{
+    const id=data[0].id;
+    setupFixture(larger,[id,data[1].id]);const before=larger.run('JSON.stringify(state.lastResult)');
+    assert(larger.has('aria-expanded="false"'));larger.click('reading-toggle');larger.click('reading-larger');
+    assert.equal(larger.els.main.attrs['data-reading-size'],'120');
+    larger.click('result-question',id);assert(larger.has('id="feedback"'));larger.click('reading-toggle');larger.click('reading-reset');
+    assert.equal(larger.els.main.attrs['data-reading-size'],'100');assert.equal(larger.run('JSON.stringify(state.lastResult)'),before);
   });
   console.log('\n'+checks.length+' regression groups passed.');
 })().catch(e=>{console.error(e);process.exit(1);});
