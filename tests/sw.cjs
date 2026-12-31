@@ -3,7 +3,7 @@
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
 const code=fs.readFileSync(path.resolve(__dirname,'../docs/sw.js'),'utf8');
 const scope='https://example.com/exam/';
-const version=code.match(/const CACHE=PREFIX\+'(pilot-(?:[789]|10|11|12|13|14|15|16|17|18|19))';/)?.[1];assert(version,'Expected versioned protected cache namespace');
+const version=code.match(/const CACHE=PREFIX\+'(pilot-(?:[789]|10|11|12|13|14|15|16|17|18|19|20))';/)?.[1];assert(version,'Expected versioned protected cache namespace');
 const cacheName='kid-study:%2Fexam%2F:'+version;
 const response=(status,body)=>({status,ok:status>=200&&status<300,body,clone(){return response(status,body);}});
 function harness(){
