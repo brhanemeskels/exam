@@ -345,3 +345,9 @@ body:has(.bottom-nav) .footer{padding-bottom:calc(88px + var(--safe))}
 body:has(.bottom-nav) .head-progress{display:none}
 .study-home .subject-list .subject-card{min-height:48px;padding-block:8px}
 .study-home .actions .action-card{min-height:48px;padding-block:7px}
+
+/* Reading typography: lighter body-weight questions and even paragraph edges. */
+.question{font-weight:500;font-size:1.125rem;line-height:1.5;letter-spacing:0;text-align:justify;text-align-last:start;text-justify:inter-word;hyphens:auto;overflow-wrap:break-word;margin-inline:0;padding-inline:0}
+@media(max-width:599px){.question{font-size:1.0625rem;line-height:1.5}}
+/* Avoid excessive spacing on the smallest screens while preserving even side insets. */
+@media(max-width:340px){.question{text-align:start;text-wrap:pretty}}
