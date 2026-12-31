@@ -5,6 +5,7 @@ const dist=path.resolve(__dirname,'../docs');
 const adapter=fs.readFileSync(path.join(dist,'telegram.js'),'utf8');
 const shell=fs.readFileSync(path.join(dist,'index.html'),'utf8');
 const storageCode=fs.readFileSync(path.join(dist,'storage.js'),'utf8');
+const remindersCode=fs.readFileSync(path.join(dist,'reminders.js'),'utf8');
 const quiz=fs.readFileSync(path.join(dist,'app.js'),'utf8');
 const bank=JSON.parse(fs.readFileSync(path.join(dist,'questions.json'),'utf8'));
 let groups=0;
@@ -49,7 +50,7 @@ async function harness({hash='',search='',sdk=null,proxy=false}={}){
     localStorage:{getItem:key=>kv.get(key)??null,setItem:(key,v)=>{saved=v;kv.set(key,v);}},
     setInterval:()=>0,
   });
-  vm.runInContext(adapter,ctx);vm.runInContext(storageCode,ctx);vm.runInContext(quiz,ctx);
+  vm.runInContext(adapter,ctx);vm.runInContext(storageCode,ctx);vm.runInContext(remindersCode,ctx);vm.runInContext(quiz,ctx);
   await new Promise(r=>setImmediate(r));
   const rawClick=(action,value='')=>events.click({target:{closest:()=>({dataset:{action,value},disabled:false})}});
   const respond=()=>{if(modal.dialog.open)rawClick('confirm-accept');};
@@ -156,6 +157,14 @@ async function harness({hash='',search='',sdk=null,proxy=false}={}){
   check('Telegram status banner is absent; safe-area styling remains',()=>{
     assert(!shell.includes('id="telegram-context"'));
     for(const h of [app,hints,failure,proxy,legacy,safeHarness]){assert(h.classes.has('is-telegram'));assert(h.elements['telegram-context'].hidden);}
+  });
+  check('reminder screen opens without reading Telegram signed identity; browser provides bot link',()=>{
+    safeHarness.click('home');safeHarness.click('reminders');
+    assert.equal(safeHarness.run('screen'),'reminders');
+    assert(safeHarness.elements.main.innerHTML.includes('Allow access and check settings'));
+    assert.equal(safe.calls.profileReads,0);
+    safe.back();assert.equal(safeHarness.run('screen'),'home');
+    failure.click('reminders');assert(failure.elements.main.innerHTML.includes('Telegram is not ready'));
   });
   console.log('\n'+groups+' Telegram adapter test groups passed.');
 })().catch(err=>{console.error(err);process.exit(1);});
