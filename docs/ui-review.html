@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kid — Preview viewport review</title>
+<style>
+body{font:16px system-ui,sans-serif;background:#e9ece7;margin:16px;color:#182e28}
+h1{font-size:20px;margin:0 0 6px}
+p{margin:0 0 12px}
+section{display:flex;flex-wrap:wrap;align-items:flex-start;gap:22px}
+figure{margin:0;max-width:100%}
+figcaption{font-weight:700;margin-bottom:6px}
+iframe{display:block;border:1px solid #9ca99b;border-radius:12px;height:680px;max-width:100%;background:white}
+</style>
+</head>
+<body>
+<h1>Kid preview — viewport review</h1>
+<p>Preview-only. Frames share preview-site local progress; don't use them for separate simultaneous tests.</p>
+<section>
+<figure><figcaption>320 px phone</figcaption><iframe title="320 px phone preview" src="./" width="320"></iframe></figure>
+<figure><figcaption>390 px phone</figcaption><iframe title="390 px phone preview" src="./" width="390"></iframe></figure>
+<figure><figcaption>768 px tablet</figcaption><iframe title="768 px tablet preview" src="./" width="768" loading="lazy"></iframe></figure>
+</section>
+</body></html>
