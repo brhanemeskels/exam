@@ -3,7 +3,7 @@
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
 const code=fs.readFileSync(path.resolve(__dirname,'../docs/sw.js'),'utf8');
 const scope='https://example.com/exam/';
-const version=code.match(/const CACHE=PREFIX\+'(pilot-(?:[789]|10|11|12|13))';/)?.[1];assert(version,'Expected versioned protected cache namespace');
+const version=code.match(/const CACHE=PREFIX\+'(pilot-(?:[789]|10|11|12|13|14))';/)?.[1];assert(version,'Expected versioned protected cache namespace');
 const cacheName='kid-study:%2Fexam%2F:'+version;
 const response=(status,body)=>({status,ok:status>=200&&status<300,body,clone(){return response(status,body);}});
 function harness(){
@@ -23,7 +23,7 @@ function harness(){
 }
 (async()=>{
   const h=harness();await h.trigger('install');
-  let c=await h.open(cacheName);assert(h.skipped());assert(await c.match(scope+'storage.js'));assert(await c.match(scope+'questions.json'));
+  let c=await h.open(cacheName);assert(h.skipped());assert(await c.match(scope+'storage.js'));assert(await c.match(scope+'reminders.js'));assert(await c.match(scope+'questions.json'));
   console.log('PASS versioned own-scope pre-cache includes storage module');
   const data=await h.request(scope+'?tgWebAppData=FAKE_SECRET#payload',{mode:'navigate'});
   assert.equal(data.status,200);assert.equal(h.calls.at(-1).url,scope);assert.equal(h.puts.at(-1),scope);
