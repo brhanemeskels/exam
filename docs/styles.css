@@ -351,3 +351,23 @@ body:has(.bottom-nav) .head-progress{display:none}
 @media(max-width:599px){.question{font-size:1.0625rem;line-height:1.5}}
 /* Avoid excessive spacing on the smallest screens while preserving even side insets. */
 @media(max-width:340px){.question{text-align:start;text-wrap:pretty}}
+
+/* Reader-controlled size affects only learning content, never controls.
+   rem units retain browser zoom; the smallest option remains readable. */
+#main{--reading-scale:1}
+#main[data-reading-size="90"]{--reading-scale:.9}
+#main[data-reading-size="110"]{--reading-scale:1.1}
+#main[data-reading-size="120"]{--reading-scale:1.2}
+#main[data-reading-size="130"]{--reading-scale:1.3}
+#main .question{font-size:max(15px,calc(1.125rem * var(--reading-scale)));font-weight:500;line-height:1.5}
+#main .option-text,#main .feedback-banner p:not(.confidence-tag),#main .explanation>p{font-size:max(15px,calc(1rem * var(--reading-scale)));line-height:1.5}
+#main .reason strong,#main .reason p,#main .result-row strong{font-size:max(15px,calc(.95rem * var(--reading-scale)));line-height:1.5}
+.reading-settings{display:grid;gap:8px}
+.reading-controls{display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-width:0;max-width:100%;padding:6px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.reading-controls button{min-height:44px;min-width:44px;padding:6px 10px;font-size:.9rem}
+.reading-value{font-size:.9rem;font-weight:700;min-width:3.4rem;text-align:center;color:var(--primary)}
+.reading-toggle{min-width:44px;min-height:44px;padding:6px 9px;font-size:.93rem}
+.reading-unsaved{flex-basis:100%;color:var(--muted)}
+@media(max-width:599px){#main .question{font-size:max(15px,calc(1.0625rem * var(--reading-scale)))}}
+
+.reading-controls[hidden]{display:none}
