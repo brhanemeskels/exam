@@ -338,5 +338,10 @@ main,.header-inner,.footer{min-width:0;max-width:min(760px,100%)}
 .nav-tab svg{width:22px;height:22px}
 .nav-tab[aria-current=page]{color:var(--primary);background:#edf2db;box-shadow:inset 0 -3px 0 var(--accent)}
 body:has(.bottom-nav) .footer{padding-bottom:calc(88px + var(--safe))}
-@media(max-width:599px){.study-home{gap:18px}.study-home .section-heading{margin-bottom:7px}.focus-card{padding:13px}.question{font-size:1.15rem}.option{min-height:50px;padding:9px 11px}.study-head{gap:7px}.head-progress{display:none}.bottom-nav{padding-inline:max(12px,var(--tg-left,0px)) max(12px,var(--tg-right,0px))}}
+@media(max-width:599px){.study-home{gap:18px}.study-home .section-heading{margin-bottom:7px}.focus-card{padding:13px}.question{font-size:1.15rem}.option{min-height:50px;padding:9px 11px}.study-head{gap:7px}.bottom-nav{padding-inline:max(12px,var(--tg-left,0px)) max(12px,var(--tg-right,0px))}}
 @media(min-width:600px){.bottom-nav{max-width:760px;margin-inline:auto;border-inline:1px solid var(--line);border-radius:12px 12px 0 0}.subject-list{grid-template-columns:minmax(0,1fr)}.subject-list .subject-card:last-child:nth-child(odd){grid-column:auto}}
+
+/* Avoid duplicate progress navigation when the tab bar is present. */
+body:has(.bottom-nav) .head-progress{display:none}
+.study-home .subject-list .subject-card{min-height:48px;padding-block:8px}
+.study-home .actions .action-card{min-height:48px;padding-block:7px}
