@@ -798,17 +798,17 @@
     "question": "Employees resist a new payroll system because they do not understand why it is needed. What should a manager do first to address this specific cause?",
     "options": [
       "Explain the need and invite questions",
-      "Replace employees who express concerns",
-      "Introduce unrelated salary reductions",
-      "Avoid discussing the change"
+      "Introduce a performance incentive for using the system.",
+      "Arrange additional practice using the system.",
+      "Set a compulsory date for adopting the system."
     ],
     "correct": 0,
     "explanation": "Communication reduces misunderstanding by explaining why the system is changing and what it means for employees. Questions and participation give employees a way to express and resolve concerns.",
     "reasons": [
       "Communication directly addresses lack of understanding.",
-      "Dismissal does not explain the change.",
-      "Salary reductions are unrelated and can increase resistance.",
-      "Avoidance leaves employees confused."
+      "An incentive may encourage use but does not address the employees’ lack of understanding.",
+      "Practice addresses skill gaps, but employees first need to understand why the change is necessary.",
+      "A deadline establishes when to adopt the system but does not explain why it is needed."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item."
@@ -841,18 +841,18 @@
     "topic": "Entrepreneurship",
     "question": "Before opening a delivery business, an entrepreneur interviews customers and tests a small service in one neighborhood. What is the main benefit?",
     "options": [
-      "It guarantees profit",
+      "It determines the final scale of production.",
       "It tests demand assumptions before large investment",
-      "It removes the need for financial planning",
-      "It prevents competitors entering"
+      "It establishes the long-term financial requirements.",
+      "It determines the best legal form of the business."
     ],
     "correct": 1,
     "explanation": "Customer interviews and a small pilot help reveal whether a genuine need exists and whether the proposed service meets it. The entrepreneur can improve the business model before making major commitments, reducing but not eliminating uncertainty.",
     "reasons": [
-      "Testing cannot guarantee future profit.",
+      "An interview and small pilot provide initial evidence but cannot establish the final scale of production.",
       "The pilot supplies evidence about demand before major commitments.",
-      "Financial planning remains necessary.",
-      "A pilot does not prevent competition."
+      "A separate financial analysis is needed to estimate long-term funding and costs.",
+      "Choosing a legal form requires separate consideration of ownership, regulation and liability."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item."
@@ -908,7 +908,7 @@
     "question": "A bakery often burns bread because oven temperature varies. Which action demonstrates quality assurance through prevention?",
     "options": [
       "Discard burnt loaves after baking",
-      "Sell burnt bread at a discount",
+      "Improve the packaging used for finished bread.",
       "Calibrate ovens and standardize baking settings",
       "Increase inspection only after production"
     ],
@@ -916,7 +916,7 @@
     "explanation": "Quality assurance focuses on processes that prevent defects. Calibrating ovens and standardizing settings reduces variation before products are made. Final inspection can detect defects, but does not by itself remove their cause.",
     "reasons": [
       "Discarding bread responds to an existing defect.",
-      "Discounting does not prevent burning.",
+      "Packaging may protect finished bread but does not address the variation in oven temperature.",
       "Calibration and standardized settings address the cause.",
       "Final inspection detects defects after production."
     ],
@@ -951,17 +951,17 @@
     "topic": "Research Ethics",
     "question": "A researcher wants to interview employees about job satisfaction. Which action best supports voluntary, informed participation?",
     "options": [
-      "Make participation a condition of employment",
-      "Hide the purpose to improve response rate",
-      "Publish participants' names without agreement",
+      "Ask supervisors to nominate employees who will participate.",
+      "Send a questionnaire without describing the purpose.",
+      "Promise to report results anonymously without asking permission to participate.",
       "Explain the purpose and allow employees to choose"
     ],
     "correct": 3,
     "explanation": "Voluntary informed participation means people understand the nature and purpose of the research and are able to decide freely whether to take part. This is particularly important where employees may fear consequences from managers.",
     "reasons": [
-      "Threatening employment undermines voluntary participation.",
-      "Hiding the purpose prevents an informed decision.",
-      "Publishing identifiable answers without agreement raises privacy concerns.",
+      "Supervisor nominations do not establish that the nominated employees are freely willing to take part.",
+      "Without information about the study, employees cannot make an informed choice.",
+      "Confidential reporting is helpful, but it does not establish voluntary, informed consent.",
       "Explaining the research and offering free choice supports informed participation."
     ],
     "difficulty": "Medium",
@@ -974,17 +974,17 @@
     "question": "A researcher intends to measure job satisfaction but asks only about weekly working hours. What is the principal measurement problem?",
     "options": [
       "The questionnaire may lack construct validity",
-      "It necessarily has perfect reliability",
-      "It uses too many sampling methods",
-      "It proves work hours cause satisfaction"
+      "The questionnaire has low test-retest reliability.",
+      "The sample is unlikely to represent the population.",
+      "The questionnaire measures too many independent variables."
     ],
     "correct": 0,
     "explanation": "Construct validity concerns whether a measure represents the concept it is intended to measure. Working hours might influence job satisfaction, but do not establish how satisfied an employee is. Questions about satisfaction itself are needed.",
     "reasons": [
       "Hours alone do not measure the intended concept adequately.",
-      "Reliability is consistency; perfect reliability is not demonstrated.",
-      "The issue concerns measurement, not sampling.",
-      "Such a questionnaire does not establish causation."
+      "The scenario does not compare repeated measurements; reliability cannot be inferred.",
+      "No information about sampling is provided.",
+      "The problem is that the only question does not adequately measure job satisfaction."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item."
@@ -1041,7 +1041,7 @@
     "options": [
       "Give incentives to sell more products",
       "Conduct job analysis without follow-up",
-      "Change the company logo",
+      "Introduce a performance target for daily order accuracy.",
       "Provide supervised practice and feedback"
     ],
     "correct": 3,
@@ -1049,7 +1049,7 @@
     "reasons": [
       "An incentive may affect motivation but does not teach the software.",
       "Job analysis alone does not develop skills.",
-      "The logo is unrelated.",
+      "A target states an expectation but does not develop the skill employees lack.",
       "Supervised practice develops the missing skill directly."
     ],
     "difficulty": "Medium",
@@ -1250,18 +1250,18 @@
     "topic": "Contingency approach",
     "question": "Two branches of a company face different conditions: one uses stable and routine work, while the other faces rapidly changing customer needs. Why might management choose different organizational structures?",
     "options": [
-      "Structure is irrelevant to performance.",
+      "A single organizational structure is optimal for both branches.",
       "Management arrangements should fit the circumstances.",
-      "Managers should abandon goals when conditions change.",
-      "Every organization must follow identical rules."
+      "The most successful branch’s structure should be adopted by the other.",
+      "The same decision-making arrangements should be retained whenever possible."
     ],
     "correct": 1,
     "explanation": "The contingency approach proposes that the most effective structure or management practice depends on relevant conditions. A stable environment and a rapidly changing environment can require different ways of coordinating work.",
     "reasons": [
-      "Structure can affect communication, decision speed and coordination.",
+      "The conditions differ, so a uniform structure need not be optimal.",
       "This is the central idea of the contingency approach.",
-      "Managers can adapt how they pursue goals without abandoning them.",
-      "A single universal arrangement ignores important differences."
+      "Success in one environment does not establish suitability in another.",
+      "A contingency approach calls for arrangements that match the circumstances, rather than assuming existing arrangements are appropriate."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -1610,17 +1610,17 @@
     "topic": "Line and staff authority",
     "question": "An HR specialist advises production supervisors on interview procedures, but does not have direct authority to issue production instructions to their employees. Which distinction is most directly illustrated?",
     "options": [
-      "Staff authority always outranks line authority.",
-      "Line authority involves advice only.",
-      "Every specialist automatically controls all employees in the organization.",
+      "Staff specialists direct production employees through line authority.",
+      "Line managers only provide technical advice to staff specialists.",
+      "Staff authority replaces the formal reporting relationships of production employees.",
       "Staff authority provides advice and support while line authority directs core work."
     ],
     "correct": 3,
     "explanation": "Line authority gives managers the right to direct activities within their reporting relationships. Staff specialists provide expertise and support, although specific functional authority may also be assigned by the organization.",
     "reasons": [
-      "Staff authority does not inherently outrank line authority.",
-      "Line managers normally have direct authority over assigned work.",
-      "Expertise does not automatically grant authority over everyone.",
+      "The specialist has an advisory role, not direct command over production work.",
+      "Line managers normally have authority to direct assigned work.",
+      "Expertise does not automatically change the formal reporting structure.",
       "The specialist is advising line supervisors, not directing production staff."
     ],
     "difficulty": "Hard",
@@ -1776,20 +1776,20 @@
     "theme": "Fundamentals & Marketing",
     "course": "Introduction to Management",
     "topic": "Stakeholder analysis",
-    "question": "A construction company plans work near a school. Which action best recognizes a stakeholder who is not a shareholder of the company?",
+    "question": "A construction company plans work near a school. Which action best recognizes the interests of the affected school as a stakeholder?",
     "options": [
-      "Treat suppliers as the only outside group affected.",
+      "Assess supplier capacity to meet the construction schedule.",
       "Consult school administrators about noise and student safety concerns.",
-      "Ignore community impacts because the school has no shares.",
-      "Consult only owners about expected profit."
+      "Review the existing contract for delivery deadlines.",
+      "Consult only the owners about expected profit."
     ],
     "correct": 1,
     "explanation": "Stakeholders include groups or individuals that can affect or are affected by the organization's actions. The nearby school and its students may experience disruption and safety risks even though they do not own company shares.",
     "reasons": [
-      "Other affected groups, including the school, can also be stakeholders.",
+      "Suppliers are stakeholders, but this action does not consider the impact on the nearby school.",
       "The school is affected by the construction activity.",
-      "Ownership is not required for a group to be a stakeholder.",
-      "Shareholders are stakeholders, but not the only ones."
+      "This may help project planning but does not address the school’s interests.",
+      "This limits consultation to shareholders, overlooking the school."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -1803,17 +1803,17 @@
     "question": "A manager must choose a supplier and discovers that one bidder is owned by the manager's sibling. The company has a policy requiring disclosure and independent review in such cases. What is the best first step under the policy?",
     "options": [
       "Disclose the relationship and request independent review.",
-      "Keep the relationship hidden if the quoted price is competitive.",
-      "Reject all bidders without documenting the reason.",
-      "Award the contract immediately to show family loyalty."
+      "Review the bidder’s price and proceed if competitive.",
+      "Reject the related bidder and continue the selection without review.",
+      "Ask the sibling to confirm that the bid is fair."
     ],
     "correct": 0,
     "explanation": "A conflict of interest arises when a personal relationship could compromise, or appear to compromise, professional judgment. Disclosing the relationship and allowing independent review follows the stated policy and supports fair selection.",
     "reasons": [
       "Disclosure and independent review directly follow the policy.",
-      "A competitive price does not remove the disclosure requirement.",
-      "Rejecting everyone fails to address the stated review procedure.",
-      "Personal loyalty does not justify bypassing a fair procurement process."
+      "A competitive price does not remove the stated disclosure requirement.",
+      "The policy requires disclosure and independent review, not automatic exclusion.",
+      "The sibling’s assurance does not replace disclosure and an independent assessment."
     ],
     "difficulty": "Hard",
     "source": "Original Kid practice question; not an official examination item.",
@@ -2066,17 +2066,17 @@
     "topic": "Customer value",
     "question": "Two laptop sellers offer devices with similar features and prices. One also provides reliable repair support and accessible customer service. Why might buyers view its offer as providing greater value?",
     "options": [
-      "Value increases only when a product's physical specifications change.",
-      "Customer service is irrelevant once the product is purchased.",
-      "Value depends only on the advertised price.",
+      "The devices differ in their technical performance.",
+      "The seller has reduced its product manufacturing costs.",
+      "The seller offers a lower initial purchase price.",
       "The added benefits can increase perceived value relative to customers' costs."
     ],
     "correct": 3,
     "explanation": "Customer-perceived value compares the benefits an offering provides with the monetary and nonmonetary costs of obtaining and using it. Helpful service and reliable support can increase benefits even when the initial price and hardware are similar.",
     "reasons": [
-      "Service, convenience, reliability and other benefits also affect perceived value.",
-      "After-sales service can influence both purchase decisions and satisfaction.",
-      "Price is only one component of customer costs and value.",
+      "The question states that the devices have similar features.",
+      "No production-cost reduction is described; the additional customer benefits are the relevant difference.",
+      "The devices are sold at similar prices.",
       "Service benefits contribute to perceived value."
     ],
     "difficulty": "Medium",
@@ -2597,7 +2597,7 @@
       "0.95, indicating inelastic demand",
       "2.33, indicating elastic demand",
       "0.43, indicating inelastic demand",
-      "2.00, indicating unit-elastic demand"
+      "2.00, indicating elastic demand"
     ],
     "correct": 1,
     "explanation": "The midpoint percentage quantity change is 40 ÷ 180 = 22.22%, and the midpoint percentage price change is 10 ÷ 105 = 9.52%. Absolute elasticity is 22.22 ÷ 9.52 ≈ 2.33. This exceeds one, so demand is elastic over the observed range.",
@@ -2605,7 +2605,7 @@
       "0.95 is not the calculated ratio.",
       "This is the correct midpoint elasticity and interpretation.",
       "This reverses the ratio of percentage changes.",
-      "2.00 does not use the midpoint figures and is not unit-elastic anyway."
+      "2.00 uses percentage changes relative to the initial values rather than the midpoint values."
     ],
     "difficulty": "Hard",
     "source": "Original Kid practice question; not an official examination item.",
@@ -2739,16 +2739,16 @@
     "question": "A small firm's two potential segments score as follows: Segment A has high demand but requires nationwide distribution beyond the firm's resources; Segment B has adequate demand and can be reached through its existing distributors at a positive expected profit. If it must launch now with no new distribution resources, which decision is best supported?",
     "options": [
       "Target Segment B because it is attractive enough and reachable with available resources.",
-      "Ignore distribution capability when evaluating segment attractiveness.",
-      "Target both because segmentation requires serving all groups.",
-      "Target Segment A solely because its demand is higher."
+      "Target Segment A because national distribution could be built later.",
+      "Launch in both segments to spread market risk.",
+      "Target Segment A because its demand is higher."
     ],
     "correct": 0,
     "explanation": "A target market should not be chosen on size alone. Managers consider profitability, accessibility, competitive conditions and the organization's ability to serve the segment. B satisfies the stated resource constraint and profitability requirement, whereas A cannot currently be served as required.",
     "reasons": [
       "B meets the feasible-access and profitability conditions.",
-      "Accessibility and organizational capacity matter in target market selection.",
-      "Targeting permits choosing one or more groups; it does not require all segments.",
+      "The firm must launch now without new distribution resources, so this does not resolve the present constraint.",
+      "Segment A cannot be adequately served using the firm’s current distribution resources.",
       "Higher demand cannot overcome the stated distribution constraint."
     ],
     "difficulty": "Hard",
@@ -2786,18 +2786,18 @@
     "topic": "Global market opportunities",
     "question": "A local soap maker has unused factory capacity and has found steady demand for soaps in two neighboring countries. What is the clearest reason to enter these markets?",
     "options": [
-      "To eliminate every competitor",
-      "To avoid all exchange-rate changes",
+      "To reduce the cost of domestic raw materials.",
+      "To obtain foreign technology through an acquisition.",
       "To increase sales by serving new customers",
-      "To remove the need to understand customers"
+      "To transfer production facilities to another country."
     ],
     "correct": 2,
     "explanation": "International expansion can increase the number of buyers a company can reach and make better use of productive capacity when demand is established.",
     "reasons": [
-      "New markets normally introduce additional competition.",
-      "Foreign sales may actually introduce currency risk.",
+      "The evidence concerns new customer demand and unused capacity, not lower input prices.",
+      "No acquisition or need for technology is described.",
       "Correct: International expansion can increase the number of buyers a company can reach and make better use of productive capacity when demand is established.",
-      "Customers in foreign markets still have distinct needs."
+      "The firm has unused existing capacity, which can serve additional markets without moving its factory."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -2834,18 +2834,18 @@
     "topic": "Cultural sensitivity",
     "question": "A juice producer discovers that its advertisement includes an image with a negative cultural meaning in the intended country. What should the marketer do?",
     "options": [
-      "Increase the number of advertisements without changing them",
+      "Increase advertisement frequency in the new market.",
       "Research local meanings and revise the advertisement",
-      "Reduce product quality",
-      "Assume the image has the same meaning everywhere"
+      "Adjust the retail price before launching the campaign.",
+      "Translate the advertisement text but retain the image."
     ],
     "correct": 1,
     "explanation": "The same image can carry different meanings across cultures. Reviewing it with local consumers helps avoid misunderstanding.",
     "reasons": [
-      "Greater exposure may increase the misunderstanding.",
+      "Greater exposure may increase the misunderstanding if the image remains unchanged.",
       "Correct: The same image can carry different meanings across cultures.",
-      "The problem is with advertising meaning, not quality.",
-      "This ignores cultural differences."
+      "A price adjustment does not resolve the cultural meaning of the image.",
+      "Translation may help comprehension, but the image itself has the negative meaning."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -3074,18 +3074,18 @@
     "topic": "Market research",
     "question": "Before launching a shoe brand abroad, a manager wants to learn whether the price and style appeal to young customers in that country. Which action provides the most direct evidence from that target group?",
     "options": [
-      "Review only historical sales in Ethiopia",
-      "Ask only company managers for guesses",
+      "Analyze the company’s historical sales in Ethiopia.",
+      "Interview the company’s managers about forecast demand.",
       "Survey or interview potential local buyers",
-      "Use the same advertising budget in every country"
+      "Study published statistics on the target country’s youth population."
     ],
     "correct": 2,
     "explanation": "Primary research with prospective buyers can reveal their preferences and willingness to pay.",
     "reasons": [
-      "Domestic sales may not reflect the foreign market.",
-      "Managers' assumptions are not direct customer evidence.",
+      "Domestic sales do not directly show the preferences of young buyers in the foreign market.",
+      "Managers’ forecasts are not direct evidence from the prospective buyers.",
       "Correct: Primary research with prospective buyers can reveal their preferences and willingness to pay.",
-      "Budget allocation does not establish customer preferences."
+      "Population statistics can help estimate market size but do not directly establish opinions of the proposed style or price."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -3123,17 +3123,17 @@
     "question": "A company uses one campaign in five countries and saves money on designing separate advertisements. What key risk must it still evaluate?",
     "options": [
       "Whether the common message fits local audiences",
-      "Whether standardization always requires foreign ownership",
-      "Whether customers must buy from domestic shops",
-      "Whether a single campaign automatically removes competition"
+      "Whether to acquire manufacturing facilities in each country.",
+      "Whether to replace local distribution partners.",
+      "Whether to reduce campaign design expenditure further."
     ],
     "correct": 0,
     "explanation": "A standardized campaign may reduce costs, but it can be less effective if language, values or preferences differ. Testing local reactions helps identify the problem.",
     "reasons": [
       "Correct: A standardized campaign may reduce costs, but it can be less effective if language, values or preferences differ.",
-      "Marketing uniformity does not require foreign-facility ownership.",
-      "Customers can buy from various channels.",
-      "Competitors remain active."
+      "Foreign facility ownership is a separate entry decision, not the principal communication risk.",
+      "Distribution arrangements may merit review, but the stated cost saving comes from advertising standardization.",
+      "The company has already achieved design savings; it must still assess the message’s suitability."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -3266,18 +3266,18 @@
     "topic": "Currency risk",
     "question": "A trader will receive a fixed foreign-currency payment in three months and wants to reduce uncertainty about its value in birr. Which arrangement best addresses this risk?",
     "options": [
-      "Change the product color",
+      "Retain the payment in foreign currency after it is received.",
       "Arrange in advance a fixed exchange rate for that future payment",
-      "Expand advertising only",
-      "Ask customers to buy more immediately without changing the payment arrangement"
+      "Convert the payment at the spot exchange rate on its receipt.",
+      "Negotiate a larger foreign-currency payment with the customer."
     ],
     "correct": 1,
     "explanation": "An agreed future exchange rate can reduce uncertainty about the domestic-currency proceeds. This is a form of exchange-rate hedging.",
     "reasons": [
-      "Color does not affect currency conversion.",
+      "Holding foreign currency after receipt does not secure its value in birr.",
       "Correct: An agreed future exchange rate can reduce uncertainty about the domestic-currency proceeds.",
-      "Promotion cannot lock in an exchange rate.",
-      "This does not secure the exchange rate on the agreed future payment."
+      "The future spot exchange rate remains uncertain.",
+      "A larger amount may increase expected proceeds but does not fix the future exchange rate."
     ],
     "difficulty": "Hard",
     "source": "Original Kid practice question; not an official examination item.",
@@ -3338,18 +3338,18 @@
     "topic": "Trade blocs",
     "question": "Several neighboring countries agree to reduce certain trade restrictions between their members. How may such an agreement help businesses in member countries?",
     "options": [
-      "It guarantees every company a profit",
-      "It makes product research unnecessary",
+      "It may eliminate differences in consumer preferences.",
+      "It may require every firm to standardize its product design.",
       "It may reduce barriers when selling to other participating countries",
-      "It prevents all firms outside the area from trading globally"
+      "It may require businesses to relocate production to each member country."
     ],
     "correct": 2,
     "explanation": "Reducing trade restrictions may lower some costs or simplify cross-border trade among participating countries, depending on the agreement.",
     "reasons": [
-      "Demand and competition still matter.",
-      "Even integrated markets have distinct customer preferences.",
+      "Reducing trade restrictions does not eliminate differences in tastes or needs.",
+      "A regional agreement does not by itself require firms to offer identical products.",
       "Correct: Reducing trade restrictions may lower some costs or simplify cross-border trade among participating countries, depending on the agreement.",
-      "The arrangement does not ban all external trade worldwide."
+      "Trade liberalization may facilitate exports without requiring foreign production."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -3362,17 +3362,17 @@
     "topic": "Market attractiveness",
     "question": "A manufacturer must choose between two foreign markets. Market X has twice as many potential customers as Market Y, but X has very high distribution costs and intense competition. What is the best way to select a market?",
     "options": [
-      "Choose X because population is the only important factor",
-      "Choose Y because smaller markets never have competitors",
-      "Enter both without further analysis",
+      "Choose X based on its larger potential customer population.",
+      "Choose Y on the basis of distribution costs alone.",
+      "Divide the available investment equally between both markets.",
       "Compare expected returns, entry costs, risks and competitive conditions of both markets"
     ],
     "correct": 3,
     "explanation": "A large market can still be less attractive if margins are poor or competition and entry costs are high. Market size alone does not establish profitability.",
     "reasons": [
-      "Population does not measure the costs of serving customers.",
-      "Smaller markets may also have competitors.",
-      "This increases commitment without assessing feasibility.",
+      "Population does not measure the cost of reaching customers or the expected margin.",
+      "Costs matter, but demand, competition and expected revenue must also be assessed.",
+      "Equal allocation before comparing feasibility and expected returns is not well supported.",
       "Correct: A large market can still be less attractive if margins are poor or competition and entry costs are high."
     ],
     "difficulty": "Hard",
@@ -3387,17 +3387,17 @@
     "question": "A food producer wants access to established retail stores abroad but lacks knowledge of local sales networks. Which partner could most directly help it reach those stores?",
     "options": [
       "A local distributor familiar with the retail network",
-      "A domestic-only newspaper",
-      "A factory equipment installer",
-      "An unrelated domestic competitor"
+      "A foreign market research agency.",
+      "An international freight forwarder.",
+      "A domestic supplier of packaging materials."
     ],
     "correct": 0,
     "explanation": "A distributor can link the producer with retailers and manage local selling or distribution functions, depending on the agreement.",
     "reasons": [
       "Correct: A distributor can link the producer with retailers and manage local selling or distribution functions, depending on the agreement.",
-      "It is not primarily a link to foreign stores.",
-      "Its work is production equipment rather than retail distribution.",
-      "It has no established role reaching the target foreign stores."
+      "Research can provide information about stores but does not directly distribute products to them.",
+      "A forwarder arranges transport but does not normally provide the local retail sales network.",
+      "Packaging supply does not directly establish access to foreign stores."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -3434,17 +3434,17 @@
     "topic": "Channel control",
     "question": "A product needs careful demonstrations and consistent installation support abroad. A company relies on independent local dealers. Which selection criterion should it emphasize?",
     "options": [
-      "Dealer business name only",
-      "Lowest rent paid by the dealer",
-      "Number of unrelated goods the dealer sells",
+      "The dealer’s advertising expenditure.",
+      "The dealer’s rental and utility expenses.",
+      "The number of stores the dealer operates.",
       "Dealer expertise and ability to provide the required service"
     ],
     "correct": 3,
     "explanation": "The dealer must explain and support the product effectively. The firm's market coverage and customer satisfaction may depend on this capability.",
     "reasons": [
-      "A name alone does not show relevant service competence.",
-      "Rent does not establish technical ability.",
-      "A wide assortment does not necessarily indicate service expertise.",
+      "Advertising may be useful, but it does not establish competence in demonstration and installation.",
+      "Low operating expenses do not establish the dealer’s technical ability.",
+      "Store coverage matters, but the product requires demonstration and installation competence.",
       "Correct: The dealer must explain and support the product effectively."
     ],
     "difficulty": "Medium",
@@ -3458,18 +3458,18 @@
     "topic": "Comparison of advantages",
     "question": "A firm has developed a processing technique that gives it lower production cost than rivals. How could this advantage support international marketing?",
     "options": [
-      "It makes customer preferences identical across countries",
+      "It may allow the firm to use identical promotional messages in every country.",
       "It may allow competitive pricing or stronger margins abroad",
-      "It abolishes all import restrictions",
-      "It guarantees no foreign competition"
+      "It may allow the firm to avoid customs duties without changing its entry method.",
+      "It may allow the firm to predict foreign demand without market research."
     ],
     "correct": 1,
     "explanation": "Lower production costs can help the firm price competitively or retain more margin, provided other costs and market conditions permit.",
     "reasons": [
-      "A production technique cannot remove cultural differences.",
+      "Lower production cost does not determine whether promotional messages suit local audiences.",
       "Correct: Lower production costs can help the firm price competitively or retain more margin, provided other costs and market conditions permit.",
-      "Firm cost advantages do not control trade policy.",
-      "The firm may still face strong competitors."
+      "Cost advantages do not alter customs obligations.",
+      "Lower costs do not establish potential demand or customer preferences."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -3530,18 +3530,18 @@
     "topic": "Market entry evaluation",
     "question": "After a six-month export pilot, a firm finds repeat purchases are high, but delivery costs frequently exceed the gross margin on each order. What should the manager investigate before expanding?",
     "options": [
-      "Whether to stop measuring costs",
+      "Whether to increase sales volume before reviewing delivery costs.",
       "Whether a different distribution model can improve unit profitability",
-      "Whether repeat purchases prove the project is already profitable",
-      "Whether increasing order volume always eliminates per-order losses"
+      "Whether to use repeat purchase rates as the primary expansion criterion.",
+      "Whether to expand promotion while leaving the delivery system unchanged."
     ],
     "correct": 1,
     "explanation": "Repeat demand is promising, but persistently unprofitable deliveries threaten viability. The firm should assess consolidation, local distribution partners or other lawful logistics choices before expanding.",
     "reasons": [
-      "That would hide the source of the problem.",
+      "Additional volume may increase overall losses if delivery costs remain above gross margin.",
       "Correct: Repeat demand is promising, but persistently unprofitable deliveries threaten viability.",
-      "A repeat customer can still generate a loss if delivery costs are excessive.",
-      "More volume does not guarantee better unit economics."
+      "Repeat purchases alone do not establish unit profitability.",
+      "Promotion may raise demand but does not directly address the cost of serving orders."
     ],
     "difficulty": "Hard",
     "source": "Original Kid practice question; not an official examination item.",
@@ -3555,17 +3555,17 @@
     "question": "A firm has entered a new country successfully. Two years later, consumer tastes and competing products have changed. What should it do to sustain its position?",
     "options": [
       "Continue market research and adjust its strategy when evidence supports change",
-      "Keep every original decision forever",
-      "Stop collecting customer feedback",
-      "Assume success in the past guarantees future sales"
+      "Retain the existing strategy because it previously met sales targets.",
+      "Reduce customer research and concentrate on cost control.",
+      "Expand the original promotion campaign without assessing the new competitors."
     ],
     "correct": 0,
     "explanation": "International marketing is an ongoing activity. Changes in competition and preferences may require revised products, prices, promotion or distribution.",
     "reasons": [
       "Correct: International marketing is an ongoing activity.",
-      "A fixed strategy may become less effective.",
-      "Feedback helps the firm understand market changes.",
-      "Past performance does not guarantee future demand."
+      "Past results do not establish effectiveness under changed conditions.",
+      "Cost control can help, but it does not provide the evidence needed to address changing tastes and competition.",
+      "More promotion may not address changing products and customer expectations."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -3578,17 +3578,17 @@
     "topic": "Strategic HR management",
     "question": "A retail chain plans to add online sales to its business. Its HR department begins identifying needed digital skills and changing its hiring and training plans. What is the main purpose?",
     "options": [
-      "Replace the corporate strategy with a payroll schedule",
-      "Keep all existing job requirements unchanged",
-      "Reduce the number of customers the company serves",
+      "Standardize payroll procedures across branches.",
+      "Maintain the existing skills profile in the new sales channel.",
+      "Reduce the staffing budget before assessing future requirements.",
       "Align HR activities with the organization's strategy"
     ],
     "correct": 3,
     "explanation": "The HR function supports organizational objectives by ensuring that employees have the capabilities the future strategy needs.",
     "reasons": [
-      "Payroll supports employee payment but does not replace the business strategy.",
-      "A new business activity may require different capabilities.",
-      "The purpose is employee capability, not reducing customers.",
+      "Payroll standardization is not the stated purpose of forecasting digital skills and adjusting recruitment and training.",
+      "Online sales may require additional or different employee capabilities.",
+      "The scenario concerns acquiring and developing required capabilities, not a stated cost-reduction target.",
       "Correct: The HR function supports organizational objectives by ensuring that employees have the capabilities the future strategy needs."
     ],
     "difficulty": "Easy",
@@ -3795,17 +3795,17 @@
     "question": "Candidates for a typing position are asked to prepare a business letter on a computer under equal conditions. Why may this work-sample test be useful?",
     "options": [
       "It allows assessment of an ability directly related to actual job duties",
-      "It guarantees that the person will perform perfectly forever",
-      "It tests only the candidate's personal popularity",
-      "It removes any need to interpret test results fairly"
+      "It measures the candidate’s long-term career commitment",
+      "It primarily measures the candidate’s general personality traits",
+      "It mainly reveals how well the candidate communicates in an interview"
     ],
     "correct": 0,
     "explanation": "A work sample lets the organization observe performance on a task similar to the work the person will perform. It is more directly relevant than an unrelated test.",
     "reasons": [
       "Correct: A work sample lets the organization observe performance on a task similar to the work the person will perform.",
-      "Performance may change and many other factors affect it.",
-      "The task measures relevant typing or formatting performance.",
-      "The company must still evaluate all candidates consistently."
+      "A short job simulation does not establish a candidate’s long-term commitment.",
+      "A typing exercise demonstrates task performance, not broad personality traits.",
+      "The candidate’s performance on the actual task, rather than interview communication, is being assessed."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -3842,18 +3842,18 @@
     "topic": "Selection fairness",
     "question": "Two applicants with equal qualifications apply for a customer-service job. The manager rejects one because of an unrelated personal preference about their hometown. What HR practice would best reduce this problem?",
     "options": [
-      "Give each applicant a different unrelated test",
+      "Allow each interviewer to choose their own assessment criteria",
       "Evaluate both candidates using the same job-related evidence and criteria",
-      "Choose the applicant whom the manager personally knows best",
-      "Stop assessing qualifications entirely"
+      "Rely mainly on unstructured personal impressions from the interview",
+      "Decide based only on years of experience"
     ],
     "correct": 1,
     "explanation": "Hiring decisions should depend on relevant requirements, not arbitrary personal bias. Consistent criteria improve fairness and help identify suitable candidates.",
     "reasons": [
-      "Different irrelevant tests would introduce another unfair comparison.",
+      "Changing criteria between applicants allows irrelevant personal judgments to influence the comparison.",
       "Correct: Hiring decisions should depend on relevant requirements, not arbitrary personal bias.",
-      "Personal familiarity is not a reliable substitute for job evidence.",
-      "That removes important evidence of suitability."
+      "Unstructured impressions can introduce the very bias the firm seeks to reduce.",
+      "Experience can be useful but may not capture all relevant requirements of the role or eliminate arbitrary judgment."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -3986,17 +3986,17 @@
     "topic": "Training evaluation",
     "question": "After a training course, all employees pass a knowledge test, but the manager sees no improvement in how they carry out their work. Which additional evaluation is most needed?",
     "options": [
-      "Count the number of people who attended again",
-      "Raise the course fee",
-      "Ask whether all trainees liked the classroom decorations",
+      "Calculate the trainees’ course attendance rate",
+      "Repeat the knowledge test immediately",
+      "Collect trainees’ satisfaction ratings of the course",
       "Assess whether trainees apply the learning to the job"
     ],
     "correct": 3,
     "explanation": "Passing a course test shows measured learning but does not guarantee transfer to work. Observe relevant work behavior and consider barriers to applying skills.",
     "reasons": [
-      "Attendance does not demonstrate use of learning.",
-      "Higher cost does not improve transfer.",
-      "Decor preferences do not measure job application.",
+      "Attendance measures participation rather than whether learning transfers to work.",
+      "Another knowledge test may show learning but not actual workplace behavior.",
+      "Reaction ratings indicate perceptions of the course, not application at work.",
       "Correct: Passing a course test shows measured learning but does not guarantee transfer to work."
     ],
     "difficulty": "Hard",
@@ -4154,18 +4154,18 @@
     "topic": "Market pay",
     "question": "HR wants to determine whether its starting salary for software technicians is competitive with similar employers. What information would be most useful?",
     "options": [
-      "Only the CEO's salary",
+      "Salary data for senior executives in the same industry",
       "Reliable salary data for comparable roles in the relevant labor market",
-      "Only historical office furniture costs",
-      "The company's preferred logo color"
+      "Average internal pay across employees in all job categories",
+      "The technician department’s annual personnel budget"
     ],
     "correct": 1,
     "explanation": "A market pay comparison helps assess external competitiveness when roles, location and experience requirements are reasonably comparable.",
     "reasons": [
-      "A CEO's compensation is not comparable to technician pay.",
+      "Executive roles are not comparable to technician jobs.",
       "Correct: A market pay comparison helps assess external competitiveness when roles, location and experience requirements are reasonably comparable.",
-      "Office costs do not establish market wages.",
-      "Brand colors do not indicate salary competitiveness."
+      "An internal average across unlike jobs cannot establish external market competitiveness.",
+      "A departmental budget indicates affordability, not the going market rate for comparable roles."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -4280,7 +4280,7 @@
       "85%"
     ],
     "correct": 0,
-    "explanation": "Turnover rate = 30 ÷ 200 × 100 = 15%. It expresses the departures during the period relative to the average workforce size.",
+    "explanation": "Employee turnover rate = departures ÷ average workforce × 100. Here, 30 ÷ 200 × 100 = 15%. In other words, departures during the year equal 15% of the average workforce size.",
     "reasons": [
       "Correct: Turnover rate = 30 ÷ 200 × 100 = 15%.",
       "200 ÷ 30 = 6.67 employees per departure, not the turnover percentage.",
@@ -4418,18 +4418,18 @@
     "topic": "Employee retention",
     "question": "A call center has high turnover among skilled staff. Exit feedback suggests that workers often leave because they cannot see opportunities for advancement. Which response most directly addresses this concern?",
     "options": [
-      "Increase the number of advertisements for customers",
+      "Expand external recruitment to fill vacancies more rapidly",
       "Establish transparent development paths and opportunities to progress",
-      "Hide internal job openings from existing employees",
-      "Replace every skilled employee before they resign"
+      "Introduce attendance-based bonuses",
+      "Conduct additional exit interviews without changing career practices"
     ],
     "correct": 1,
     "explanation": "Providing clear pathways for learning and future advancement addresses the reported cause. Managers should also assess whether opportunities are accessible and actually meet workers' needs.",
     "reasons": [
-      "This does not address employee advancement.",
+      "Recruitment may fill gaps but does not address the reported lack of career opportunities.",
       "Correct: Providing clear pathways for learning and future advancement addresses the reported cause.",
-      "Hiding opportunities would reinforce the problem.",
-      "Replacing staff does not resolve the reason they are leaving."
+      "An attendance bonus may affect motivation but does not directly address access to advancement.",
+      "Additional interviews could clarify the problem but would not directly provide advancement opportunities."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -5163,17 +5163,17 @@
     "question": "A team leader gives all staff a genuine opportunity to contribute ideas, checks unequal participation and takes different perspectives seriously. What is the primary inclusion practice?",
     "options": [
       "Enabling meaningful participation",
-      "Treating differing opinions as disloyalty",
-      "Separating staff by background",
-      "Using stereotypes to assign roles"
+      "Standardizing work schedules across the team",
+      "Delegating decisions to the most experienced members",
+      "Increasing formal supervision of individual tasks"
     ],
     "correct": 0,
     "explanation": "Inclusion means creating conditions in which diverse members can participate and have their contributions valued. Equal opportunity to contribute supports this.",
     "reasons": [
       "The leader actively supports participation.",
-      "Suppressing differences undermines inclusion.",
-      "Segregation can create barriers.",
-      "Stereotyping substitutes group assumptions for individual abilities."
+      "Standard schedules address operational consistency, not meaningful involvement in decisions.",
+      "Delegating to a limited group does not by itself enable participation from all staff.",
+      "Task supervision emphasizes monitoring, not the opportunity to contribute diverse perspectives."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -5475,17 +5475,17 @@
     "question": "A department head admits a decision was mistaken, explains the values guiding the correction and invites contrary evidence. Which characteristic best fits authentic leadership?",
     "options": [
       "Self-awareness and relational transparency",
-      "Avoiding personal accountability",
-      "Withholding contrary evidence",
-      "Using fear to gain agreement"
+      "Contingent reward",
+      "Initiating structure",
+      "Directive leadership"
     ],
     "correct": 0,
     "explanation": "Authentic leadership includes awareness of one's limitations and transparent, values-based relationships. Acknowledging an error and inviting evidence demonstrates these characteristics.",
     "reasons": [
       "Acknowledging mistakes and explaining values show transparency and self-awareness.",
-      "Avoiding accountability contradicts authenticity.",
-      "Withholding evidence reduces transparency.",
-      "Fear-based agreement is coercive rather than authentic."
+      "Contingent reward links performance with agreed rewards; no such exchange is described.",
+      "Initiating structure emphasizes organizing work and clarifying responsibilities, not transparent reflection on a mistake.",
+      "Giving instructions is not the emphasis of this example; the leader acknowledges limitations and invites contrary views."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -5498,18 +5498,18 @@
     "topic": "Ethical leadership",
     "question": "A supervisor discovers that a high-performing employee falsified routine reports. She applies the same fair investigation process used for other staff and communicates the importance of honesty. Which emphasis is illustrated?",
     "options": [
-      "Rewarding only short-term outcomes",
-      "Preserving prestige over ethics",
+      "Contingent reward",
+      "Laissez-faire leadership",
       "Ethical leadership",
-      "Abandoning accountability"
+      "Initiating structure"
     ],
     "correct": 2,
     "explanation": "Ethical leadership combines personal example with setting and reinforcing standards of ethical conduct. Fair treatment and clear communication signal that integrity matters alongside performance.",
     "reasons": [
-      "Short-term results alone ignore misconduct.",
-      "Protecting status would undermine fairness.",
+      "The situation describes fair enforcement of integrity standards, not an exchange of rewards for performance.",
+      "Laissez-faire leadership involves little active intervention, while the supervisor investigates and reinforces standards.",
       "The supervisor models and reinforces ethical standards.",
-      "A fair investigation supports accountability."
+      "Initiating structure organizes tasks and responsibilities; integrity and fair treatment are the central features here."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -5522,18 +5522,18 @@
     "topic": "Leader-member exchange",
     "question": "According to leader-member exchange theory, which managerial action best supports building high-quality relationships with members of a team?",
     "options": [
-      "Providing secret privileges to favorites",
+      "Use formal rank as the main basis for assigning trust",
       "Developing mutual trust, respect and reliable support across team members",
-      "Avoiding all informal communication",
-      "Using only threats to enforce performance"
+      "Limit communication to written performance targets",
+      "Offer contingent rewards for every completed task"
     ],
     "correct": 1,
     "explanation": "Leader-member exchange theory emphasizes the quality of leader-follower relationships. Mutual trust, respect and obligation foster effective exchanges.",
     "reasons": [
-      "Favoritism can create unfair differences.",
+      "Formal rank is not sufficient to develop the relational trust central to high-quality exchanges.",
       "Mutual trust and respect improve relationships.",
-      "Avoiding communication impedes a relationship.",
-      "Threats do not develop mutual trust."
+      "Formal targets can clarify expectations but do not alone foster high-quality interpersonal relationships.",
+      "Performance-reward exchanges may motivate tasks, but are not the principal basis of a high-quality leader-member relationship."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -5714,18 +5714,18 @@
     "topic": "Resistance to change",
     "question": "Employees resist automation because they fear losing their jobs. Which management response most directly addresses this concern without promising outcomes it cannot guarantee?",
     "options": [
-      "Ignore the fear",
+      "Focus communication only on the technical benefits of automation",
       "Discuss likely job impacts honestly and offer realistic retraining support",
-      "Announce guaranteed employment without evidence",
-      "Punish employees for asking questions"
+      "Increase the frequency of progress reports on implementation",
+      "Offer a short orientation to the new software only"
     ],
     "correct": 1,
     "explanation": "Resistance can arise from fear of economic loss. Honest discussion, realistic support and retraining address the concern while avoiding unsupported assurances.",
     "reasons": [
-      "Ignoring fear may heighten uncertainty.",
+      "Technical benefits do not directly address employees’ fear of losing their jobs.",
       "Discussing effects and providing support addresses the underlying concern.",
-      "Unsupported guarantees risk breaking trust.",
-      "Punishing questions prevents useful dialogue."
+      "Progress reports may reduce general uncertainty but do not directly clarify job impacts or offer support.",
+      "Software orientation can build skills, but by itself does not address employment concerns or longer-term retraining."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -5738,17 +5738,17 @@
     "topic": "Change participation",
     "question": "Office employees have useful knowledge of a current process but worry that a new workflow will cause delays. Which action can both improve the redesign and reduce resistance?",
     "options": [
-      "Introduce it secretly",
-      "Require unconditional acceptance immediately",
-      "Exclude employees from testing",
+      "Have the project team finalize the design using process records alone",
+      "Explain the finalized workflow after implementation",
+      "Use a technical pilot without involving the affected employees",
       "Involve affected employees in designing and piloting the workflow"
     ],
     "correct": 3,
     "explanation": "Participation allows employees to contribute practical knowledge and develop ownership of a change. A pilot provides a way to identify problems before wider rollout.",
     "reasons": [
-      "Secrecy prevents feedback and increases uncertainty.",
-      "Enforced acceptance does not improve design insight.",
-      "Excluding users loses practical knowledge.",
+      "Process records can be valuable but exclude the practical experience of the affected employees.",
+      "Information after implementation does not give staff a role in identifying design problems beforehand.",
+      "A technical pilot might identify system problems but cannot capture firsthand user knowledge or build their ownership.",
       "Employee involvement develops both ownership and better information."
     ],
     "difficulty": "Medium",
@@ -5860,7 +5860,7 @@
     "options": [
       "Check adoption and identify barriers to sustaining the change",
       "Estimate licensing costs of the software",
-      "Estimate the total licensing cost",
+      "Estimate the original project’s implementation cost",
       "Count staff who attended the initial training"
     ],
     "correct": 0,
@@ -5868,7 +5868,7 @@
     "reasons": [
       "Monitoring shows adoption and possible barriers.",
       "Licensing costs are financial data, not evidence of ongoing use.",
-      "Licensing costs concern expenditure, not whether employees continue using the new process.",
+      "Implementation cost is relevant to spending control, not whether employees sustain the new method.",
       "Training attendance alone does not show whether employees sustain the changed practice."
     ],
     "difficulty": "Medium",
@@ -5979,17 +5979,17 @@
     "question": "An inventory program permits users to enter a negative received quantity for an ordinary new delivery, even though the field cannot logically be negative in this workflow. Which control would directly prevent this error?",
     "options": [
       "Input validation limiting quantities to allowed nonnegative values",
-      "A larger monitor",
-      "An additional report password",
-      "Changing the report font"
+      "Generate an exception report after delivery records are saved",
+      "Limit editing of supplier master records to authorized staff",
+      "Back up delivery records at the end of each day"
     ],
     "correct": 0,
     "explanation": "Input validation checks that entered values meet business rules before storing them. Restricting ordinary delivery quantities to nonnegative values prevents this logically invalid entry.",
     "reasons": [
       "A rule can reject negative quantities immediately.",
-      "A monitor does not enforce data rules.",
-      "Report access restrictions do not validate quantity fields.",
-      "Typography does not change data validity."
+      "An exception report can identify invalid entries afterward, but it does not prevent their entry.",
+      "Supplier access controls do not establish acceptable values for the delivery quantity field.",
+      "Backups support recovery but can preserve invalid entries if those entries are not checked first."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -6075,17 +6075,17 @@
     "question": "A wholesaler needs to coordinate orders, stock levels and expected deliveries with suppliers across multiple organizations. Which business information system is most directly focused on this coordination?",
     "options": [
       "Supply chain management system",
-      "Word processor",
-      "Recruitment tracking system",
-      "Personal calendar"
+      "Customer relationship management system",
+      "Human resource information system",
+      "Financial reporting system"
     ],
     "correct": 0,
     "explanation": "Supply chain management systems support coordination of products, information and activities across suppliers and distributors. The stated goal is synchronizing replenishment and delivery.",
     "reasons": [
       "SCM addresses inter-organizational coordination.",
-      "A word processor creates documents.",
-      "Recruitment systems support hiring.",
-      "A calendar does not integrate supply chain records."
+      "CRM supports customer interactions and sales rather than coordinating supplier replenishment and deliveries.",
+      "HRIS supports workforce-related activities rather than supplier coordination.",
+      "A reporting system summarizes financial data; it does not directly coordinate orders and stock across suppliers."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -6098,18 +6098,18 @@
     "topic": "Business intelligence",
     "question": "An analyst combines several years of sales records to identify regional sales trends and visualize patterns for planning. Which application is most directly associated with this analytical task?",
     "options": [
-      "Routine keyboard data entry",
-      "Basic document editing",
+      "Transaction processing",
+      "Database backup and recovery",
       "Business intelligence",
-      "Physical equipment inventory only"
+      "Master data management"
     ],
     "correct": 2,
     "explanation": "Business intelligence uses data analysis and presentation to support understanding and decision-making. Trend analysis and visualization are typical BI tasks.",
     "reasons": [
-      "Data entry captures records, but does not analyze trends.",
-      "Document editing is not analytical processing.",
+      "Transaction processing records routine events; it does not primarily analyze multiyear trends.",
+      "Backup and recovery protect records against data loss rather than visualizing trends.",
       "BI turns records into actionable insights.",
-      "Physical inventory alone does not analyze sales trends."
+      "Master data management helps maintain consistent core records, not primarily analyze historical sales patterns."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -6147,16 +6147,16 @@
     "question": "A company gives verified suppliers access to a restricted online portal for viewing available purchase orders, while ordinary members of the public cannot access it. Which network concept most closely describes the arrangement?",
     "options": [
       "Public website",
-      "Local printer connection",
-      "Isolated personal database",
+      "A private intranet",
+      "A local area network",
       "Extranet"
     ],
     "correct": 3,
     "explanation": "An extranet provides selected external partners with controlled access to organizational information or services. Unlike a public website, the portal is restricted to authorized suppliers.",
     "reasons": [
       "A public website is available to general visitors.",
-      "Printer connectivity does not define external partner access.",
-      "An isolated database does not provide controlled external access.",
+      "An intranet is primarily for authorized members inside an organization; an extranet provides controlled access to outside partners.",
+      "A local area network connects devices in a limited geographic area; the case emphasizes controlled access for external partners.",
       "Authorized outside partners access selected resources."
     ],
     "difficulty": "Medium",
@@ -6171,17 +6171,17 @@
     "question": "A clerk needs to view stock but has no job-related reason to edit supplier bank details. Which access-control principle should the company apply?",
     "options": [
       "Least privilege",
-      "Unlimited access for convenience",
-      "Shared supervisor login",
-      "Allowing all edits but hiding them from reports"
+      "Role rotation",
+      "Multifactor authentication",
+      "Audit logging"
     ],
     "correct": 0,
     "explanation": "Least privilege gives users only access necessary for their assigned work. A stock clerk should not receive authority to change unrelated sensitive payment details.",
     "reasons": [
       "Restricting permissions to job needs limits unauthorized actions.",
-      "Unlimited access exposes unnecessary information and functions.",
-      "Shared identities weaken accountability.",
-      "Hiding edits does not prevent unauthorized changes."
+      "Periodically rotating duties may affect staffing risk but does not directly restrict current permissions to job needs.",
+      "Authentication verifies identity more securely but does not determine which functions the user may access.",
+      "Logging provides a record of actions; it does not itself restrict unauthorized editing."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -6267,17 +6267,17 @@
     "question": "A bank maps how customer requests move through three departments, identifies repeated approvals and redesigns the sequence before changing the software. What principle is most directly demonstrated?",
     "options": [
       "Analyze and improve the business process before automating it",
-      "Buy the most expensive software first",
-      "Retain every existing step regardless of purpose",
-      "Measure success only by computer count"
+      "Automate the current workflow without redesign",
+      "Standardize the software before analyzing the process",
+      "Conduct a postimplementation performance evaluation"
     ],
     "correct": 0,
     "explanation": "Information systems support business processes. Understanding the current workflow and removing unnecessary steps before automation helps avoid digitizing existing inefficiencies.",
     "reasons": [
       "Process analysis and improvement inform useful automation.",
-      "Higher price does not guarantee better workflows.",
-      "Unnecessary steps can be eliminated.",
-      "Computer count does not establish process effectiveness."
+      "Automating each existing step can preserve unnecessary approvals.",
+      "Software standardization can be valuable, but the case starts by analyzing and redesigning the business workflow.",
+      "A postimplementation evaluation measures results after deployment, whereas this analysis occurs before changing software."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -6314,18 +6314,18 @@
     "topic": "Opportunity recognition",
     "question": "A repair shop notices that many office workers cannot visit during normal business hours. The owner considers an evening pickup service. Which part of entrepreneurial thinking is this?",
     "options": [
-      "Setting employee salaries",
-      "Preparing a tax return",
+      "Developing the venture’s operating budget",
+      "Evaluating an existing service’s financial performance",
       "Recognizing an unmet need",
-      "Recording sunk costs"
+      "Establishing a business partnership"
     ],
     "correct": 2,
     "explanation": "An opportunity starts with an identifiable customer problem. Workers have difficulty accessing the existing service, so an evening option may meet a need that is not being served. The owner should still test willingness to pay before investing.",
     "reasons": [
-      "Pay decisions concern internal compensation, not opportunity identification.",
-      "Tax reporting is an administrative activity rather than identifying a potential service.",
+      "Budget preparation estimates resource needs after an opportunity is identified.",
+      "The owner recognizes a customer access problem; financial performance is not yet being evaluated.",
       "Correct: An opportunity starts with an identifiable customer problem.",
-      "Sunk costs are past expenditures that cannot be recovered, not a market need."
+      "No partnership arrangement is described."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -6338,17 +6338,17 @@
     "topic": "Value proposition",
     "question": "A startup promises to deliver fresh vegetables to busy households in reusable packaging on the day they order. What does this promise describe?",
     "options": [
-      "Accounting ledger",
-      "Organizational chart",
-      "Share register",
+      "Revenue model",
+      "Customer segment",
+      "Distribution channel",
       "Value proposition"
     ],
     "correct": 3,
     "explanation": "A value proposition explains why a particular customer would choose an offer. Here the proposed benefits are convenience, freshness, speed and reusable packaging. It should be supported by actual service performance.",
     "reasons": [
-      "A ledger records financial transactions rather than customer benefits.",
-      "An organizational chart describes reporting relationships and job roles.",
-      "A share register identifies ownership interests, not the value offered to customers.",
+      "A revenue model explains how the venture earns money, not the specific customer benefits promised.",
+      "A segment identifies the target customers, while the promise states the benefits offered to them.",
+      "A distribution channel describes how the offer reaches customers; the promise describes the value they receive.",
       "Correct: A value proposition explains why a particular customer would choose an offer."
     ],
     "difficulty": "Easy",
@@ -6362,18 +6362,18 @@
     "topic": "Business models",
     "question": "A founder describes a service that will charge customers monthly, use freelance technicians and reach users through a mobile application. What broader concept connects these choices?",
     "options": [
-      "Customer complaint log",
+      "Revenue model alone",
       "Business model",
-      "Product name",
-      "Employee attendance system"
+      "Marketing communication plan",
+      "Organizational structure"
     ],
     "correct": 1,
     "explanation": "A business model describes how a venture creates, delivers and captures value. Monthly fees describe revenue, freelance technicians help deliver the service, and the application provides a customer channel. Together these explain how the enterprise will operate.",
     "reasons": [
-      "A complaint log records dissatisfaction rather than the model of operation.",
+      "The revenue model covers how money is earned, not all the delivery and channel decisions described.",
       "Correct: A business model describes how a venture creates, delivers and captures value.",
-      "A name identifies a product but does not explain its delivery or revenue.",
-      "Attendance systems track work time but do not define how value is captured."
+      "A communication plan focuses on attracting customers rather than the complete operating and revenue arrangement.",
+      "Structure defines roles and relationships, but does not describe all the means of creating, delivering and capturing value."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -6608,7 +6608,7 @@
       "3,000 birr"
     ],
     "correct": 0,
-    "explanation": "Customer acquisition cost equals acquisition spending divided by customers acquired. The calculation is 18,000 / 60 = 300 birr per new paying customer. The venture should compare this with the margin expected over each customer relationship, not just revenue.",
+    "explanation": "Customer acquisition cost = acquisition spending ÷ number of customers acquired. Divide 18,000 birr by 60 new paying customers: 300 birr per customer. Compare this amount with the expected contribution or margin over each customer relationship, not gross revenue alone.",
     "reasons": [
       "Correct: Customer acquisition cost equals acquisition spending divided by customers acquired.",
       "This is the customer count, not a cost per customer.",
@@ -6674,18 +6674,18 @@
     "topic": "Social entrepreneurship",
     "question": "A venture sells low-cost solar study lamps and uses its surplus to extend access to remote learners. Its founders measure both financial sustainability and social impact. Which description best fits?",
     "options": [
-      "Traditional payroll administration",
+      "Lifestyle entrepreneurship",
       "Social entrepreneurship",
-      "Short-term inventory speculation",
-      "Pure asset liquidation"
+      "Corporate intrapreneurship",
+      "Conventional profit-maximizing entrepreneurship"
     ],
     "correct": 1,
     "explanation": "Social entrepreneurship uses entrepreneurial methods to address a social need while seeking a sustainable way to operate. Financial sustainability and social outcomes both matter in this example. It is not defined only by whether the venture distributes profits.",
     "reasons": [
-      "Payroll is a support function and does not describe a mission-led venture.",
+      "A lifestyle venture primarily supports the owner’s preferred way of life, not necessarily the social mission described.",
       "Correct: Social entrepreneurship uses entrepreneurial methods to address a social need while seeking a sustainable way to operate.",
-      "Speculation in inventory focuses on price changes rather than the described social purpose.",
-      "Selling off assets is not the same as developing a sustainable solution to a social problem."
+      "Intrapreneurship is entrepreneurial initiative within an established organization; the case describes a mission-led venture.",
+      "Financial goals may matter here, but the case explicitly emphasizes a social mission as well."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -6699,17 +6699,17 @@
     "question": "A local startup has a trusted network of trained repair technicians who can respond faster than alternatives. Customers repeatedly choose it for this reliability. What business concept is most directly illustrated?",
     "options": [
       "Competitive advantage",
-      "Outstanding tax liability",
-      "An abandoned market segment",
-      "An increase in bookkeeping complexity"
+      "Economies of scale",
+      "Market segmentation",
+      "Market penetration"
     ],
     "correct": 0,
     "explanation": "A competitive advantage gives a business a reason customers prefer it or allows it to operate better than competitors. The trusted technician network and quick responses provide a valuable service distinction. The advantage must be sustained through reliable delivery.",
     "reasons": [
       "Correct: A competitive advantage gives a business a reason customers prefer it or allows it to operate better than competitors.",
-      "A tax liability is an amount owed, not a benefit customers value.",
-      "Customers are actively choosing the service, so the segment is not abandoned.",
-      "More complex records do not explain customer preference."
+      "Economies of scale involve falling average cost as output expands; no cost or scale evidence is given.",
+      "Segmentation divides buyers into groups, rather than explaining why customers prefer this particular provider.",
+      "Market penetration aims to increase sales in existing markets, not explain the distinctive reliability customers value."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -6722,17 +6722,17 @@
     "topic": "Entrepreneurial risk",
     "question": "A founder is uncertain whether imported materials will remain available. She identifies a reliable second supplier before launching. Which risk response is she using?",
     "options": [
-      "Ignoring the risk",
-      "Automatically shifting all responsibility to the customer",
-      "Eliminating the need for inventory management",
+      "Accepting the risk",
+      "Transferring the risk through insurance",
+      "Avoiding the risk by abandoning the venture",
       "Reducing exposure through a backup supplier"
     ],
     "correct": 3,
     "explanation": "Risk reduction uses actions to lower the probability or impact of a negative outcome. A backup supplier reduces dependence on one source and may allow continued production during disruption. It does not remove every supply risk.",
     "reasons": [
-      "The founder actively takes action rather than ignoring the uncertainty.",
-      "The backup arrangement does not transfer every loss to customers.",
-      "A second supplier may help continuity but inventory decisions are still necessary.",
+      "Risk acceptance involves tolerating exposure rather than taking steps to reduce reliance on a supplier.",
+      "Insurance may transfer financial consequences, but it does not describe arranging a second supplier.",
+      "Risk avoidance would remove the relevant activity; the founder intends to launch with another source.",
       "Correct: Risk reduction uses actions to lower the probability or impact of a negative outcome."
     ],
     "difficulty": "Medium",
@@ -6770,18 +6770,18 @@
     "topic": "Channels",
     "question": "A producer decides to sell its jams through neighborhood grocery stores instead of opening its own retail outlet. Which business model element does this decision primarily change?",
     "options": [
-      "The business purpose automatically",
+      "Customer relationships",
       "Distribution channels",
-      "The founder’s personality",
-      "The type of raw fruit necessarily used"
+      "Value proposition",
+      "Key resources"
     ],
     "correct": 1,
     "explanation": "Channels describe how customers learn about, obtain and receive a venture’s value proposition. Grocery stores act as intermediaries through which the jams reach shoppers. The change concerns delivery rather than changing the jam itself.",
     "reasons": [
-      "The purpose of selling jams may remain unchanged even with a different channel.",
+      "Customer relationships concern how the venture interacts with customers; the move primarily changes the route to market.",
       "Correct: Channels describe how customers learn about, obtain and receive a venture’s value proposition.",
-      "A distribution decision concerns how the product reaches customers, not personality.",
-      "The producer can retain the same recipe while changing the channel."
+      "The benefits of the jams need not change when the sales outlet changes.",
+      "Resources are assets and capabilities that support the business; the described decision changes how consumers obtain the product."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -6819,17 +6819,17 @@
     "question": "A tutoring venture is growing. Each new customer currently requires the founder to provide every lesson personally. Which action would most directly improve its ability to scale?",
     "options": [
       "Train additional tutors using a repeatable lesson system",
-      "Remove all teaching standards",
-      "Stop accepting all new students",
-      "Require the founder to teach every additional lesson"
+      "Increase advertising while retaining the same teaching arrangements",
+      "Raise prices while keeping all lessons with the founder",
+      "Extend the founder’s working hours for each additional student"
     ],
     "correct": 0,
     "explanation": "Scalability means serving more customers without a proportional bottleneck in the founder’s own time. A repeatable lesson system and trained tutors distribute the work while supporting consistency. Quality controls are still important as the operation grows.",
     "reasons": [
       "Correct: Scalability means serving more customers without a proportional bottleneck in the founder’s own time.",
-      "Removing standards may harm consistency and does not create a repeatable system.",
-      "This limits growth rather than increasing the capacity to serve customers.",
-      "This increases dependence on the founder rather than reducing the capacity bottleneck."
+      "Marketing can attract more customers but does not remove the constraint on teaching capacity.",
+      "Higher prices may affect demand or revenue but do not directly add capacity.",
+      "Longer founder hours increase output only as more personal time becomes available; this retains the bottleneck."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -6986,18 +6986,18 @@
     "topic": "Vision",
     "question": "A hospital’s strategy states that it wishes to become the most trusted regional provider of accessible care over the next decade. What does that statement primarily express?",
     "options": [
-      "A purchasing invoice",
-      "A monthly cash-flow report",
+      "Mission statement",
+      "Operational objective",
       "Organizational vision",
-      "An employee attendance target"
+      "Core values statement"
     ],
     "correct": 2,
     "explanation": "A vision describes a desired future state and guides long-term direction. Becoming the most trusted provider is an aspiration about what the hospital wants to become. A mission instead usually explains its current reason for existence.",
     "reasons": [
-      "An invoice records a purchase or payment request.",
-      "A cash-flow report describes financial movement during a period.",
+      "A mission normally explains the current purpose and beneficiaries rather than a desired future position.",
+      "An operational objective specifies an actionable short-term target; the statement is a broad long-term aspiration.",
       "Correct: A vision describes a desired future state and guides long-term direction.",
-      "Attendance targets are specific operational measures, not a broad future aspiration."
+      "Values describe principles guiding behavior, not primarily what the organization hopes to become."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -7010,18 +7010,18 @@
     "topic": "Mission",
     "question": "A cooperative describes its purpose as helping small producers sell goods and obtain inputs at fair prices. Which strategic statement best fits this wording?",
     "options": [
-      "Daily attendance register",
+      "Vision statement",
       "Mission statement",
-      "Project completion certificate",
-      "Marketing expense report"
+      "Strategic objective",
+      "Core values statement"
     ],
     "correct": 1,
     "explanation": "A mission states why an organization exists and whom it serves. The cooperative identifies the service and beneficiaries central to its purpose. Its future ambition might be expressed separately as a vision.",
     "reasons": [
-      "An attendance register tracks staff presence.",
+      "A vision describes a desired future state; the statement identifies the cooperative’s present purpose.",
       "Correct: A mission states why an organization exists and whom it serves.",
-      "A completion certificate confirms work has been finished, not the organization’s reason for existence.",
-      "An expense report records spending rather than organizational purpose."
+      "An objective specifies a result to be achieved; the statement instead explains why the organization exists.",
+      "Values express guiding beliefs; the statement identifies services and beneficiaries."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -7059,17 +7059,17 @@
     "question": "A firm considers how new road construction, fuel prices, and changing customer lifestyles might affect future demand. Which framework helps organize broad external environmental factors?",
     "options": [
       "PESTEL analysis",
-      "A statement of owner equity",
-      "A production shift schedule",
-      "An employee appraisal checklist"
+      "Value chain analysis",
+      "VRIO analysis",
+      "Break-even analysis"
     ],
     "correct": 0,
     "explanation": "PESTEL groups macro-environmental influences such as political, economic, social, technological, environmental and legal factors. Fuel prices and lifestyle changes are external forces the organization should anticipate. The framework is not primarily for internal accounting.",
     "reasons": [
       "Correct: PESTEL groups macro-environmental influences such as political, economic, social, technological, environmental and legal factors.",
-      "This describes financial ownership changes, not external environment.",
-      "This allocates working times for operations.",
-      "This evaluates staff performance rather than macro-environmental influences."
+      "The value chain examines activities within the process of creating and delivering customer value.",
+      "VRIO assesses an organization’s resources and capabilities rather than broad environmental trends.",
+      "Break-even analysis assesses the sales needed to cover costs, not the wider external environment."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -7083,17 +7083,17 @@
     "question": "A packaging supplier has only two major supermarket customers. Both customers can easily switch to many competing suppliers. Which industry force is likely especially strong?",
     "options": [
       "Supplier bargaining power",
-      "Internal employee rivalry",
+      "Rivalry among existing competitors",
       "Buyer bargaining power",
-      "Threat of new entrants only"
+      "Threat of new entrants"
     ],
     "correct": 2,
     "explanation": "Few important customers and plentiful alternatives give those buyers leverage to negotiate price or service terms. The supplier risks losing substantial sales if a major customer switches. This is buyer power rather than the power of suppliers.",
     "reasons": [
       "The leverage described belongs to customers purchasing packaging, not input providers.",
-      "Porter’s industry force concerns market participants rather than competition between coworkers.",
+      "Rivalry concerns competing suppliers; the scenario focuses on the leverage of their major buyers.",
       "Correct: Few important customers and plentiful alternatives give those buyers leverage to negotiate price or service terms.",
-      "New-entry pressure may exist, but switching by the current major customers is the issue described."
+      "Entry pressure is not the principal issue; existing customers can readily switch suppliers."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -7106,18 +7106,18 @@
     "topic": "Five forces: substitutes",
     "question": "Customers previously paid to travel between towns for some meetings. Increasing use of videoconferencing now provides an alternative that satisfies the meeting need. Which competitive force best describes this pressure on transport providers?",
     "options": [
-      "Threat of transport firms only",
+      "Rivalry among existing transport providers",
       "Threat of substitutes",
-      "A decline in internal machine capacity",
-      "Bargaining power of workers"
+      "Threat of new transport providers",
+      "Bargaining power of suppliers"
     ],
     "correct": 1,
     "explanation": "Substitutes meet a similar customer need with a different type of product or service. Videoconferencing can replace some trips by allowing meetings remotely. Direct rivals would normally provide competing transport services.",
     "reasons": [
-      "The pressure comes from another type of service rather than a direct transportation entrant.",
+      "Rivalry among transport companies concerns direct competitors, not a different service meeting the same need.",
       "Correct: Substitutes meet a similar customer need with a different type of product or service.",
-      "No reduction in the provider’s productive equipment is described.",
-      "The scenario focuses on how customers meet their need, not employee leverage."
+      "New transport entrants would enter the transport industry, unlike videoconferencing as an alternative.",
+      "Supplier power concerns the leverage of those supplying inputs to transport providers."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -7178,17 +7178,17 @@
     "topic": "Value chain",
     "question": "A business maps receiving inputs, producing goods, delivering orders, marketing, and after-sales service to identify where customer value is created. Which analysis is it using?",
     "options": [
-      "A supplier invoice register",
-      "Employee personality testing",
-      "Cash reconciliation",
+      "PESTEL analysis",
+      "Industry five-forces analysis",
+      "Portfolio analysis",
       "Value chain analysis"
     ],
     "correct": 3,
     "explanation": "Value chain analysis examines activities involved in creating and delivering customer value, including operations, logistics, marketing and service. It helps identify potential cost or differentiation advantages. It is broader than recording financial balances.",
     "reasons": [
-      "An invoice register records transactions but does not analyze how value is created.",
-      "Personality tests assess individuals rather than linked business activities.",
-      "Cash reconciliation compares financial records and balances, not value-creating activities.",
+      "PESTEL groups broad environmental influences rather than linked value-creating activities.",
+      "Five-forces analysis examines industry competition rather than the activities performed by the business.",
+      "Portfolio analysis compares businesses or products, rather than mapping the process that creates customer value.",
       "Correct: Value chain analysis examines activities involved in creating and delivering customer value, including operations, logistics, marketing and service."
     ],
     "difficulty": "Medium",
@@ -7226,18 +7226,18 @@
     "topic": "Strategic levels",
     "question": "A company’s senior leaders decide which industries the company should operate in and whether to acquire another business. At which strategic level are these decisions usually made?",
     "options": [
-      "Individual job design",
+      "Business-level strategy",
       "Corporate-level strategy",
-      "Daily operational planning",
-      "Customer complaint handling"
+      "Operational planning",
+      "Functional-level strategy"
     ],
     "correct": 1,
     "explanation": "Corporate strategy concerns the overall scope and portfolio of an organization, including which industries or businesses it enters. Business-level strategy is more about how a particular business competes within its market. Operational decisions implement those directions.",
     "reasons": [
-      "Job design defines individual work tasks and responsibilities.",
+      "Business-level strategy determines how a particular business competes, not which industries the overall organization should enter.",
       "Correct: Corporate strategy concerns the overall scope and portfolio of an organization, including which industries or businesses it enters.",
-      "Daily operations organize immediate work rather than the company’s portfolio.",
-      "Complaint handling is a service activity, not the decision to enter an industry."
+      "Operational planning organizes short-term execution of existing strategic decisions.",
+      "Functional strategy guides departments in supporting broader decisions, rather than selecting the corporate portfolio."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -7370,18 +7370,18 @@
     "topic": "Balanced scorecard",
     "question": "A manager wants to evaluate strategy using not only financial results but also customer satisfaction, internal operational effectiveness and employee learning. Which performance framework includes these perspectives?",
     "options": [
-      "A sole inventory-count system",
+      "Key financial ratio analysis",
       "Balanced scorecard",
-      "A cash-only ledger",
-      "An organizational chart"
+      "Management by objectives",
+      "Benchmarking"
     ],
     "correct": 1,
     "explanation": "The balanced scorecard combines financial performance with nonfinancial perspectives, commonly customer, internal process, and learning and growth. It translates strategy into a set of measures that reveal more than accounting results alone.",
     "reasons": [
-      "Inventory counts measure stock levels, not the full range of strategic performance.",
+      "Financial ratios assess financial performance but do not by themselves incorporate the customer, processes and learning perspectives.",
       "Correct: The balanced scorecard combines financial performance with nonfinancial perspectives, commonly customer, internal process, and learning and growth.",
-      "A cash ledger records financial movements but excludes the other perspectives.",
-      "An organizational chart describes reporting relationships, not these performance indicators."
+      "Management by objectives aligns individual and unit objectives with broader goals, without specifying the balanced scorecard’s four perspectives.",
+      "Benchmarking compares performance or practices against relevant standards rather than specifying these four strategic measurement perspectives."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -7395,17 +7395,17 @@
     "question": "A board has approved a new service strategy, but different departments do not know which tasks they are responsible for and no resources have been allocated. What should management focus on next?",
     "options": [
       "Translating the strategy into assigned actions and resources",
-      "Writing another vision statement without changing responsibilities",
-      "Assuming approval alone guarantees execution",
-      "Only reviewing last year’s tax returns"
+      "Reconsider the organization’s mission and long-term direction",
+      "Conduct another external environmental assessment",
+      "Begin a final evaluation of achieved results"
     ],
     "correct": 0,
     "explanation": "Implementation makes a strategic decision operational through responsibilities, resources, timelines and coordination. Without these, an approved plan may remain an intention. Progress indicators can help management evaluate whether actions are delivering the intended results.",
     "reasons": [
       "Correct: Implementation makes a strategic decision operational through responsibilities, resources, timelines and coordination.",
-      "A new vision alone does not solve the implementation gap.",
-      "Approving strategy is not the same as carrying out required activities.",
-      "Tax records may provide information, but they do not establish actions and resources for the plan."
+      "The board has already approved the service strategy; reconsidering direction does not address missing tasks and resources.",
+      "Environmental assessment informs strategic choices, but the problem described is the lack of implementation arrangements.",
+      "Evaluation of outcomes comes after actions are undertaken; the stated plan lacks implementation resources."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -7443,16 +7443,16 @@
     "question": "A retailer creates separate plans for possible fuel-price increases, normal conditions and fuel-price decreases. It then assesses how each scenario might affect costs and demand. Which planning method is this?",
     "options": [
       "A single-point forecast",
-      "An employee ranking system",
-      "A fixed inventory audit",
+      "Trend extrapolation",
+      "Contingency budgeting for one predefined disruption",
       "Scenario planning"
     ],
     "correct": 3,
     "explanation": "Scenario planning considers different plausible future conditions and how an organization could respond. It helps prepare for uncertainty rather than relying entirely on one forecast. The retailer assesses three distinct futures affecting its strategic choices.",
     "reasons": [
       "A single-point forecast gives one expected outcome instead of examining multiple possible futures.",
-      "Ranking staff performance is unrelated to alternative future conditions.",
-      "An audit checks existing records and stock accuracy, not possible future environments.",
+      "Trend extrapolation projects a historical pattern forward; the case compares alternative future conditions.",
+      "A contingency budget allocates funds for a particular possible event; the question describes broader alternative strategic futures.",
       "Correct: Scenario planning considers different plausible future conditions and how an organization could respond."
     ],
     "difficulty": "Medium",
@@ -7514,18 +7514,18 @@
     "topic": "Core competence",
     "question": "A manufacturer has years of experience designing compact, energy-efficient motors and can use this knowledge across several product lines. Which concept best describes this shared capability?",
     "options": [
-      "A current liability",
+      "A physical resource",
       "Core competence",
-      "A market forecast",
-      "A customer invoice"
+      "A marketing competence restricted to one product line",
+      "A financial resource"
     ],
     "correct": 1,
     "explanation": "A core competence is an important combination of knowledge and capabilities that can support value creation across products or markets. The firm’s motor design knowledge is transferable across its product lines. A single ordinary asset is less likely to meet this description.",
     "reasons": [
-      "A current liability is a short-term financial obligation rather than know-how.",
+      "The stated capability is accumulated know-how used across products, rather than a single physical asset.",
       "Correct: A core competence is an important combination of knowledge and capabilities that can support value creation across products or markets.",
-      "A forecast estimates future conditions rather than organizational capability.",
-      "An invoice documents a transaction and does not capture transferable expertise."
+      "The capability concerns engineering and is useful across several products, not a narrow marketing skill.",
+      "Financial resources include capital and funds; motor design knowledge is an organizational capability."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -7562,18 +7562,18 @@
     "topic": "Competitive advantage and trade-offs",
     "question": "A courier differentiates itself by guaranteeing same-day delivery in one city. Its manager considers expanding nationally but knows the expansion would undermine the promise without substantial new resources. What should the manager evaluate first?",
     "options": [
-      "Whether costs cease to matter once the market grows",
+      "Whether geographic expansion will increase total sales regardless of its cost",
       "Whether expansion fits the current competitive position and resources",
-      "Whether the existing promise can be ignored",
-      "Whether a larger area always creates an advantage"
+      "Whether the new market’s size alone justifies abandoning the same-day service promise",
+      "Whether the current city’s resources can be assumed sufficient for national operations"
     ],
     "correct": 1,
     "explanation": "Strategic fit concerns alignment between a proposed action, the organization’s capabilities and its chosen competitive position. National expansion could damage the reliability that attracts customers if capacity is inadequate. Management should assess this trade-off before committing.",
     "reasons": [
-      "Costs and resources remain important when deciding whether and how to expand.",
+      "Sales alone cannot establish whether the expansion supports the existing competitive position.",
       "Correct: Strategic fit concerns alignment between a proposed action, the organization’s capabilities and its chosen competitive position.",
-      "Ignoring a customer promise may undermine differentiation and trust.",
-      "Geographic expansion can add revenue opportunities, but it is not automatically advantageous."
+      "A larger market does not by itself justify sacrificing the advantage on which existing demand depends.",
+      "Resource requirements must be evaluated, not assumed unchanged when operating at a larger scale."
     ],
     "difficulty": "Hard",
     "source": "Original Kid practice question; not an official examination item.",
@@ -7611,17 +7611,17 @@
     "question": "A college authorizes a project to install a new student registration system. The sponsor signs a brief document stating the purpose, initial scope and authority of the project manager. What is this document?",
     "options": [
       "Project charter",
-      "Salary payment sheet",
-      "Final delivery receipt",
-      "Detailed test script"
+      "Project budget",
+      "Project closure report",
+      "Detailed project schedule"
     ],
     "correct": 0,
     "explanation": "A project charter formally authorizes a project and provides its high-level purpose, initial scope and authority. It gives the manager a basis to begin planning. It is not the detailed work schedule or a final acceptance certificate.",
     "reasons": [
       "Correct: A project charter formally authorizes a project and provides its high-level purpose, initial scope and authority.",
-      "A payment sheet records compensation rather than project authority.",
-      "A delivery receipt typically follows provision of an item or service, not project authorization.",
-      "A test script defines how a feature will be tested rather than authorizing a project."
+      "A budget establishes estimated or approved costs, not the authority to start a project.",
+      "A closure report records final outcomes and completion rather than initial authorization.",
+      "A schedule specifies activities, sequence and timing; it does not formally authorize the project."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -7658,18 +7658,18 @@
     "topic": "Scope definition",
     "question": "A project team is asked to develop an attendance system for one campus, including student sign-in and reporting, but excluding payroll. What does this statement primarily define?",
     "options": [
-      "Employee performance score",
-      "Project sponsor’s private budget",
+      "Project schedule",
+      "Project budget",
       "Project scope",
-      "Vendor selection criteria"
+      "Project quality standards"
     ],
     "correct": 2,
     "explanation": "Project scope outlines what work and deliverables are included and what is explicitly excluded. Naming sign-in and reporting while excluding payroll sets a boundary for planning and acceptance. It helps avoid disagreements about extra work.",
     "reasons": [
-      "No performance measurement for staff is included.",
-      "The statement specifies work boundaries rather than private finances.",
+      "A schedule specifies activity timing rather than the boundaries of the work.",
+      "A budget specifies planned costs rather than what the work includes or excludes.",
       "Correct: Project scope outlines what work and deliverables are included and what is explicitly excluded.",
-      "No standards for selecting a supplier are stated."
+      "Quality standards specify required levels of performance, not the overall boundary of work."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -7682,18 +7682,18 @@
     "topic": "Work breakdown structure",
     "question": "A renovation manager divides the overall project into roofing, flooring, electrical work and painting, then breaks each of these into manageable work packages. What technique is being used?",
     "options": [
-      "An employee turnover analysis",
+      "Responsibility assignment matrix",
       "Work breakdown structure",
-      "A customer segmentation matrix",
-      "Cash collection forecasting"
+      "Network diagram",
+      "Resource breakdown structure"
     ],
     "correct": 1,
     "explanation": "A work breakdown structure decomposes the project scope into increasingly manageable components. It helps estimate work, assign responsibilities and identify deliverables. Decomposition is not necessarily the chronological schedule, since some packages may occur in parallel.",
     "reasons": [
-      "Turnover analysis measures people leaving an organization, not decomposition of work.",
+      "A responsibility matrix assigns people or roles to work; it does not decompose the scope.",
       "Correct: A work breakdown structure decomposes the project scope into increasingly manageable components.",
-      "Segmentation classifies customers rather than project work.",
-      "Cash forecasting estimates receipts, not component deliverables."
+      "A network diagram represents activity dependencies, not the hierarchical decomposition of work.",
+      "A resource breakdown structure classifies resources, rather than decomposing deliverable-oriented work."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -7706,17 +7706,17 @@
     "topic": "Acceptance criteria",
     "question": "A customer will accept a new reporting system only if it produces the agreed five reports and exports each to the specified format. What are these conditions?",
     "options": [
-      "Informal motivational messages",
-      "Unrelated project assumptions",
-      "Procurement invoices",
+      "Quality improvement objectives",
+      "Project assumptions",
+      "Performance reports",
       "Acceptance criteria"
     ],
     "correct": 3,
     "explanation": "Acceptance criteria specify observable conditions an output must satisfy before the customer accepts it. The required reports and formats provide a basis for checking completion. They differ from a team’s general intentions to build a useful product.",
     "reasons": [
-      "Motivational messages do not specify objective conditions for accepting the deliverable.",
-      "These are explicit conditions for accepting the output, not unconfirmed assumptions.",
-      "Invoices request payment rather than define functional acceptance.",
+      "Improvement objectives describe desired improvements, whereas these conditions explicitly determine acceptance.",
+      "Assumptions are planning premises treated as true rather than conditions for accepting outputs.",
+      "Performance reports communicate actual or forecast progress; these conditions specify what the customer will accept.",
       "Correct: Acceptance criteria specify observable conditions an output must satisfy before the customer accepts it."
     ],
     "difficulty": "Easy",
@@ -7731,17 +7731,17 @@
     "question": "After baseline scope is approved, a customer requests an additional notification feature. The work would affect cost and schedule. What is the most appropriate first project management response?",
     "options": [
       "Assess the change and follow the agreed approval process",
-      "Implement the change immediately without recording it",
-      "Replace the entire team without analysis",
-      "Reject every change regardless of value or impact"
+      "Add the feature to the scope baseline before assessing its impact",
+      "Ask the team to implement the feature using existing contingency funds",
+      "Reject the request solely because the baseline is approved"
     ],
     "correct": 0,
     "explanation": "A proposed change should be evaluated for effects on scope, cost, schedule and other constraints before approval or rejection under the agreed procedure. This keeps commitments transparent and the project baseline controlled. Immediate acceptance may create hidden increases in work.",
     "reasons": [
       "Correct: A proposed change should be evaluated for effects on scope, cost, schedule and other constraints before approval or rejection under the agreed procedure.",
-      "Unrecorded extra work can lead to cost and schedule overruns.",
-      "Changing team members does not address the decision about the feature.",
-      "Some changes are valuable; the approval process should consider them on their merits."
+      "The scope baseline should change only after review and approval.",
+      "Availability of contingency does not substitute for assessing and approving a requested scope change.",
+      "An approved baseline does not prohibit authorized changes; assess their effects first."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -7922,18 +7922,18 @@
     "topic": "Cost baseline",
     "question": "A project manager obtains approval for a time-phased budget and uses it to compare actual spending and earned value throughout the project. What does the approved budget represent?",
     "options": [
-      "A risk event already realized",
+      "Actual cost",
       "A cost baseline",
-      "A list of stakeholder preferences",
-      "A supplier’s marketing brochure"
+      "Risk register",
+      "Cost forecast"
     ],
     "correct": 1,
     "explanation": "The cost baseline is the approved, time-phased spending plan used to track cost performance. Comparing actual results against it helps identify deviations. Changes to the baseline should follow agreed control procedures.",
     "reasons": [
-      "A risk event is an uncertainty that occurred; it is not the planned budget.",
+      "Actual cost measures spending already incurred, not the approved spending plan.",
       "Correct: The cost baseline is the approved, time-phased spending plan used to track cost performance.",
-      "Preferences describe needs rather than authorized cost expectations.",
-      "A brochure advertises offers rather than establishing the approved project budget."
+      "A risk register records project uncertainties and responses, not the approved time-phased budget.",
+      "A forecast estimates likely future costs, while the baseline is the approved comparison plan."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -7946,17 +7946,17 @@
     "topic": "Quality assurance and control",
     "question": "A software project team runs tests on completed features to determine whether outputs meet documented requirements. Which quality activity is most directly illustrated?",
     "options": [
-      "Procurement contract negotiation",
-      "Stakeholder identification",
-      "Project authorization",
+      "Quality assurance",
+      "Quality planning",
+      "Process improvement",
       "Quality control"
     ],
     "correct": 3,
     "explanation": "Quality control examines deliverables or results against specified quality requirements to detect defects and nonconformities. Running feature tests directly evaluates the outputs. Quality assurance focuses more on establishing and improving the processes used to produce quality outputs.",
     "reasons": [
-      "Negotiation sets purchasing terms and is not the direct activity shown.",
-      "Identifying interested groups does not test whether the system meets requirements.",
-      "Authorization grants permission to undertake the project, rather than testing outputs.",
+      "Quality assurance primarily evaluates and improves the processes used to produce quality outputs.",
+      "Quality planning specifies relevant requirements and how quality will be achieved.",
+      "Process improvement changes methods to increase effectiveness; these tests directly assess completed outputs.",
       "Correct: Quality control examines deliverables or results against specified quality requirements to detect defects and nonconformities."
     ],
     "difficulty": "Medium",
@@ -8042,17 +8042,17 @@
     "topic": "Risk register",
     "question": "A project team records each possible disruption, its probability, expected impact, assigned owner and planned response. Which project tool contains this information?",
     "options": [
-      "Purchase receipt",
-      "Final acceptance certificate",
-      "Employee contact list",
+      "Issue log",
+      "Stakeholder register",
+      "Change log",
       "Risk register"
     ],
     "correct": 3,
     "explanation": "A risk register captures identified uncertainties and how they will be monitored or addressed. Assigning an owner makes follow-up accountability clear. The register should be updated as risks emerge, change or are resolved.",
     "reasons": [
-      "A receipt records a transaction rather than uncertain future events.",
-      "An acceptance certificate records completion or approval of deliverables, not ongoing risk management.",
-      "A contact list stores details of individuals, not risk assessments and responses.",
+      "An issue log records problems that have already arisen; the listed disruptions are possible future events.",
+      "A stakeholder register records people or groups and related information, not risk-specific assessments and responses.",
+      "A change log tracks proposed or approved changes, not potential disruptions and risk responses.",
       "Correct: A risk register captures identified uncertainties and how they will be monitored or addressed."
     ],
     "difficulty": "Easy",
@@ -8090,18 +8090,18 @@
     "topic": "Communication management",
     "question": "A project has a weekly team meeting, a monthly report to the sponsor and immediate escalation of serious issues to the project manager. Which planning area primarily defines these arrangements?",
     "options": [
-      "Material inventory control",
-      "Equipment maintenance scheduling",
+      "Resource management",
+      "Risk management",
       "Communication management",
-      "Activity duration estimation"
+      "Schedule management"
     ],
     "correct": 2,
     "explanation": "Communication management determines what information stakeholders need, who receives it, how it is delivered and when. Routine reporting and urgent escalation are different communication requirements. Clear communication arrangements reduce confusion and delays.",
     "reasons": [
-      "Inventory planning concerns obtaining and tracking materials, not information flow.",
-      "Equipment maintenance does not explain project stakeholder communication.",
+      "Resource management concerns obtaining and using people, equipment and materials.",
+      "Risk management concerns uncertainty and responses; the scenario specifically sets routine information flows and escalation.",
       "Correct: Communication management determines what information stakeholders need, who receives it, how it is delivered and when.",
-      "Duration estimation predicts how long work will take, not reporting frequency."
+      "Schedule management concerns activity timing, not who receives project information and how."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -8112,7 +8112,7 @@
     "theme": "Innovation, Strategy & Projects",
     "course": "Project Management",
     "topic": "Resource leveling",
-    "question": "Two noncritical tasks are scheduled for the same day and both require the only available technician. The manager moves one task to a later feasible date to resolve the overload. Which scheduling technique is this?",
+    "question": "Two noncritical tasks are scheduled for the same day and require the only available technician. To resolve the resource overload, the manager moves one task to a later feasible date, even if the project completion date must change. Which scheduling technique is this?",
     "options": [
       "Resource leveling",
       "Schedule crashing",
@@ -8139,17 +8139,17 @@
     "question": "A project team delivers a usable portion of an application every two weeks, receives stakeholder feedback and uses the feedback to adjust the next increment. Which approach best fits?",
     "options": [
       "Iterative and incremental development",
-      "A fixed-asset audit",
-      "A single final-delivery-only approach",
-      "Permanent scope freeze at the outset"
+      "Predictive development with a fixed detailed scope",
+      "Sequential development with one final release",
+      "One-pass development with no planned revisions"
     ],
     "correct": 0,
     "explanation": "An iterative and incremental approach develops work in repeated cycles and delivers portions progressively. Feedback from each increment helps refine future work. It is useful when requirements may evolve, while still requiring planning and coordination.",
     "reasons": [
       "Correct: An iterative and incremental approach develops work in repeated cycles and delivers portions progressively.",
-      "Auditing assets is an accounting activity, not a development approach.",
-      "The team delivers usable portions regularly rather than waiting for one final release.",
-      "The feedback is actively used to refine subsequent work, so changes are not permanently excluded."
+      "A predictive approach generally establishes requirements and plans in advance, unlike regular feedback-driven increments.",
+      "The team delivers usable portions regularly, not just a single final release.",
+      "The team repeatedly refines its work using feedback, rather than completing it in one pass."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -8186,18 +8186,18 @@
     "topic": "Lessons learned",
     "question": "At the end of a project, a team discusses which decisions saved time, which assumptions caused problems, and what future teams should do differently. What is the purpose of this activity?",
     "options": [
-      "Repeat the exact same project regardless of outcome",
+      "Conduct a final acceptance test",
       "Capture lessons learned for future projects",
-      "Exclude all evidence of problems",
-      "Calculate only daily wages"
+      "Establish the next project’s scope baseline",
+      "Calculate the final cost variance"
     ],
     "correct": 1,
     "explanation": "Lessons learned document useful experience from success and failure so future teams can avoid repeat mistakes and reuse effective practices. It supports continuous improvement and organizational learning. Lessons can be recorded during the project as well as at closure.",
     "reasons": [
-      "The intent is to improve future decisions, not blindly repeat them.",
+      "Acceptance testing checks whether deliverables meet specified acceptance criteria.",
       "Correct: Lessons learned document useful experience from success and failure so future teams can avoid repeat mistakes and reuse effective practices.",
-      "Documenting problems honestly is important for learning from experience.",
-      "The review considers decisions, assumptions and improvement rather than payroll alone."
+      "The discussion captures experience rather than approving a new scope baseline.",
+      "Cost variance compares earned value with actual cost; the discussion covers broader experience."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -8282,18 +8282,18 @@
     "topic": "Research questions",
     "question": "A manager wants to understand why small retailers adopt mobile payments at different rates. Which research question best fits this purpose?",
     "options": [
-      "Are all mobile payments successful?",
+      "What percentage of small retailers currently accept mobile payments?",
       "What factors influence the adoption of mobile payments among small retailers?",
-      "Do mobile phones exist?",
-      "How can all stores be forced to adopt payments?"
+      "How many payment applications are available to small retailers?",
+      "How do small retailers account for cash transactions?"
     ],
     "correct": 1,
     "explanation": "A research question should match the purpose and be answerable using evidence. Asking which factors influence adoption addresses possible reasons for the differences.",
     "reasons": [
-      "It is overly broad and does not identify the relevant group.",
+      "This describes current adoption, but it does not investigate the reasons for different adoption rates.",
       "It investigates the proposed differences.",
-      "It does not address adoption among retailers.",
-      "It assumes a policy goal rather than investigating reasons."
+      "This counts available applications, not factors explaining differences in adoption.",
+      "This concerns cash accounting rather than factors influencing mobile-payment adoption."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -8355,16 +8355,16 @@
     "question": "A study investigates whether employee training hours predict individual sales revenue. Which variable is the dependent variable?",
     "options": [
       "Employee training hours.",
-      "The questionnaire used in the study.",
-      "The researcher’s office.",
+      "Employee tenure.",
+      "Number of training sessions offered.",
       "Individual sales revenue."
     ],
     "correct": 3,
     "explanation": "The dependent variable is the outcome that the study attempts to explain. Individual sales revenue is the outcome and training hours are a possible predictor.",
     "reasons": [
       "Training hours serve as the independent or predictor variable.",
-      "The questionnaire is an instrument, not the outcome.",
-      "The location does not define the dependent variable.",
+      "Tenure may be a control or additional predictor, but it is not the stated outcome.",
+      "This could be a training-related input, not the sales outcome the study predicts.",
       "It is the predicted outcome."
     ],
     "difficulty": "Easy",
@@ -8402,16 +8402,16 @@
     "topic": "Deductive reasoning",
     "question": "A researcher starts with motivation theory, develops a hypothesis about employee performance and collects data to test it. What type of reasoning is illustrated?",
     "options": [
-      "Convenience sampling.",
-      "Data fabrication.",
+      "Abductive reasoning.",
+      "Descriptive research.",
       "Deductive reasoning.",
       "Inductive reasoning."
     ],
     "correct": 2,
     "explanation": "Deductive reasoning begins with a theory or general proposition and examines whether a specific prediction is supported by evidence.",
     "reasons": [
-      "Sampling concerns participant selection, not reasoning.",
-      "There is no evidence of invented data.",
+      "Abduction seeks the best explanation for surprising observations rather than starting with a theory to test a prediction.",
+      "Descriptive research summarizes characteristics; the question asks about the direction of reasoning.",
       "It moves from theory to a testable prediction.",
       "Induction develops broader patterns from observed data."
     ],
@@ -8810,17 +8810,17 @@
     "topic": "Content validity",
     "question": "An assessment intended to measure all important duties of a supervisor asks only about preparing work schedules. What evidence is most useful to address the problem?",
     "options": [
-      "Decrease the number of employees in the sample.",
+      "Increase the sample size without changing the instrument.",
       "Expert review of the instrument against the complete duty framework.",
-      "Increase the font size of the questions.",
+      "Compare responses with an unrelated aptitude test.",
       "Ask the same scheduling questions twice."
     ],
     "correct": 1,
     "explanation": "Content validity concerns how well an instrument covers the relevant domain. Subject specialists can compare the questions with the full range of supervisory duties to identify gaps.",
     "reasons": [
-      "Sample size does not fix missing dimensions.",
+      "A larger sample does not fix missing content dimensions.",
       "This checks whether relevant content is represented.",
-      "Formatting does not resolve incomplete coverage.",
+      "Comparison with an unrelated construct does not establish coverage of the full duty framework.",
       "Repetition addresses consistency at most, not content coverage."
     ],
     "difficulty": "Hard",
@@ -8930,18 +8930,18 @@
     "topic": "Research confidentiality",
     "question": "A researcher has collected interview recordings that contain employee names. Which practice best protects confidentiality during analysis?",
     "options": [
-      "Include names in all public charts.",
+      "Remove names from charts but keep the full recordings publicly accessible.",
       "Use participant codes, store the name-code link securely and restrict access.",
-      "Post the full recordings to an open group.",
-      "Promise no data will ever be stored but keep unrestricted copies."
+      "Store full named recordings in a shared folder accessible to all staff.",
+      "Use participant codes but store the name-code link beside the data with unrestricted access."
     ],
     "correct": 1,
     "explanation": "Confidentiality involves limiting disclosure and protecting identifiable data. Replacing names with codes and restricting access to identifying records reduce the risk of disclosure.",
     "reasons": [
-      "Publishing identities undermines confidentiality.",
+      "Removing names in charts does not protect identities contained in unrestricted recordings.",
       "This reduces exposure of identifiable information.",
-      "This discloses identities to unauthorized people.",
-      "This is misleading and provides no protection."
+      "Broad access exposes identifiable information unnecessarily.",
+      "Unrestricted access to the code link undermines the protection offered by participant codes."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -10156,16 +10156,16 @@
     "options": [
       "First-in, first-out",
       "ABC inventory analysis",
-      "Random spot ordering",
-      "Fixed-position layout"
+      "Economic order quantity",
+      "Periodic inventory review"
     ],
     "correct": 1,
     "explanation": "ABC classification prioritizes inventory control using relative economic importance. A items typically account for a large share of annual inventory value.",
     "reasons": [
       "FIFO governs the order in which items leave inventory.",
       "Correct. ABC classification prioritizes inventory control using relative economic importance. A items typically account for a large share of annual inventory value.",
-      "Random ordering does not rank economic importance.",
-      "Fixed-position layout concerns facility arrangement."
+      "EOQ determines order size based on ordering and holding costs; it does not classify items by annual usage value.",
+      "Periodic review sets review timing but does not itself classify inventory by annual usage value."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -10275,17 +10275,17 @@
     "question": "A manager wants to identify which of several causes contributes most to customer complaints, so improvement can focus on the largest categories. Which tool is most suitable?",
     "options": [
       "Pareto chart",
-      "Gantt chart",
-      "Organization chart",
-      "Process capacity table"
+      "Fishbone diagram",
+      "Control chart",
+      "Scatterplot"
     ],
     "correct": 0,
     "explanation": "A Pareto chart ranks categories by frequency or other impact. It helps identify the relatively few categories that account for a large share of problems.",
     "reasons": [
       "Correct. A Pareto chart ranks categories by frequency or other impact. It helps identify the relatively few categories that account for a large share of problems.",
-      "Gantt charts show task schedules.",
-      "Organization charts display reporting relationships.",
-      "Capacity tables measure production potential."
+      "A fishbone diagram organizes possible causes; a Pareto chart ranks measured causes by frequency or impact.",
+      "A control chart tracks process measurements over time against control limits.",
+      "A scatterplot shows the relationship between paired numerical variables, not a ranked list of complaint categories."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -10538,18 +10538,18 @@
     "topic": "Supply chain",
     "question": "A retailer shares real-time sales and inventory levels with its supplier. What supply-chain problem can this information sharing help reduce?",
     "options": [
-      "All lead times automatically become zero",
+      "Capacity bottlenecks at every supplier",
       "Bullwhip effect",
-      "Product spoilage becomes impossible",
-      "Fixed manufacturing costs disappear"
+      "Physical inventory shrinkage",
+      "Fixed manufacturing cost per period"
     ],
     "correct": 1,
     "explanation": "The bullwhip effect is the amplification of demand changes upstream. Better demand visibility can reduce unnecessary order fluctuations.",
     "reasons": [
-      "Sharing information does not eliminate physical travel or production times.",
+      "Information sharing may improve planning but does not directly remove physical capacity limits.",
       "Correct. The bullwhip effect is the amplification of demand changes upstream. Better demand visibility can reduce unnecessary order fluctuations.",
-      "Perishables may still spoil.",
-      "Manufacturing fixed costs do not disappear simply through information sharing."
+      "Inventory shrinkage concerns loss or discrepancies in stock, not upstream amplification of demand changes.",
+      "Sharing demand information does not directly eliminate fixed manufacturing costs."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -10564,16 +10564,16 @@
     "options": [
       "Preventive maintenance",
       "Corrective maintenance",
-      "No maintenance",
-      "Emergency repair"
+      "Condition-based maintenance",
+      "Predictive maintenance"
     ],
     "correct": 0,
     "explanation": "Preventive maintenance schedules work before failure to reduce the probability of breakdown.",
     "reasons": [
       "Correct. Preventive maintenance schedules work before failure to reduce the probability of breakdown.",
       "Corrective maintenance fixes equipment after failure.",
-      "The filter replacement is maintenance.",
-      "An emergency repair is a response to an urgent breakdown."
+      "Condition-based maintenance is triggered by assessed equipment condition; the scenario specifies a fixed replacement interval.",
+      "Predictive maintenance uses data or trends to anticipate when service is needed; the stated replacement follows a fixed interval."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -10586,17 +10586,17 @@
     "topic": "Capacity and service",
     "question": "A hospital's outpatient clinic adds an appointment system that spreads patients throughout the day instead of letting everyone arrive at opening time. Which operating problem is it addressing?",
     "options": [
-      "Product material defects",
-      "Interest rate risk",
-      "Inventory spoilage",
+      "Quality conformance of medical equipment",
+      "Facility layout inefficiency",
+      "Demand forecasting error",
       "Demand variability and congestion"
     ],
     "correct": 3,
     "explanation": "Appointment scheduling can reduce peaks in arrivals and balance demand with limited service capacity, lowering congestion.",
     "reasons": [
-      "This does not address defects in physical products.",
-      "The scheduling system is not a financial hedge.",
-      "It changes patient arrivals, not physical stock life.",
+      "Appointment scheduling changes the timing of arrivals, not equipment conformance.",
+      "The scenario does not change the physical layout.",
+      "The appointment system distributes arrivals across time; the stated problem is congestion rather than inaccurate demand forecasts.",
       "Correct. Appointment scheduling can reduce peaks in arrivals and balance demand with limited service capacity, lowering congestion."
     ],
     "difficulty": "Medium",
@@ -10732,7 +10732,7 @@
     "options": [
       "65%",
       "35%",
-      "140,000%",
+      "153.8%",
       "53.8%"
     ],
     "correct": 1,
@@ -10740,7 +10740,7 @@
     "reasons": [
       "This is cost of goods sold as a share of sales.",
       "Correct. Gross profit = 400,000 − 260,000 = 140,000 birr. Margin = 140,000/400,000 × 100 = 35%.",
-      "140,000 is gross profit in birr, not a percentage.",
+      "This divides sales by cost of goods sold, rather than gross profit by sales.",
       "This is gross profit divided by cost, not sales."
     ],
     "difficulty": "Easy",
@@ -10851,17 +10851,17 @@
     "question": "A credit manager wants to reduce collection time without changing the sales price. Which policy directly supports this objective?",
     "options": [
       "Follow up promptly on invoices approaching their due dates",
-      "Allow every customer unlimited credit",
-      "Lengthen all credit periods",
-      "Stop sending statements to customers"
+      "Increase credit limits for all customers",
+      "Extend the payment period from 30 to 60 days",
+      "Delay invoicing until the end of each month"
     ],
     "correct": 0,
     "explanation": "Collection procedures and reminders can accelerate payment, reducing funds tied up in receivables while retaining the sale.",
     "reasons": [
       "Correct. Collection procedures and reminders can accelerate payment, reducing funds tied up in receivables while retaining the sale.",
-      "Unlimited credit can increase collection risk.",
-      "Longer periods tend to delay payment.",
-      "Removing statements makes customers less informed about amounts due."
+      "Higher credit limits can increase receivables and do not directly shorten payment time.",
+      "A longer credit period gives customers more time to pay rather than reducing collection time.",
+      "Delayed invoicing can postpone payment rather than accelerate collection."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -11402,18 +11402,18 @@
     "topic": "Assignment problem",
     "question": "Three technicians must each perform one different job, and every job needs exactly one technician. What is the main purpose of the assignment model?",
     "options": [
-      "Split each job among all technicians equally",
+      "Allocate fractions of each job among technicians",
       "Choose one-to-one assignments that optimize the total measure, such as cost",
-      "Assign every job to the same technician",
-      "Avoid any comparison of costs or times"
+      "Minimize each technician’s individual cost without checking other assignments",
+      "Assign jobs by arrival time only"
     ],
     "correct": 1,
     "explanation": "Assignment optimization pairs agents and tasks one-to-one. The objective may minimize cost or time while respecting the pairing constraints.",
     "reasons": [
-      "Splitting violates the one-to-one assumption.",
+      "The stated assignment requires exactly one technician per job.",
       "Correct. Assignment optimization pairs agents and tasks one-to-one. The objective may minimize cost or time while respecting the pairing constraints.",
-      "One technician cannot fill all task assignments.",
-      "Comparing assigned costs or times is central to the model."
+      "Separate choices may assign multiple technicians to the same job; the assignment model optimizes the total while respecting constraints.",
+      "An arrival-order rule does not generally optimize the stated total cost or time."
     ],
     "difficulty": "Easy",
     "source": "Original Kid practice question; not an official examination item.",
@@ -11448,7 +11448,7 @@
     "theme": "Operations & Finance",
     "course": "Operations Research",
     "topic": "Network optimization",
-    "question": "A delivery company must select a route from A to D. Travel distances are A–B=4, B–D=8, A–C=5, C–D=3, and direct A–D=10. Which listed route is shortest?",
+    "question": "A delivery company must select a route from A to D. Two-way travel distances are A–B=4, B–D=8, A–C=5, C–D=3, and direct A–D=10. Which listed route is shortest?",
     "options": [
       "A–B–D",
       "A–D",
@@ -12266,17 +12266,17 @@
     "topic": "Coordination mechanisms",
     "question": "A spare-parts company repeatedly promises delivery dates that its warehouse cannot meet. Marketing, sales and dispatch each optimize their own targets. The firm wishes to keep its existing functional departments. Which organizing change most directly addresses the stated problem?",
     "options": [
-      "Create another sales department with an identical sales target.",
-      "Give each department a separate unconnected ordering database.",
-      "Remove all coordination meetings so each function works faster.",
+      "Expand the sales department without changing its access to stock information.",
+      "Maintain separate ordering databases and reconcile them at month-end.",
+      "Set independent targets for each function and review each function separately.",
       "Create a cross-functional order review process with shared delivery information."
     ],
     "correct": 3,
     "explanation": "The problem is coordination between existing functions. A process that shares inventory and delivery information allows departments to agree on realistic commitments without necessarily replacing the functional structure.",
     "reasons": [
-      "An additional sales department does not resolve the information gap.",
-      "Unconnected databases would make coordination harder.",
-      "Removing coordination would preserve the original problem.",
+      "More sales staff do not correct the missing shared order and inventory information.",
+      "Monthly reconciliation is too late to reliably coordinate delivery promises as orders arrive.",
+      "Separate targets and reviews do not resolve the cross-functional coordination problem.",
       "It links relevant functions around the same order outcome."
     ],
     "difficulty": "Hard",
@@ -12386,18 +12386,18 @@
     "topic": "Directing and motivation",
     "question": "A repair team consistently arrives on time but cannot reach its target because replacement parts are frequently unavailable. Management proposes new warnings for workers who miss the target. Which response makes more sense given the identified cause?",
     "options": [
-      "Replace the team with another group using the same unavailable parts.",
-      "Increase sanctions without changing the supply process.",
+      "Recruit additional repair workers under the existing parts supply process.",
+      "Set more detailed individual performance targets before adjusting supplies.",
       "Fix parts availability and reassess performance against achievable targets.",
-      "Remove every performance target permanently."
+      "Reduce the team’s target without changing the availability of parts."
     ],
     "correct": 2,
     "explanation": "Effective directing involves managing the conditions that allow employees to perform, not merely ordering them to try harder. Here the limiting factor is unavailable parts, so sanctions alone cannot solve the performance problem.",
     "reasons": [
-      "New workers would face the same stated obstacle.",
-      "Sanctions cannot make parts available.",
+      "Extra workers still face the same constraint on replacement parts.",
+      "More detailed targets do not make parts available.",
       "It removes the operational obstacle and supports fair evaluation.",
-      "Targets can remain useful once the supply issue is addressed."
+      "Reducing the target may reflect current constraints but does not address the identified cause."
     ],
     "difficulty": "Hard",
     "source": "Original Kid practice question; not an official examination item.",
@@ -12746,18 +12746,18 @@
     "topic": "Marketing plan coherence",
     "question": "A notebook seller positions its product as dependable and affordable for secondary-school students. It plans elegant costly packaging, exclusive premium-store distribution and a substantial price increase, while retaining its original low-price message. Which issue should the manager resolve?",
     "options": [
-      "The organization must use only one element of the marketing mix at a time.",
+      "The firm should maintain premium packaging while revising only the sales forecast.",
       "The proposed marketing mix conflicts with the chosen target position.",
-      "The company has too little price information to create any brand logo.",
-      "A product cannot ever be sold through retail stores and online channels."
+      "The main problem is a lack of differentiation between competing notebook brands.",
+      "The firm should prioritize broader distribution without reviewing the intended target position."
     ],
     "correct": 1,
     "explanation": "An effective marketing plan coordinates product design, pricing, distribution and promotion around the chosen customer value proposition. The proposed premium costs, channels and higher price weaken the stated affordable position. The firm should realign the mix or explicitly revise its target position.",
     "reasons": [
-      "Marketing mix elements normally work together.",
+      "A revised forecast does not align its premium packaging and price with affordable positioning.",
       "The elements do not consistently support the proposed value proposition.",
-      "The evidence concerns strategic inconsistency, not logo design.",
-      "Multiple channels may coexist when they fit the strategy."
+      "The scenario identifies inconsistency in the firm’s own mix, rather than insufficient competitor differentiation.",
+      "Distribution is one part of the mix; wider access alone would not resolve incompatible pricing and promotion."
     ],
     "difficulty": "Hard",
     "source": "Original Kid practice question; not an official examination item.",
@@ -13637,7 +13637,7 @@
       "High agreement between raters, but weak evidence of predictive validity",
       "Weak agreement between raters, with strong predictive validity",
       "Both reliability and predictive validity are demonstrated",
-      "Neither reliability nor predictive validity can ever be examined with such data"
+      "Weak predictive validity prevents any conclusion about agreement between raters."
     ],
     "correct": 0,
     "explanation": "Agreement between panels is evidence of inter-rater reliability. A weak association between scores and later job performance raises concern about predictive validity. Consistency and relevance to future performance are distinct.",
@@ -13645,7 +13645,7 @@
       "The two observations concern separate measurement properties.",
       "Agreement was high and prediction weak, not the reverse.",
       "Agreement alone does not establish prediction.",
-      "Both properties can be investigated using suitable ratings and outcome data."
+      "Agreement between raters can be assessed independently of predictive validity."
     ],
     "difficulty": "Hard",
     "source": "Original Kid practice question; not an official examination item.",
@@ -14352,7 +14352,7 @@
     "theme": "HRM & Organizational Behavior",
     "course": "Organizational Behavior",
     "topic": "Team design and interdependence",
-    "question": "Three workers receive an identical task independently, and their completed units are simply added together. Another team must exchange unfinished designs repeatedly before reaching a common solution. What distinguishes the second team?",
+    "question": "Three workers receive an identical task independently, and their completed units are simply added together. Another team must exchange unfinished designs repeatedly before reaching a common solution. Which statement correctly compares the task interdependence of the second team with that of the first?",
     "options": [
       "It has sequential rather than pooled task interdependence",
       "It has reciprocal rather than pooled task interdependence",
@@ -14426,17 +14426,17 @@
     "topic": "Power dependence",
     "question": "A service provider needs a specialized technician whose skills are not readily available elsewhere. Which change would most directly reduce the provider's dependence on that individual?",
     "options": [
-      "Give the technician a longer title",
-      "Ask the technician to attend more management meetings",
-      "Increase the number of unrelated administrative positions",
+      "Formalize the technician’s authority over all maintenance decisions.",
+      "Require regular reporting from the technician on service performance.",
+      "Provide the technician with a larger maintenance budget.",
       "Cross-train additional staff to perform the specialist's critical work"
     ],
     "correct": 3,
     "explanation": "Power through resource dependence rises when a resource is important and difficult to replace. Cross-training creates alternatives for the valuable expertise, reducing dependence without denying its importance.",
     "reasons": [
-      "A title does not add alternatives.",
-      "Meetings do not supply backup expertise.",
-      "Unrelated staffing does not replace the specialist's skills.",
+      "Formal authority does not add alternative sources of expertise.",
+      "Reporting improves oversight but does not create a replacement source of critical skills.",
+      "More resources for the same specialist do not make their expertise easier to replace.",
       "Cross-training increases the availability of the scarce capability."
     ],
     "difficulty": "Hard",
@@ -15194,17 +15194,17 @@
     "topic": "Funding terms",
     "question": "A venture needs 200,000 birr for equipment. One investor offers this amount for 25% ownership; a bank offers it as a loan with scheduled repayments. Which fact should matter most if early cash flows are uncertain and the founders want to assess their financial exposure?",
     "options": [
-      "Equity financing guarantees all profits stay with the founders",
-      "The two options have identical ownership consequences",
-      "The loan automatically eliminates all operating risks",
+      "Equity requires scheduled repayments as well as sharing the business’s ownership.",
+      "Debt and equity transfer the same percentage of ownership to the funder.",
+      "The loan makes repayment conditional on achieving a specified sales target.",
       "The loan requires repayments even when sales disappoint"
     ],
     "correct": 3,
     "explanation": "Scheduled loan repayments can create cash pressure in weak months. Equity avoids a fixed repayment obligation but shares ownership and future profits. The founders must compare both consequences.",
     "reasons": [
-      "Equity gives the investor a share of ownership and possible distributions.",
-      "Debt does not ordinarily transfer ownership; equity does.",
-      "Financing arrangements do not eliminate the venture's operating risks.",
+      "Equity shares ownership and possible returns but does not ordinarily require loan-style scheduled repayments.",
+      "A conventional loan does not ordinarily transfer equity ownership.",
+      "No sales-dependent repayment condition is stated in the loan offer.",
       "Repayment obligations survive poor sales unless renegotiated under the loan terms."
     ],
     "difficulty": "Hard",
@@ -15290,17 +15290,17 @@
     "topic": "Market validation",
     "question": "A juice producer offers three flavors in a small trial at the same prices, displaying them equally at the same locations. Which measure best identifies preference under the stated conditions?",
     "options": [
-      "Total cost of producing the empty bottles",
-      "Number of staff who personally favor each flavor",
-      "Number of labels printed before the trial",
+      "Average customer ratings of packaging appearance.",
+      "Number of staff who personally favor each flavor.",
+      "Production volume planned for each flavor before the trial.",
       "Purchase share by flavor among trial customers"
     ],
     "correct": 3,
     "explanation": "When price and display are controlled, actual purchase share offers direct evidence of preference among the observed trial customers. Broader conclusions require an appropriate and sufficiently large sample.",
     "reasons": [
-      "Bottle cost is unrelated to which flavor customers prefer.",
-      "Staff opinions may differ from trial customers.",
-      "Label counts are production decisions, not buyer preferences.",
+      "Packaging ratings do not directly measure flavor choice among trial buyers.",
+      "Staff preferences may differ from customer purchasing behavior.",
+      "Planned production is a management decision, not an observed preference.",
       "The measure reflects actual choice under comparable conditions."
     ],
     "difficulty": "Medium",
@@ -15720,7 +15720,7 @@
     "theme": "Innovation, Strategy & Projects",
     "course": "Strategic Management",
     "topic": "Competitive position and unit costs",
-    "question": "A low-cost courier considers adding optional personalized delivery reports. Its current price per delivery is 100 birr and variable cost is 70 birr. The new reports would add 12 birr to the cost, while the target customers would pay just 5 birr extra. If delivery volume were unchanged and all other costs remained the same, what would happen to contribution per delivery if the reports were introduced?",
+    "question": "A low-cost courier considers adding optional personalized delivery reports. Its current price per delivery is 100 birr and variable cost is 70 birr. The new reports would add 12 birr to the cost, while the target customers would pay just 5 birr extra. Assuming all deliveries include the report at the higher price, and delivery volume and other costs remain unchanged, what would happen to contribution per delivery if the reports were introduced?",
     "options": [
       "It rises from 30 birr to 35 birr",
       "It stays at 30 birr because the volume is unchanged",
@@ -15890,18 +15890,18 @@
     "topic": "Imitability and resources",
     "question": "A manufacturer purchases a modern production machine that improves quality, but three direct competitors can buy the same model at similar prices. What is the strongest conclusion about lasting competitive advantage from the machine alone?",
     "options": [
-      "It guarantees long-term superiority because it is technologically advanced",
+      "Its advanced technology makes the machine a rare resource in this market.",
       "It may improve performance without creating a sustained advantage over rivals",
-      "It creates an advantage that cannot be copied by competitors",
-      "It makes the organization's remaining capabilities irrelevant"
+      "Improved product quality is sufficient to make the machine difficult for rivals to imitate.",
+      "The investment should be assessed solely by the machine’s technical performance."
     ],
     "correct": 1,
     "explanation": "A useful resource that other competitors can readily acquire is not rare or difficult to imitate. It may improve efficiency or bring the firm to competitive parity, but additional distinctive capabilities are needed for sustained advantage.",
     "reasons": [
-      "Technology alone does not guarantee relative superiority.",
+      "The same machine is available to competitors at similar prices, so rarity is not established.",
       "Common access reduces the likelihood of lasting uniqueness.",
-      "The machine can be acquired by rivals.",
-      "People, routines and other complementary capabilities can still determine performance."
+      "Quality improvement is valuable, but readily available equipment is not difficult to imitate.",
+      "Complementary people, processes and capabilities may determine its strategic value."
     ],
     "difficulty": "Hard",
     "source": "Original Kid practice question; not an official examination item.",
@@ -16565,7 +16565,7 @@
       "Output completion as proof of benefit realization",
       "Low adoption as evidence of failed software delivery",
       "Output delivery versus achievement of intended benefits",
-      "Software completion versus an absence of observable outcomes"
+      "Output delivery versus the assumption that usage cannot be measured"
     ],
     "correct": 2,
     "explanation": "Delivering a planned product on schedule demonstrates output achievement. Benefits such as higher access depend on actual adoption and may require further action. Evaluation should compare outputs and outcomes against their separate objectives.",
@@ -16573,7 +16573,7 @@
       "A delivered output does not guarantee use or other benefits.",
       "The low adoption does not erase completion of the software.",
       "Both the completed deliverable and the currently weak outcome can be recognized.",
-      "Observed usage provides an outcome indicator that can be monitored."
+      "The adoption rate provides an observable outcome indicator."
     ],
     "difficulty": "Medium",
     "source": "Original Kid practice question; not an official examination item.",
@@ -18602,17 +18602,17 @@
     "topic": "Model validation and assumptions",
     "question": "A bus company uses an OR model to minimize driver costs. The suggested schedule requires a driver to work two overlapping routes. What is the most defensible next step?",
     "options": [
-      "Delete the cost objective from the model.",
-      "Assume a driver can serve both routes simultaneously.",
-      "Use the schedule because the optimizer found a low cost.",
+      "Replace the cost objective with a total route coverage objective.",
+      "Schedule the same overlapping routes but add an overtime allowance.",
+      "Retain the schedule and review the cost estimates for each route.",
       "Add the missing driver availability constraint and solve again."
     ],
     "correct": 3,
     "explanation": "An optimization model is useful only when its assumptions and constraints represent the relevant real system. Overlapping routes for one driver are not feasible. The scheduling restriction should be included, and the model should be solved and checked again.",
     "reasons": [
-      "The objective is valid; the feasibility constraints need correction.",
-      "This contradicts the real constraint.",
-      "The low-cost schedule is operationally infeasible.",
+      "Changing the objective does not resolve the invalid overlap.",
+      "Overtime cannot make one driver available on simultaneous routes.",
+      "Accurate cost estimates do not resolve a missing availability constraint.",
       "This addresses the identified model omission."
     ],
     "difficulty": "Easy",
