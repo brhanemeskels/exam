@@ -1,0 +1,3404 @@
+{
+  "source_sha256": "1ee5b881465f3236549a3f7423da46f2b70e448c4f17d6bfecd0400573b4f471",
+  "reviewed_count": 800,
+  "changed_count": 104,
+  "unchanged_count": 696,
+  "changes": [
+    {
+      "id": "kid-more-03",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "Explain the need and invite questions",
+            "Replace employees who express concerns",
+            "Introduce unrelated salary reductions",
+            "Avoid discussing the change"
+          ],
+          "after": [
+            "Explain the need and invite questions",
+            "Introduce a performance incentive for using the system.",
+            "Arrange additional practice using the system.",
+            "Set a compulsory date for adopting the system."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Communication directly addresses lack of understanding.",
+            "Dismissal does not explain the change.",
+            "Salary reductions are unrelated and can increase resistance.",
+            "Avoidance leaves employees confused."
+          ],
+          "after": [
+            "Communication directly addresses lack of understanding.",
+            "An incentive may encourage use but does not address the employees’ lack of understanding.",
+            "Practice addresses skill gaps, but employees first need to understand why the change is necessary.",
+            "A deadline establishes when to adopt the system but does not explain why it is needed."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-more-05",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "It guarantees profit",
+            "It tests demand assumptions before large investment",
+            "It removes the need for financial planning",
+            "It prevents competitors entering"
+          ],
+          "after": [
+            "It determines the final scale of production.",
+            "It tests demand assumptions before large investment",
+            "It establishes the long-term financial requirements.",
+            "It determines the best legal form of the business."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Testing cannot guarantee future profit.",
+            "The pilot supplies evidence about demand before major commitments.",
+            "Financial planning remains necessary.",
+            "A pilot does not prevent competition."
+          ],
+          "after": [
+            "An interview and small pilot provide initial evidence but cannot establish the final scale of production.",
+            "The pilot supplies evidence about demand before major commitments.",
+            "A separate financial analysis is needed to estimate long-term funding and costs.",
+            "Choosing a legal form requires separate consideration of ownership, regulation and liability."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-more-08",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "Discard burnt loaves after baking",
+            "Sell burnt bread at a discount",
+            "Calibrate ovens and standardize baking settings",
+            "Increase inspection only after production"
+          ],
+          "after": [
+            "Discard burnt loaves after baking",
+            "Improve the packaging used for finished bread.",
+            "Calibrate ovens and standardize baking settings",
+            "Increase inspection only after production"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Discarding bread responds to an existing defect.",
+            "Discounting does not prevent burning.",
+            "Calibration and standardized settings address the cause.",
+            "Final inspection detects defects after production."
+          ],
+          "after": [
+            "Discarding bread responds to an existing defect.",
+            "Packaging may protect finished bread but does not address the variation in oven temperature.",
+            "Calibration and standardized settings address the cause.",
+            "Final inspection detects defects after production."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-more-10",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "Make participation a condition of employment",
+            "Hide the purpose to improve response rate",
+            "Publish participants' names without agreement",
+            "Explain the purpose and allow employees to choose"
+          ],
+          "after": [
+            "Ask supervisors to nominate employees who will participate.",
+            "Send a questionnaire without describing the purpose.",
+            "Promise to report results anonymously without asking permission to participate.",
+            "Explain the purpose and allow employees to choose"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Threatening employment undermines voluntary participation.",
+            "Hiding the purpose prevents an informed decision.",
+            "Publishing identifiable answers without agreement raises privacy concerns.",
+            "Explaining the research and offering free choice supports informed participation."
+          ],
+          "after": [
+            "Supervisor nominations do not establish that the nominated employees are freely willing to take part.",
+            "Without information about the study, employees cannot make an informed choice.",
+            "Confidential reporting is helpful, but it does not establish voluntary, informed consent.",
+            "Explaining the research and offering free choice supports informed participation."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-more-11",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "The questionnaire may lack construct validity",
+            "It necessarily has perfect reliability",
+            "It uses too many sampling methods",
+            "It proves work hours cause satisfaction"
+          ],
+          "after": [
+            "The questionnaire may lack construct validity",
+            "The questionnaire has low test-retest reliability.",
+            "The sample is unlikely to represent the population.",
+            "The questionnaire measures too many independent variables."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Hours alone do not measure the intended concept adequately.",
+            "Reliability is consistency; perfect reliability is not demonstrated.",
+            "The issue concerns measurement, not sampling.",
+            "Such a questionnaire does not establish causation."
+          ],
+          "after": [
+            "Hours alone do not measure the intended concept adequately.",
+            "The scenario does not compare repeated measurements; reliability cannot be inferred.",
+            "No information about sampling is provided.",
+            "The problem is that the only question does not adequately measure job satisfaction."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-more-14",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "Give incentives to sell more products",
+            "Conduct job analysis without follow-up",
+            "Change the company logo",
+            "Provide supervised practice and feedback"
+          ],
+          "after": [
+            "Give incentives to sell more products",
+            "Conduct job analysis without follow-up",
+            "Introduce a performance target for daily order accuracy.",
+            "Provide supervised practice and feedback"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "An incentive may affect motivation but does not teach the software.",
+            "Job analysis alone does not develop skills.",
+            "The logo is unrelated.",
+            "Supervised practice develops the missing skill directly."
+          ],
+          "after": [
+            "An incentive may affect motivation but does not teach the software.",
+            "Job analysis alone does not develop skills.",
+            "A target states an expectation but does not develop the skill employees lack.",
+            "Supervised practice develops the missing skill directly."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-a-007",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "Structure is irrelevant to performance.",
+            "Management arrangements should fit the circumstances.",
+            "Managers should abandon goals when conditions change.",
+            "Every organization must follow identical rules."
+          ],
+          "after": [
+            "A single organizational structure is optimal for both branches.",
+            "Management arrangements should fit the circumstances.",
+            "The most successful branch’s structure should be adopted by the other.",
+            "The same decision-making arrangements should be retained whenever possible."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Structure can affect communication, decision speed and coordination.",
+            "This is the central idea of the contingency approach.",
+            "Managers can adapt how they pursue goals without abandoning them.",
+            "A single universal arrangement ignores important differences."
+          ],
+          "after": [
+            "The conditions differ, so a uniform structure need not be optimal.",
+            "This is the central idea of the contingency approach.",
+            "Success in one environment does not establish suitability in another.",
+            "A contingency approach calls for arrangements that match the circumstances, rather than assuming existing arrangements are appropriate."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-a-022",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "Staff authority always outranks line authority.",
+            "Line authority involves advice only.",
+            "Every specialist automatically controls all employees in the organization.",
+            "Staff authority provides advice and support while line authority directs core work."
+          ],
+          "after": [
+            "Staff specialists direct production employees through line authority.",
+            "Line managers only provide technical advice to staff specialists.",
+            "Staff authority replaces the formal reporting relationships of production employees.",
+            "Staff authority provides advice and support while line authority directs core work."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Staff authority does not inherently outrank line authority.",
+            "Line managers normally have direct authority over assigned work.",
+            "Expertise does not automatically grant authority over everyone.",
+            "The specialist is advising line supervisors, not directing production staff."
+          ],
+          "after": [
+            "The specialist has an advisory role, not direct command over production work.",
+            "Line managers normally have authority to direct assigned work.",
+            "Expertise does not automatically change the formal reporting structure.",
+            "The specialist is advising line supervisors, not directing production staff."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-a-029",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "Treat suppliers as the only outside group affected.",
+            "Consult school administrators about noise and student safety concerns.",
+            "Ignore community impacts because the school has no shares.",
+            "Consult only owners about expected profit."
+          ],
+          "after": [
+            "Assess supplier capacity to meet the construction schedule.",
+            "Consult school administrators about noise and student safety concerns.",
+            "Review the existing contract for delivery deadlines.",
+            "Consult only the owners about expected profit."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Other affected groups, including the school, can also be stakeholders.",
+            "The school is affected by the construction activity.",
+            "Ownership is not required for a group to be a stakeholder.",
+            "Shareholders are stakeholders, but not the only ones."
+          ],
+          "after": [
+            "Suppliers are stakeholders, but this action does not consider the impact on the nearby school.",
+            "The school is affected by the construction activity.",
+            "This may help project planning but does not address the school’s interests.",
+            "This limits consultation to shareholders, overlooking the school."
+          ]
+        },
+        "question": {
+          "before": "A construction company plans work near a school. Which action best recognizes a stakeholder who is not a shareholder of the company?",
+          "after": "A construction company plans work near a school. Which action best recognizes the interests of the affected school as a stakeholder?"
+        }
+      }
+    },
+    {
+      "id": "kid-a-030",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "Disclose the relationship and request independent review.",
+            "Keep the relationship hidden if the quoted price is competitive.",
+            "Reject all bidders without documenting the reason.",
+            "Award the contract immediately to show family loyalty."
+          ],
+          "after": [
+            "Disclose the relationship and request independent review.",
+            "Review the bidder’s price and proceed if competitive.",
+            "Reject the related bidder and continue the selection without review.",
+            "Ask the sibling to confirm that the bid is fair."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Disclosure and independent review directly follow the policy.",
+            "A competitive price does not remove the disclosure requirement.",
+            "Rejecting everyone fails to address the stated review procedure.",
+            "Personal loyalty does not justify bypassing a fair procurement process."
+          ],
+          "after": [
+            "Disclosure and independent review directly follow the policy.",
+            "A competitive price does not remove the stated disclosure requirement.",
+            "The policy requires disclosure and independent review, not automatic exclusion.",
+            "The sibling’s assurance does not replace disclosure and an independent assessment."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-a-041",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "Value increases only when a product's physical specifications change.",
+            "Customer service is irrelevant once the product is purchased.",
+            "Value depends only on the advertised price.",
+            "The added benefits can increase perceived value relative to customers' costs."
+          ],
+          "after": [
+            "The devices differ in their technical performance.",
+            "The seller has reduced its product manufacturing costs.",
+            "The seller offers a lower initial purchase price.",
+            "The added benefits can increase perceived value relative to customers' costs."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Service, convenience, reliability and other benefits also affect perceived value.",
+            "After-sales service can influence both purchase decisions and satisfaction.",
+            "Price is only one component of customer costs and value.",
+            "Service benefits contribute to perceived value."
+          ],
+          "after": [
+            "The question states that the devices have similar features.",
+            "No production-cost reduction is described; the additional customer benefits are the relevant difference.",
+            "The devices are sold at similar prices.",
+            "Service benefits contribute to perceived value."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-a-063",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "0.95, indicating inelastic demand",
+            "2.33, indicating elastic demand",
+            "0.43, indicating inelastic demand",
+            "2.00, indicating unit-elastic demand"
+          ],
+          "after": [
+            "0.95, indicating inelastic demand",
+            "2.33, indicating elastic demand",
+            "0.43, indicating inelastic demand",
+            "2.00, indicating elastic demand"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "0.95 is not the calculated ratio.",
+            "This is the correct midpoint elasticity and interpretation.",
+            "This reverses the ratio of percentage changes.",
+            "2.00 does not use the midpoint figures and is not unit-elastic anyway."
+          ],
+          "after": [
+            "0.95 is not the calculated ratio.",
+            "This is the correct midpoint elasticity and interpretation.",
+            "This reverses the ratio of percentage changes.",
+            "2.00 uses percentage changes relative to the initial values rather than the midpoint values."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-a-069",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "Target Segment B because it is attractive enough and reachable with available resources.",
+            "Ignore distribution capability when evaluating segment attractiveness.",
+            "Target both because segmentation requires serving all groups.",
+            "Target Segment A solely because its demand is higher."
+          ],
+          "after": [
+            "Target Segment B because it is attractive enough and reachable with available resources.",
+            "Target Segment A because national distribution could be built later.",
+            "Launch in both segments to spread market risk.",
+            "Target Segment A because its demand is higher."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "B meets the feasible-access and profitability conditions.",
+            "Accessibility and organizational capacity matter in target market selection.",
+            "Targeting permits choosing one or more groups; it does not require all segments.",
+            "Higher demand cannot overcome the stated distribution constraint."
+          ],
+          "after": [
+            "B meets the feasible-access and profitability conditions.",
+            "The firm must launch now without new distribution resources, so this does not resolve the present constraint.",
+            "Segment A cannot be adequately served using the firm’s current distribution resources.",
+            "Higher demand cannot overcome the stated distribution constraint."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-b-001",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "To eliminate every competitor",
+            "To avoid all exchange-rate changes",
+            "To increase sales by serving new customers",
+            "To remove the need to understand customers"
+          ],
+          "after": [
+            "To reduce the cost of domestic raw materials.",
+            "To obtain foreign technology through an acquisition.",
+            "To increase sales by serving new customers",
+            "To transfer production facilities to another country."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "New markets normally introduce additional competition.",
+            "Foreign sales may actually introduce currency risk.",
+            "Correct: International expansion can increase the number of buyers a company can reach and make better use of productive capacity when demand is established.",
+            "Customers in foreign markets still have distinct needs."
+          ],
+          "after": [
+            "The evidence concerns new customer demand and unused capacity, not lower input prices.",
+            "No acquisition or need for technology is described.",
+            "Correct: International expansion can increase the number of buyers a company can reach and make better use of productive capacity when demand is established.",
+            "The firm has unused existing capacity, which can serve additional markets without moving its factory."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-b-003",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "Increase the number of advertisements without changing them",
+            "Research local meanings and revise the advertisement",
+            "Reduce product quality",
+            "Assume the image has the same meaning everywhere"
+          ],
+          "after": [
+            "Increase advertisement frequency in the new market.",
+            "Research local meanings and revise the advertisement",
+            "Adjust the retail price before launching the campaign.",
+            "Translate the advertisement text but retain the image."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Greater exposure may increase the misunderstanding.",
+            "Correct: The same image can carry different meanings across cultures.",
+            "The problem is with advertising meaning, not quality.",
+            "This ignores cultural differences."
+          ],
+          "after": [
+            "Greater exposure may increase the misunderstanding if the image remains unchanged.",
+            "Correct: The same image can carry different meanings across cultures.",
+            "A price adjustment does not resolve the cultural meaning of the image.",
+            "Translation may help comprehension, but the image itself has the negative meaning."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-b-013",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "Review only historical sales in Ethiopia",
+            "Ask only company managers for guesses",
+            "Survey or interview potential local buyers",
+            "Use the same advertising budget in every country"
+          ],
+          "after": [
+            "Analyze the company’s historical sales in Ethiopia.",
+            "Interview the company’s managers about forecast demand.",
+            "Survey or interview potential local buyers",
+            "Study published statistics on the target country’s youth population."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Domestic sales may not reflect the foreign market.",
+            "Managers' assumptions are not direct customer evidence.",
+            "Correct: Primary research with prospective buyers can reveal their preferences and willingness to pay.",
+            "Budget allocation does not establish customer preferences."
+          ],
+          "after": [
+            "Domestic sales do not directly show the preferences of young buyers in the foreign market.",
+            "Managers’ forecasts are not direct evidence from the prospective buyers.",
+            "Correct: Primary research with prospective buyers can reveal their preferences and willingness to pay.",
+            "Population statistics can help estimate market size but do not directly establish opinions of the proposed style or price."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-b-015",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "Whether the common message fits local audiences",
+            "Whether standardization always requires foreign ownership",
+            "Whether customers must buy from domestic shops",
+            "Whether a single campaign automatically removes competition"
+          ],
+          "after": [
+            "Whether the common message fits local audiences",
+            "Whether to acquire manufacturing facilities in each country.",
+            "Whether to replace local distribution partners.",
+            "Whether to reduce campaign design expenditure further."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Correct: A standardized campaign may reduce costs, but it can be less effective if language, values or preferences differ.",
+            "Marketing uniformity does not require foreign-facility ownership.",
+            "Customers can buy from various channels.",
+            "Competitors remain active."
+          ],
+          "after": [
+            "Correct: A standardized campaign may reduce costs, but it can be less effective if language, values or preferences differ.",
+            "Foreign facility ownership is a separate entry decision, not the principal communication risk.",
+            "Distribution arrangements may merit review, but the stated cost saving comes from advertising standardization.",
+            "The company has already achieved design savings; it must still assess the message’s suitability."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-b-021",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "Change the product color",
+            "Arrange in advance a fixed exchange rate for that future payment",
+            "Expand advertising only",
+            "Ask customers to buy more immediately without changing the payment arrangement"
+          ],
+          "after": [
+            "Retain the payment in foreign currency after it is received.",
+            "Arrange in advance a fixed exchange rate for that future payment",
+            "Convert the payment at the spot exchange rate on its receipt.",
+            "Negotiate a larger foreign-currency payment with the customer."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Color does not affect currency conversion.",
+            "Correct: An agreed future exchange rate can reduce uncertainty about the domestic-currency proceeds.",
+            "Promotion cannot lock in an exchange rate.",
+            "This does not secure the exchange rate on the agreed future payment."
+          ],
+          "after": [
+            "Holding foreign currency after receipt does not secure its value in birr.",
+            "Correct: An agreed future exchange rate can reduce uncertainty about the domestic-currency proceeds.",
+            "The future spot exchange rate remains uncertain.",
+            "A larger amount may increase expected proceeds but does not fix the future exchange rate."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-b-024",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "It guarantees every company a profit",
+            "It makes product research unnecessary",
+            "It may reduce barriers when selling to other participating countries",
+            "It prevents all firms outside the area from trading globally"
+          ],
+          "after": [
+            "It may eliminate differences in consumer preferences.",
+            "It may require every firm to standardize its product design.",
+            "It may reduce barriers when selling to other participating countries",
+            "It may require businesses to relocate production to each member country."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Demand and competition still matter.",
+            "Even integrated markets have distinct customer preferences.",
+            "Correct: Reducing trade restrictions may lower some costs or simplify cross-border trade among participating countries, depending on the agreement.",
+            "The arrangement does not ban all external trade worldwide."
+          ],
+          "after": [
+            "Reducing trade restrictions does not eliminate differences in tastes or needs.",
+            "A regional agreement does not by itself require firms to offer identical products.",
+            "Correct: Reducing trade restrictions may lower some costs or simplify cross-border trade among participating countries, depending on the agreement.",
+            "Trade liberalization may facilitate exports without requiring foreign production."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-b-025",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "Choose X because population is the only important factor",
+            "Choose Y because smaller markets never have competitors",
+            "Enter both without further analysis",
+            "Compare expected returns, entry costs, risks and competitive conditions of both markets"
+          ],
+          "after": [
+            "Choose X based on its larger potential customer population.",
+            "Choose Y on the basis of distribution costs alone.",
+            "Divide the available investment equally between both markets.",
+            "Compare expected returns, entry costs, risks and competitive conditions of both markets"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Population does not measure the costs of serving customers.",
+            "Smaller markets may also have competitors.",
+            "This increases commitment without assessing feasibility.",
+            "Correct: A large market can still be less attractive if margins are poor or competition and entry costs are high."
+          ],
+          "after": [
+            "Population does not measure the cost of reaching customers or the expected margin.",
+            "Costs matter, but demand, competition and expected revenue must also be assessed.",
+            "Equal allocation before comparing feasibility and expected returns is not well supported.",
+            "Correct: A large market can still be less attractive if margins are poor or competition and entry costs are high."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-b-026",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "A local distributor familiar with the retail network",
+            "A domestic-only newspaper",
+            "A factory equipment installer",
+            "An unrelated domestic competitor"
+          ],
+          "after": [
+            "A local distributor familiar with the retail network",
+            "A foreign market research agency.",
+            "An international freight forwarder.",
+            "A domestic supplier of packaging materials."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Correct: A distributor can link the producer with retailers and manage local selling or distribution functions, depending on the agreement.",
+            "It is not primarily a link to foreign stores.",
+            "Its work is production equipment rather than retail distribution.",
+            "It has no established role reaching the target foreign stores."
+          ],
+          "after": [
+            "Correct: A distributor can link the producer with retailers and manage local selling or distribution functions, depending on the agreement.",
+            "Research can provide information about stores but does not directly distribute products to them.",
+            "A forwarder arranges transport but does not normally provide the local retail sales network.",
+            "Packaging supply does not directly establish access to foreign stores."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-b-028",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "Dealer business name only",
+            "Lowest rent paid by the dealer",
+            "Number of unrelated goods the dealer sells",
+            "Dealer expertise and ability to provide the required service"
+          ],
+          "after": [
+            "The dealer’s advertising expenditure.",
+            "The dealer’s rental and utility expenses.",
+            "The number of stores the dealer operates.",
+            "Dealer expertise and ability to provide the required service"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "A name alone does not show relevant service competence.",
+            "Rent does not establish technical ability.",
+            "A wide assortment does not necessarily indicate service expertise.",
+            "Correct: The dealer must explain and support the product effectively."
+          ],
+          "after": [
+            "Advertising may be useful, but it does not establish competence in demonstration and installation.",
+            "Low operating expenses do not establish the dealer’s technical ability.",
+            "Store coverage matters, but the product requires demonstration and installation competence.",
+            "Correct: The dealer must explain and support the product effectively."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-b-029",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "It makes customer preferences identical across countries",
+            "It may allow competitive pricing or stronger margins abroad",
+            "It abolishes all import restrictions",
+            "It guarantees no foreign competition"
+          ],
+          "after": [
+            "It may allow the firm to use identical promotional messages in every country.",
+            "It may allow competitive pricing or stronger margins abroad",
+            "It may allow the firm to avoid customs duties without changing its entry method.",
+            "It may allow the firm to predict foreign demand without market research."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "A production technique cannot remove cultural differences.",
+            "Correct: Lower production costs can help the firm price competitively or retain more margin, provided other costs and market conditions permit.",
+            "Firm cost advantages do not control trade policy.",
+            "The firm may still face strong competitors."
+          ],
+          "after": [
+            "Lower production cost does not determine whether promotional messages suit local audiences.",
+            "Correct: Lower production costs can help the firm price competitively or retain more margin, provided other costs and market conditions permit.",
+            "Cost advantages do not alter customs obligations.",
+            "Lower costs do not establish potential demand or customer preferences."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-b-032",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "Whether to stop measuring costs",
+            "Whether a different distribution model can improve unit profitability",
+            "Whether repeat purchases prove the project is already profitable",
+            "Whether increasing order volume always eliminates per-order losses"
+          ],
+          "after": [
+            "Whether to increase sales volume before reviewing delivery costs.",
+            "Whether a different distribution model can improve unit profitability",
+            "Whether to use repeat purchase rates as the primary expansion criterion.",
+            "Whether to expand promotion while leaving the delivery system unchanged."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "That would hide the source of the problem.",
+            "Correct: Repeat demand is promising, but persistently unprofitable deliveries threaten viability.",
+            "A repeat customer can still generate a loss if delivery costs are excessive.",
+            "More volume does not guarantee better unit economics."
+          ],
+          "after": [
+            "Additional volume may increase overall losses if delivery costs remain above gross margin.",
+            "Correct: Repeat demand is promising, but persistently unprofitable deliveries threaten viability.",
+            "Repeat purchases alone do not establish unit profitability.",
+            "Promotion may raise demand but does not directly address the cost of serving orders."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-b-033",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "Continue market research and adjust its strategy when evidence supports change",
+            "Keep every original decision forever",
+            "Stop collecting customer feedback",
+            "Assume success in the past guarantees future sales"
+          ],
+          "after": [
+            "Continue market research and adjust its strategy when evidence supports change",
+            "Retain the existing strategy because it previously met sales targets.",
+            "Reduce customer research and concentrate on cost control.",
+            "Expand the original promotion campaign without assessing the new competitors."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Correct: International marketing is an ongoing activity.",
+            "A fixed strategy may become less effective.",
+            "Feedback helps the firm understand market changes.",
+            "Past performance does not guarantee future demand."
+          ],
+          "after": [
+            "Correct: International marketing is an ongoing activity.",
+            "Past results do not establish effectiveness under changed conditions.",
+            "Cost control can help, but it does not provide the evidence needed to address changing tastes and competition.",
+            "More promotion may not address changing products and customer expectations."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-b-034",
+      "review_group": "a",
+      "fields": {
+        "options": {
+          "before": [
+            "Replace the corporate strategy with a payroll schedule",
+            "Keep all existing job requirements unchanged",
+            "Reduce the number of customers the company serves",
+            "Align HR activities with the organization's strategy"
+          ],
+          "after": [
+            "Standardize payroll procedures across branches.",
+            "Maintain the existing skills profile in the new sales channel.",
+            "Reduce the staffing budget before assessing future requirements.",
+            "Align HR activities with the organization's strategy"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Payroll supports employee payment but does not replace the business strategy.",
+            "A new business activity may require different capabilities.",
+            "The purpose is employee capability, not reducing customers.",
+            "Correct: The HR function supports organizational objectives by ensuring that employees have the capabilities the future strategy needs."
+          ],
+          "after": [
+            "Payroll standardization is not the stated purpose of forecasting digital skills and adjusting recruitment and training.",
+            "Online sales may require additional or different employee capabilities.",
+            "The scenario concerns acquiring and developing required capabilities, not a stated cost-reduction target.",
+            "Correct: The HR function supports organizational objectives by ensuring that employees have the capabilities the future strategy needs."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-b-043",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "It allows assessment of an ability directly related to actual job duties",
+            "It guarantees that the person will perform perfectly forever",
+            "It tests only the candidate's personal popularity",
+            "It removes any need to interpret test results fairly"
+          ],
+          "after": [
+            "It allows assessment of an ability directly related to actual job duties",
+            "It measures the candidate’s long-term career commitment",
+            "It primarily measures the candidate’s general personality traits",
+            "It mainly reveals how well the candidate communicates in an interview"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Correct: A work sample lets the organization observe performance on a task similar to the work the person will perform.",
+            "Performance may change and many other factors affect it.",
+            "The task measures relevant typing or formatting performance.",
+            "The company must still evaluate all candidates consistently."
+          ],
+          "after": [
+            "Correct: A work sample lets the organization observe performance on a task similar to the work the person will perform.",
+            "A short job simulation does not establish a candidate’s long-term commitment.",
+            "A typing exercise demonstrates task performance, not broad personality traits.",
+            "The candidate’s performance on the actual task, rather than interview communication, is being assessed."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-b-045",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Give each applicant a different unrelated test",
+            "Evaluate both candidates using the same job-related evidence and criteria",
+            "Choose the applicant whom the manager personally knows best",
+            "Stop assessing qualifications entirely"
+          ],
+          "after": [
+            "Allow each interviewer to choose their own assessment criteria",
+            "Evaluate both candidates using the same job-related evidence and criteria",
+            "Rely mainly on unstructured personal impressions from the interview",
+            "Decide based only on years of experience"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Different irrelevant tests would introduce another unfair comparison.",
+            "Correct: Hiring decisions should depend on relevant requirements, not arbitrary personal bias.",
+            "Personal familiarity is not a reliable substitute for job evidence.",
+            "That removes important evidence of suitability."
+          ],
+          "after": [
+            "Changing criteria between applicants allows irrelevant personal judgments to influence the comparison.",
+            "Correct: Hiring decisions should depend on relevant requirements, not arbitrary personal bias.",
+            "Unstructured impressions can introduce the very bias the firm seeks to reduce.",
+            "Experience can be useful but may not capture all relevant requirements of the role or eliminate arbitrary judgment."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-b-051",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Count the number of people who attended again",
+            "Raise the course fee",
+            "Ask whether all trainees liked the classroom decorations",
+            "Assess whether trainees apply the learning to the job"
+          ],
+          "after": [
+            "Calculate the trainees’ course attendance rate",
+            "Repeat the knowledge test immediately",
+            "Collect trainees’ satisfaction ratings of the course",
+            "Assess whether trainees apply the learning to the job"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Attendance does not demonstrate use of learning.",
+            "Higher cost does not improve transfer.",
+            "Decor preferences do not measure job application.",
+            "Correct: Passing a course test shows measured learning but does not guarantee transfer to work."
+          ],
+          "after": [
+            "Attendance measures participation rather than whether learning transfers to work.",
+            "Another knowledge test may show learning but not actual workplace behavior.",
+            "Reaction ratings indicate perceptions of the course, not application at work.",
+            "Correct: Passing a course test shows measured learning but does not guarantee transfer to work."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-b-058",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Only the CEO's salary",
+            "Reliable salary data for comparable roles in the relevant labor market",
+            "Only historical office furniture costs",
+            "The company's preferred logo color"
+          ],
+          "after": [
+            "Salary data for senior executives in the same industry",
+            "Reliable salary data for comparable roles in the relevant labor market",
+            "Average internal pay across employees in all job categories",
+            "The technician department’s annual personnel budget"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "A CEO's compensation is not comparable to technician pay.",
+            "Correct: A market pay comparison helps assess external competitiveness when roles, location and experience requirements are reasonably comparable.",
+            "Office costs do not establish market wages.",
+            "Brand colors do not indicate salary competitiveness."
+          ],
+          "after": [
+            "Executive roles are not comparable to technician jobs.",
+            "Correct: A market pay comparison helps assess external competitiveness when roles, location and experience requirements are reasonably comparable.",
+            "An internal average across unlike jobs cannot establish external market competitiveness.",
+            "A departmental budget indicates affordability, not the going market rate for comparable roles."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-b-069",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Increase the number of advertisements for customers",
+            "Establish transparent development paths and opportunities to progress",
+            "Hide internal job openings from existing employees",
+            "Replace every skilled employee before they resign"
+          ],
+          "after": [
+            "Expand external recruitment to fill vacancies more rapidly",
+            "Establish transparent development paths and opportunities to progress",
+            "Introduce attendance-based bonuses",
+            "Conduct additional exit interviews without changing career practices"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "This does not address employee advancement.",
+            "Correct: Providing clear pathways for learning and future advancement addresses the reported cause.",
+            "Hiding opportunities would reinforce the problem.",
+            "Replacing staff does not resolve the reason they are leaving."
+          ],
+          "after": [
+            "Recruitment may fill gaps but does not address the reported lack of career opportunities.",
+            "Correct: Providing clear pathways for learning and future advancement addresses the reported cause.",
+            "An attendance bonus may affect motivation but does not directly address access to advancement.",
+            "Additional interviews could clarify the problem but would not directly provide advancement opportunities."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-c-031",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Enabling meaningful participation",
+            "Treating differing opinions as disloyalty",
+            "Separating staff by background",
+            "Using stereotypes to assign roles"
+          ],
+          "after": [
+            "Enabling meaningful participation",
+            "Standardizing work schedules across the team",
+            "Delegating decisions to the most experienced members",
+            "Increasing formal supervision of individual tasks"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "The leader actively supports participation.",
+            "Suppressing differences undermines inclusion.",
+            "Segregation can create barriers.",
+            "Stereotyping substitutes group assumptions for individual abilities."
+          ],
+          "after": [
+            "The leader actively supports participation.",
+            "Standard schedules address operational consistency, not meaningful involvement in decisions.",
+            "Delegating to a limited group does not by itself enable participation from all staff.",
+            "Task supervision emphasizes monitoring, not the opportunity to contribute diverse perspectives."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-c-044",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Self-awareness and relational transparency",
+            "Avoiding personal accountability",
+            "Withholding contrary evidence",
+            "Using fear to gain agreement"
+          ],
+          "after": [
+            "Self-awareness and relational transparency",
+            "Contingent reward",
+            "Initiating structure",
+            "Directive leadership"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Acknowledging mistakes and explaining values show transparency and self-awareness.",
+            "Avoiding accountability contradicts authenticity.",
+            "Withholding evidence reduces transparency.",
+            "Fear-based agreement is coercive rather than authentic."
+          ],
+          "after": [
+            "Acknowledging mistakes and explaining values show transparency and self-awareness.",
+            "Contingent reward links performance with agreed rewards; no such exchange is described.",
+            "Initiating structure emphasizes organizing work and clarifying responsibilities, not transparent reflection on a mistake.",
+            "Giving instructions is not the emphasis of this example; the leader acknowledges limitations and invites contrary views."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-c-045",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Rewarding only short-term outcomes",
+            "Preserving prestige over ethics",
+            "Ethical leadership",
+            "Abandoning accountability"
+          ],
+          "after": [
+            "Contingent reward",
+            "Laissez-faire leadership",
+            "Ethical leadership",
+            "Initiating structure"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Short-term results alone ignore misconduct.",
+            "Protecting status would undermine fairness.",
+            "The supervisor models and reinforces ethical standards.",
+            "A fair investigation supports accountability."
+          ],
+          "after": [
+            "The situation describes fair enforcement of integrity standards, not an exchange of rewards for performance.",
+            "Laissez-faire leadership involves little active intervention, while the supervisor investigates and reinforces standards.",
+            "The supervisor models and reinforces ethical standards.",
+            "Initiating structure organizes tasks and responsibilities; integrity and fair treatment are the central features here."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-c-046",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Providing secret privileges to favorites",
+            "Developing mutual trust, respect and reliable support across team members",
+            "Avoiding all informal communication",
+            "Using only threats to enforce performance"
+          ],
+          "after": [
+            "Use formal rank as the main basis for assigning trust",
+            "Developing mutual trust, respect and reliable support across team members",
+            "Limit communication to written performance targets",
+            "Offer contingent rewards for every completed task"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Favoritism can create unfair differences.",
+            "Mutual trust and respect improve relationships.",
+            "Avoiding communication impedes a relationship.",
+            "Threats do not develop mutual trust."
+          ],
+          "after": [
+            "Formal rank is not sufficient to develop the relational trust central to high-quality exchanges.",
+            "Mutual trust and respect improve relationships.",
+            "Formal targets can clarify expectations but do not alone foster high-quality interpersonal relationships.",
+            "Performance-reward exchanges may motivate tasks, but are not the principal basis of a high-quality leader-member relationship."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-c-054",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Ignore the fear",
+            "Discuss likely job impacts honestly and offer realistic retraining support",
+            "Announce guaranteed employment without evidence",
+            "Punish employees for asking questions"
+          ],
+          "after": [
+            "Focus communication only on the technical benefits of automation",
+            "Discuss likely job impacts honestly and offer realistic retraining support",
+            "Increase the frequency of progress reports on implementation",
+            "Offer a short orientation to the new software only"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Ignoring fear may heighten uncertainty.",
+            "Discussing effects and providing support addresses the underlying concern.",
+            "Unsupported guarantees risk breaking trust.",
+            "Punishing questions prevents useful dialogue."
+          ],
+          "after": [
+            "Technical benefits do not directly address employees’ fear of losing their jobs.",
+            "Discussing effects and providing support addresses the underlying concern.",
+            "Progress reports may reduce general uncertainty but do not directly clarify job impacts or offer support.",
+            "Software orientation can build skills, but by itself does not address employment concerns or longer-term retraining."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-c-055",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Introduce it secretly",
+            "Require unconditional acceptance immediately",
+            "Exclude employees from testing",
+            "Involve affected employees in designing and piloting the workflow"
+          ],
+          "after": [
+            "Have the project team finalize the design using process records alone",
+            "Explain the finalized workflow after implementation",
+            "Use a technical pilot without involving the affected employees",
+            "Involve affected employees in designing and piloting the workflow"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Secrecy prevents feedback and increases uncertainty.",
+            "Enforced acceptance does not improve design insight.",
+            "Excluding users loses practical knowledge.",
+            "Employee involvement develops both ownership and better information."
+          ],
+          "after": [
+            "Process records can be valuable but exclude the practical experience of the affected employees.",
+            "Information after implementation does not give staff a role in identifying design problems beforehand.",
+            "A technical pilot might identify system problems but cannot capture firsthand user knowledge or build their ownership.",
+            "Employee involvement develops both ownership and better information."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-c-060",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Check adoption and identify barriers to sustaining the change",
+            "Estimate licensing costs of the software",
+            "Estimate the total licensing cost",
+            "Count staff who attended the initial training"
+          ],
+          "after": [
+            "Check adoption and identify barriers to sustaining the change",
+            "Estimate licensing costs of the software",
+            "Estimate the original project’s implementation cost",
+            "Count staff who attended the initial training"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Monitoring shows adoption and possible barriers.",
+            "Licensing costs are financial data, not evidence of ongoing use.",
+            "Licensing costs concern expenditure, not whether employees continue using the new process.",
+            "Training attendance alone does not show whether employees sustain the changed practice."
+          ],
+          "after": [
+            "Monitoring shows adoption and possible barriers.",
+            "Licensing costs are financial data, not evidence of ongoing use.",
+            "Implementation cost is relevant to spending control, not whether employees sustain the new method.",
+            "Training attendance alone does not show whether employees sustain the changed practice."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-c-065",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Input validation limiting quantities to allowed nonnegative values",
+            "A larger monitor",
+            "An additional report password",
+            "Changing the report font"
+          ],
+          "after": [
+            "Input validation limiting quantities to allowed nonnegative values",
+            "Generate an exception report after delivery records are saved",
+            "Limit editing of supplier master records to authorized staff",
+            "Back up delivery records at the end of each day"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "A rule can reject negative quantities immediately.",
+            "A monitor does not enforce data rules.",
+            "Report access restrictions do not validate quantity fields.",
+            "Typography does not change data validity."
+          ],
+          "after": [
+            "A rule can reject negative quantities immediately.",
+            "An exception report can identify invalid entries afterward, but it does not prevent their entry.",
+            "Supplier access controls do not establish acceptable values for the delivery quantity field.",
+            "Backups support recovery but can preserve invalid entries if those entries are not checked first."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-c-069",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Supply chain management system",
+            "Word processor",
+            "Recruitment tracking system",
+            "Personal calendar"
+          ],
+          "after": [
+            "Supply chain management system",
+            "Customer relationship management system",
+            "Human resource information system",
+            "Financial reporting system"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "SCM addresses inter-organizational coordination.",
+            "A word processor creates documents.",
+            "Recruitment systems support hiring.",
+            "A calendar does not integrate supply chain records."
+          ],
+          "after": [
+            "SCM addresses inter-organizational coordination.",
+            "CRM supports customer interactions and sales rather than coordinating supplier replenishment and deliveries.",
+            "HRIS supports workforce-related activities rather than supplier coordination.",
+            "A reporting system summarizes financial data; it does not directly coordinate orders and stock across suppliers."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-c-070",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Routine keyboard data entry",
+            "Basic document editing",
+            "Business intelligence",
+            "Physical equipment inventory only"
+          ],
+          "after": [
+            "Transaction processing",
+            "Database backup and recovery",
+            "Business intelligence",
+            "Master data management"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Data entry captures records, but does not analyze trends.",
+            "Document editing is not analytical processing.",
+            "BI turns records into actionable insights.",
+            "Physical inventory alone does not analyze sales trends."
+          ],
+          "after": [
+            "Transaction processing records routine events; it does not primarily analyze multiyear trends.",
+            "Backup and recovery protect records against data loss rather than visualizing trends.",
+            "BI turns records into actionable insights.",
+            "Master data management helps maintain consistent core records, not primarily analyze historical sales patterns."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-c-072",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Public website",
+            "Local printer connection",
+            "Isolated personal database",
+            "Extranet"
+          ],
+          "after": [
+            "Public website",
+            "A private intranet",
+            "A local area network",
+            "Extranet"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "A public website is available to general visitors.",
+            "Printer connectivity does not define external partner access.",
+            "An isolated database does not provide controlled external access.",
+            "Authorized outside partners access selected resources."
+          ],
+          "after": [
+            "A public website is available to general visitors.",
+            "An intranet is primarily for authorized members inside an organization; an extranet provides controlled access to outside partners.",
+            "A local area network connects devices in a limited geographic area; the case emphasizes controlled access for external partners.",
+            "Authorized outside partners access selected resources."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-c-073",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Least privilege",
+            "Unlimited access for convenience",
+            "Shared supervisor login",
+            "Allowing all edits but hiding them from reports"
+          ],
+          "after": [
+            "Least privilege",
+            "Role rotation",
+            "Multifactor authentication",
+            "Audit logging"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Restricting permissions to job needs limits unauthorized actions.",
+            "Unlimited access exposes unnecessary information and functions.",
+            "Shared identities weaken accountability.",
+            "Hiding edits does not prevent unauthorized changes."
+          ],
+          "after": [
+            "Restricting permissions to job needs limits unauthorized actions.",
+            "Periodically rotating duties may affect staffing risk but does not directly restrict current permissions to job needs.",
+            "Authentication verifies identity more securely but does not determine which functions the user may access.",
+            "Logging provides a record of actions; it does not itself restrict unauthorized editing."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-c-077",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Analyze and improve the business process before automating it",
+            "Buy the most expensive software first",
+            "Retain every existing step regardless of purpose",
+            "Measure success only by computer count"
+          ],
+          "after": [
+            "Analyze and improve the business process before automating it",
+            "Automate the current workflow without redesign",
+            "Standardize the software before analyzing the process",
+            "Conduct a postimplementation performance evaluation"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Process analysis and improvement inform useful automation.",
+            "Higher price does not guarantee better workflows.",
+            "Unnecessary steps can be eliminated.",
+            "Computer count does not establish process effectiveness."
+          ],
+          "after": [
+            "Process analysis and improvement inform useful automation.",
+            "Automating each existing step can preserve unnecessary approvals.",
+            "Software standardization can be valuable, but the case starts by analyzing and redesigning the business workflow.",
+            "A postimplementation evaluation measures results after deployment, whereas this analysis occurs before changing software."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-001",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Setting employee salaries",
+            "Preparing a tax return",
+            "Recognizing an unmet need",
+            "Recording sunk costs"
+          ],
+          "after": [
+            "Developing the venture’s operating budget",
+            "Evaluating an existing service’s financial performance",
+            "Recognizing an unmet need",
+            "Establishing a business partnership"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Pay decisions concern internal compensation, not opportunity identification.",
+            "Tax reporting is an administrative activity rather than identifying a potential service.",
+            "Correct: An opportunity starts with an identifiable customer problem.",
+            "Sunk costs are past expenditures that cannot be recovered, not a market need."
+          ],
+          "after": [
+            "Budget preparation estimates resource needs after an opportunity is identified.",
+            "The owner recognizes a customer access problem; financial performance is not yet being evaluated.",
+            "Correct: An opportunity starts with an identifiable customer problem.",
+            "No partnership arrangement is described."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-002",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Accounting ledger",
+            "Organizational chart",
+            "Share register",
+            "Value proposition"
+          ],
+          "after": [
+            "Revenue model",
+            "Customer segment",
+            "Distribution channel",
+            "Value proposition"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "A ledger records financial transactions rather than customer benefits.",
+            "An organizational chart describes reporting relationships and job roles.",
+            "A share register identifies ownership interests, not the value offered to customers.",
+            "Correct: A value proposition explains why a particular customer would choose an offer."
+          ],
+          "after": [
+            "A revenue model explains how the venture earns money, not the specific customer benefits promised.",
+            "A segment identifies the target customers, while the promise states the benefits offered to them.",
+            "A distribution channel describes how the offer reaches customers; the promise describes the value they receive.",
+            "Correct: A value proposition explains why a particular customer would choose an offer."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-003",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Customer complaint log",
+            "Business model",
+            "Product name",
+            "Employee attendance system"
+          ],
+          "after": [
+            "Revenue model alone",
+            "Business model",
+            "Marketing communication plan",
+            "Organizational structure"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "A complaint log records dissatisfaction rather than the model of operation.",
+            "Correct: A business model describes how a venture creates, delivers and captures value.",
+            "A name identifies a product but does not explain its delivery or revenue.",
+            "Attendance systems track work time but do not define how value is captured."
+          ],
+          "after": [
+            "The revenue model covers how money is earned, not all the delivery and channel decisions described.",
+            "Correct: A business model describes how a venture creates, delivers and captures value.",
+            "A communication plan focuses on attracting customers rather than the complete operating and revenue arrangement.",
+            "Structure defines roles and relationships, but does not describe all the means of creating, delivering and capturing value."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-016",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Traditional payroll administration",
+            "Social entrepreneurship",
+            "Short-term inventory speculation",
+            "Pure asset liquidation"
+          ],
+          "after": [
+            "Lifestyle entrepreneurship",
+            "Social entrepreneurship",
+            "Corporate intrapreneurship",
+            "Conventional profit-maximizing entrepreneurship"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Payroll is a support function and does not describe a mission-led venture.",
+            "Correct: Social entrepreneurship uses entrepreneurial methods to address a social need while seeking a sustainable way to operate.",
+            "Speculation in inventory focuses on price changes rather than the described social purpose.",
+            "Selling off assets is not the same as developing a sustainable solution to a social problem."
+          ],
+          "after": [
+            "A lifestyle venture primarily supports the owner’s preferred way of life, not necessarily the social mission described.",
+            "Correct: Social entrepreneurship uses entrepreneurial methods to address a social need while seeking a sustainable way to operate.",
+            "Intrapreneurship is entrepreneurial initiative within an established organization; the case describes a mission-led venture.",
+            "Financial goals may matter here, but the case explicitly emphasizes a social mission as well."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-017",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Competitive advantage",
+            "Outstanding tax liability",
+            "An abandoned market segment",
+            "An increase in bookkeeping complexity"
+          ],
+          "after": [
+            "Competitive advantage",
+            "Economies of scale",
+            "Market segmentation",
+            "Market penetration"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Correct: A competitive advantage gives a business a reason customers prefer it or allows it to operate better than competitors.",
+            "A tax liability is an amount owed, not a benefit customers value.",
+            "Customers are actively choosing the service, so the segment is not abandoned.",
+            "More complex records do not explain customer preference."
+          ],
+          "after": [
+            "Correct: A competitive advantage gives a business a reason customers prefer it or allows it to operate better than competitors.",
+            "Economies of scale involve falling average cost as output expands; no cost or scale evidence is given.",
+            "Segmentation divides buyers into groups, rather than explaining why customers prefer this particular provider.",
+            "Market penetration aims to increase sales in existing markets, not explain the distinctive reliability customers value."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-018",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Ignoring the risk",
+            "Automatically shifting all responsibility to the customer",
+            "Eliminating the need for inventory management",
+            "Reducing exposure through a backup supplier"
+          ],
+          "after": [
+            "Accepting the risk",
+            "Transferring the risk through insurance",
+            "Avoiding the risk by abandoning the venture",
+            "Reducing exposure through a backup supplier"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "The founder actively takes action rather than ignoring the uncertainty.",
+            "The backup arrangement does not transfer every loss to customers.",
+            "A second supplier may help continuity but inventory decisions are still necessary.",
+            "Correct: Risk reduction uses actions to lower the probability or impact of a negative outcome."
+          ],
+          "after": [
+            "Risk acceptance involves tolerating exposure rather than taking steps to reduce reliance on a supplier.",
+            "Insurance may transfer financial consequences, but it does not describe arranging a second supplier.",
+            "Risk avoidance would remove the relevant activity; the founder intends to launch with another source.",
+            "Correct: Risk reduction uses actions to lower the probability or impact of a negative outcome."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-020",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "The business purpose automatically",
+            "Distribution channels",
+            "The founder’s personality",
+            "The type of raw fruit necessarily used"
+          ],
+          "after": [
+            "Customer relationships",
+            "Distribution channels",
+            "Value proposition",
+            "Key resources"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "The purpose of selling jams may remain unchanged even with a different channel.",
+            "Correct: Channels describe how customers learn about, obtain and receive a venture’s value proposition.",
+            "A distribution decision concerns how the product reaches customers, not personality.",
+            "The producer can retain the same recipe while changing the channel."
+          ],
+          "after": [
+            "Customer relationships concern how the venture interacts with customers; the move primarily changes the route to market.",
+            "Correct: Channels describe how customers learn about, obtain and receive a venture’s value proposition.",
+            "The benefits of the jams need not change when the sales outlet changes.",
+            "Resources are assets and capabilities that support the business; the described decision changes how consumers obtain the product."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-022",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Train additional tutors using a repeatable lesson system",
+            "Remove all teaching standards",
+            "Stop accepting all new students",
+            "Require the founder to teach every additional lesson"
+          ],
+          "after": [
+            "Train additional tutors using a repeatable lesson system",
+            "Increase advertising while retaining the same teaching arrangements",
+            "Raise prices while keeping all lessons with the founder",
+            "Extend the founder’s working hours for each additional student"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Correct: Scalability means serving more customers without a proportional bottleneck in the founder’s own time.",
+            "Removing standards may harm consistency and does not create a repeatable system.",
+            "This limits growth rather than increasing the capacity to serve customers.",
+            "This increases dependence on the founder rather than reducing the capacity bottleneck."
+          ],
+          "after": [
+            "Correct: Scalability means serving more customers without a proportional bottleneck in the founder’s own time.",
+            "Marketing can attract more customers but does not remove the constraint on teaching capacity.",
+            "Higher prices may affect demand or revenue but do not directly add capacity.",
+            "Longer founder hours increase output only as more personal time becomes available; this retains the bottleneck."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-029",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "A purchasing invoice",
+            "A monthly cash-flow report",
+            "Organizational vision",
+            "An employee attendance target"
+          ],
+          "after": [
+            "Mission statement",
+            "Operational objective",
+            "Organizational vision",
+            "Core values statement"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "An invoice records a purchase or payment request.",
+            "A cash-flow report describes financial movement during a period.",
+            "Correct: A vision describes a desired future state and guides long-term direction.",
+            "Attendance targets are specific operational measures, not a broad future aspiration."
+          ],
+          "after": [
+            "A mission normally explains the current purpose and beneficiaries rather than a desired future position.",
+            "An operational objective specifies an actionable short-term target; the statement is a broad long-term aspiration.",
+            "Correct: A vision describes a desired future state and guides long-term direction.",
+            "Values describe principles guiding behavior, not primarily what the organization hopes to become."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-030",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Daily attendance register",
+            "Mission statement",
+            "Project completion certificate",
+            "Marketing expense report"
+          ],
+          "after": [
+            "Vision statement",
+            "Mission statement",
+            "Strategic objective",
+            "Core values statement"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "An attendance register tracks staff presence.",
+            "Correct: A mission states why an organization exists and whom it serves.",
+            "A completion certificate confirms work has been finished, not the organization’s reason for existence.",
+            "An expense report records spending rather than organizational purpose."
+          ],
+          "after": [
+            "A vision describes a desired future state; the statement identifies the cooperative’s present purpose.",
+            "Correct: A mission states why an organization exists and whom it serves.",
+            "An objective specifies a result to be achieved; the statement instead explains why the organization exists.",
+            "Values express guiding beliefs; the statement identifies services and beneficiaries."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-032",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "PESTEL analysis",
+            "A statement of owner equity",
+            "A production shift schedule",
+            "An employee appraisal checklist"
+          ],
+          "after": [
+            "PESTEL analysis",
+            "Value chain analysis",
+            "VRIO analysis",
+            "Break-even analysis"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Correct: PESTEL groups macro-environmental influences such as political, economic, social, technological, environmental and legal factors.",
+            "This describes financial ownership changes, not external environment.",
+            "This allocates working times for operations.",
+            "This evaluates staff performance rather than macro-environmental influences."
+          ],
+          "after": [
+            "Correct: PESTEL groups macro-environmental influences such as political, economic, social, technological, environmental and legal factors.",
+            "The value chain examines activities within the process of creating and delivering customer value.",
+            "VRIO assesses an organization’s resources and capabilities rather than broad environmental trends.",
+            "Break-even analysis assesses the sales needed to cover costs, not the wider external environment."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-033",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Supplier bargaining power",
+            "Internal employee rivalry",
+            "Buyer bargaining power",
+            "Threat of new entrants only"
+          ],
+          "after": [
+            "Supplier bargaining power",
+            "Rivalry among existing competitors",
+            "Buyer bargaining power",
+            "Threat of new entrants"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "The leverage described belongs to customers purchasing packaging, not input providers.",
+            "Porter’s industry force concerns market participants rather than competition between coworkers.",
+            "Correct: Few important customers and plentiful alternatives give those buyers leverage to negotiate price or service terms.",
+            "New-entry pressure may exist, but switching by the current major customers is the issue described."
+          ],
+          "after": [
+            "The leverage described belongs to customers purchasing packaging, not input providers.",
+            "Rivalry concerns competing suppliers; the scenario focuses on the leverage of their major buyers.",
+            "Correct: Few important customers and plentiful alternatives give those buyers leverage to negotiate price or service terms.",
+            "Entry pressure is not the principal issue; existing customers can readily switch suppliers."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-034",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Threat of transport firms only",
+            "Threat of substitutes",
+            "A decline in internal machine capacity",
+            "Bargaining power of workers"
+          ],
+          "after": [
+            "Rivalry among existing transport providers",
+            "Threat of substitutes",
+            "Threat of new transport providers",
+            "Bargaining power of suppliers"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "The pressure comes from another type of service rather than a direct transportation entrant.",
+            "Correct: Substitutes meet a similar customer need with a different type of product or service.",
+            "No reduction in the provider’s productive equipment is described.",
+            "The scenario focuses on how customers meet their need, not employee leverage."
+          ],
+          "after": [
+            "Rivalry among transport companies concerns direct competitors, not a different service meeting the same need.",
+            "Correct: Substitutes meet a similar customer need with a different type of product or service.",
+            "New transport entrants would enter the transport industry, unlike videoconferencing as an alternative.",
+            "Supplier power concerns the leverage of those supplying inputs to transport providers."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-037",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "A supplier invoice register",
+            "Employee personality testing",
+            "Cash reconciliation",
+            "Value chain analysis"
+          ],
+          "after": [
+            "PESTEL analysis",
+            "Industry five-forces analysis",
+            "Portfolio analysis",
+            "Value chain analysis"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "An invoice register records transactions but does not analyze how value is created.",
+            "Personality tests assess individuals rather than linked business activities.",
+            "Cash reconciliation compares financial records and balances, not value-creating activities.",
+            "Correct: Value chain analysis examines activities involved in creating and delivering customer value, including operations, logistics, marketing and service."
+          ],
+          "after": [
+            "PESTEL groups broad environmental influences rather than linked value-creating activities.",
+            "Five-forces analysis examines industry competition rather than the activities performed by the business.",
+            "Portfolio analysis compares businesses or products, rather than mapping the process that creates customer value.",
+            "Correct: Value chain analysis examines activities involved in creating and delivering customer value, including operations, logistics, marketing and service."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-039",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Individual job design",
+            "Corporate-level strategy",
+            "Daily operational planning",
+            "Customer complaint handling"
+          ],
+          "after": [
+            "Business-level strategy",
+            "Corporate-level strategy",
+            "Operational planning",
+            "Functional-level strategy"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Job design defines individual work tasks and responsibilities.",
+            "Correct: Corporate strategy concerns the overall scope and portfolio of an organization, including which industries or businesses it enters.",
+            "Daily operations organize immediate work rather than the company’s portfolio.",
+            "Complaint handling is a service activity, not the decision to enter an industry."
+          ],
+          "after": [
+            "Business-level strategy determines how a particular business competes, not which industries the overall organization should enter.",
+            "Correct: Corporate strategy concerns the overall scope and portfolio of an organization, including which industries or businesses it enters.",
+            "Operational planning organizes short-term execution of existing strategic decisions.",
+            "Functional strategy guides departments in supporting broader decisions, rather than selecting the corporate portfolio."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-045",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "A sole inventory-count system",
+            "Balanced scorecard",
+            "A cash-only ledger",
+            "An organizational chart"
+          ],
+          "after": [
+            "Key financial ratio analysis",
+            "Balanced scorecard",
+            "Management by objectives",
+            "Benchmarking"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Inventory counts measure stock levels, not the full range of strategic performance.",
+            "Correct: The balanced scorecard combines financial performance with nonfinancial perspectives, commonly customer, internal process, and learning and growth.",
+            "A cash ledger records financial movements but excludes the other perspectives.",
+            "An organizational chart describes reporting relationships, not these performance indicators."
+          ],
+          "after": [
+            "Financial ratios assess financial performance but do not by themselves incorporate the customer, processes and learning perspectives.",
+            "Correct: The balanced scorecard combines financial performance with nonfinancial perspectives, commonly customer, internal process, and learning and growth.",
+            "Management by objectives aligns individual and unit objectives with broader goals, without specifying the balanced scorecard’s four perspectives.",
+            "Benchmarking compares performance or practices against relevant standards rather than specifying these four strategic measurement perspectives."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-046",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Translating the strategy into assigned actions and resources",
+            "Writing another vision statement without changing responsibilities",
+            "Assuming approval alone guarantees execution",
+            "Only reviewing last year’s tax returns"
+          ],
+          "after": [
+            "Translating the strategy into assigned actions and resources",
+            "Reconsider the organization’s mission and long-term direction",
+            "Conduct another external environmental assessment",
+            "Begin a final evaluation of achieved results"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Correct: Implementation makes a strategic decision operational through responsibilities, resources, timelines and coordination.",
+            "A new vision alone does not solve the implementation gap.",
+            "Approving strategy is not the same as carrying out required activities.",
+            "Tax records may provide information, but they do not establish actions and resources for the plan."
+          ],
+          "after": [
+            "Correct: Implementation makes a strategic decision operational through responsibilities, resources, timelines and coordination.",
+            "The board has already approved the service strategy; reconsidering direction does not address missing tasks and resources.",
+            "Environmental assessment informs strategic choices, but the problem described is the lack of implementation arrangements.",
+            "Evaluation of outcomes comes after actions are undertaken; the stated plan lacks implementation resources."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-048",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "A single-point forecast",
+            "An employee ranking system",
+            "A fixed inventory audit",
+            "Scenario planning"
+          ],
+          "after": [
+            "A single-point forecast",
+            "Trend extrapolation",
+            "Contingency budgeting for one predefined disruption",
+            "Scenario planning"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "A single-point forecast gives one expected outcome instead of examining multiple possible futures.",
+            "Ranking staff performance is unrelated to alternative future conditions.",
+            "An audit checks existing records and stock accuracy, not possible future environments.",
+            "Correct: Scenario planning considers different plausible future conditions and how an organization could respond."
+          ],
+          "after": [
+            "A single-point forecast gives one expected outcome instead of examining multiple possible futures.",
+            "Trend extrapolation projects a historical pattern forward; the case compares alternative future conditions.",
+            "A contingency budget allocates funds for a particular possible event; the question describes broader alternative strategic futures.",
+            "Correct: Scenario planning considers different plausible future conditions and how an organization could respond."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-051",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "A current liability",
+            "Core competence",
+            "A market forecast",
+            "A customer invoice"
+          ],
+          "after": [
+            "A physical resource",
+            "Core competence",
+            "A marketing competence restricted to one product line",
+            "A financial resource"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "A current liability is a short-term financial obligation rather than know-how.",
+            "Correct: A core competence is an important combination of knowledge and capabilities that can support value creation across products or markets.",
+            "A forecast estimates future conditions rather than organizational capability.",
+            "An invoice documents a transaction and does not capture transferable expertise."
+          ],
+          "after": [
+            "The stated capability is accumulated know-how used across products, rather than a single physical asset.",
+            "Correct: A core competence is an important combination of knowledge and capabilities that can support value creation across products or markets.",
+            "The capability concerns engineering and is useful across several products, not a narrow marketing skill.",
+            "Financial resources include capital and funds; motor design knowledge is an organizational capability."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-053",
+      "review_group": "b",
+      "fields": {
+        "options": {
+          "before": [
+            "Whether costs cease to matter once the market grows",
+            "Whether expansion fits the current competitive position and resources",
+            "Whether the existing promise can be ignored",
+            "Whether a larger area always creates an advantage"
+          ],
+          "after": [
+            "Whether geographic expansion will increase total sales regardless of its cost",
+            "Whether expansion fits the current competitive position and resources",
+            "Whether the new market’s size alone justifies abandoning the same-day service promise",
+            "Whether the current city’s resources can be assumed sufficient for national operations"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Costs and resources remain important when deciding whether and how to expand.",
+            "Correct: Strategic fit concerns alignment between a proposed action, the organization’s capabilities and its chosen competitive position.",
+            "Ignoring a customer promise may undermine differentiation and trust.",
+            "Geographic expansion can add revenue opportunities, but it is not automatically advantageous."
+          ],
+          "after": [
+            "Sales alone cannot establish whether the expansion supports the existing competitive position.",
+            "Correct: Strategic fit concerns alignment between a proposed action, the organization’s capabilities and its chosen competitive position.",
+            "A larger market does not by itself justify sacrificing the advantage on which existing demand depends.",
+            "Resource requirements must be evaluated, not assumed unchanged when operating at a larger scale."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-b-063",
+      "review_group": "b",
+      "fields": {
+        "explanation": {
+          "before": "Turnover rate = 30 ÷ 200 × 100 = 15%. It expresses the departures during the period relative to the average workforce size.",
+          "after": "Employee turnover rate = departures ÷ average workforce × 100. Here, 30 ÷ 200 × 100 = 15%. In other words, departures during the year equal 15% of the average workforce size."
+        }
+      }
+    },
+    {
+      "id": "kid-d-013",
+      "review_group": "b",
+      "fields": {
+        "explanation": {
+          "before": "Customer acquisition cost equals acquisition spending divided by customers acquired. The calculation is 18,000 / 60 = 300 birr per new paying customer. The venture should compare this with the margin expected over each customer relationship, not just revenue.",
+          "after": "Customer acquisition cost = acquisition spending ÷ number of customers acquired. Divide 18,000 birr by 60 new paying customers: 300 birr per customer. Compare this amount with the expected contribution or margin over each customer relationship, not gross revenue alone."
+        }
+      }
+    },
+    {
+      "id": "kid-d-055",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "Project charter",
+            "Salary payment sheet",
+            "Final delivery receipt",
+            "Detailed test script"
+          ],
+          "after": [
+            "Project charter",
+            "Project budget",
+            "Project closure report",
+            "Detailed project schedule"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Correct: A project charter formally authorizes a project and provides its high-level purpose, initial scope and authority.",
+            "A payment sheet records compensation rather than project authority.",
+            "A delivery receipt typically follows provision of an item or service, not project authorization.",
+            "A test script defines how a feature will be tested rather than authorizing a project."
+          ],
+          "after": [
+            "Correct: A project charter formally authorizes a project and provides its high-level purpose, initial scope and authority.",
+            "A budget establishes estimated or approved costs, not the authority to start a project.",
+            "A closure report records final outcomes and completion rather than initial authorization.",
+            "A schedule specifies activities, sequence and timing; it does not formally authorize the project."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-057",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "Employee performance score",
+            "Project sponsor’s private budget",
+            "Project scope",
+            "Vendor selection criteria"
+          ],
+          "after": [
+            "Project schedule",
+            "Project budget",
+            "Project scope",
+            "Project quality standards"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "No performance measurement for staff is included.",
+            "The statement specifies work boundaries rather than private finances.",
+            "Correct: Project scope outlines what work and deliverables are included and what is explicitly excluded.",
+            "No standards for selecting a supplier are stated."
+          ],
+          "after": [
+            "A schedule specifies activity timing rather than the boundaries of the work.",
+            "A budget specifies planned costs rather than what the work includes or excludes.",
+            "Correct: Project scope outlines what work and deliverables are included and what is explicitly excluded.",
+            "Quality standards specify required levels of performance, not the overall boundary of work."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-058",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "An employee turnover analysis",
+            "Work breakdown structure",
+            "A customer segmentation matrix",
+            "Cash collection forecasting"
+          ],
+          "after": [
+            "Responsibility assignment matrix",
+            "Work breakdown structure",
+            "Network diagram",
+            "Resource breakdown structure"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Turnover analysis measures people leaving an organization, not decomposition of work.",
+            "Correct: A work breakdown structure decomposes the project scope into increasingly manageable components.",
+            "Segmentation classifies customers rather than project work.",
+            "Cash forecasting estimates receipts, not component deliverables."
+          ],
+          "after": [
+            "A responsibility matrix assigns people or roles to work; it does not decompose the scope.",
+            "Correct: A work breakdown structure decomposes the project scope into increasingly manageable components.",
+            "A network diagram represents activity dependencies, not the hierarchical decomposition of work.",
+            "A resource breakdown structure classifies resources, rather than decomposing deliverable-oriented work."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-059",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "Informal motivational messages",
+            "Unrelated project assumptions",
+            "Procurement invoices",
+            "Acceptance criteria"
+          ],
+          "after": [
+            "Quality improvement objectives",
+            "Project assumptions",
+            "Performance reports",
+            "Acceptance criteria"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Motivational messages do not specify objective conditions for accepting the deliverable.",
+            "These are explicit conditions for accepting the output, not unconfirmed assumptions.",
+            "Invoices request payment rather than define functional acceptance.",
+            "Correct: Acceptance criteria specify observable conditions an output must satisfy before the customer accepts it."
+          ],
+          "after": [
+            "Improvement objectives describe desired improvements, whereas these conditions explicitly determine acceptance.",
+            "Assumptions are planning premises treated as true rather than conditions for accepting outputs.",
+            "Performance reports communicate actual or forecast progress; these conditions specify what the customer will accept.",
+            "Correct: Acceptance criteria specify observable conditions an output must satisfy before the customer accepts it."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-060",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "Assess the change and follow the agreed approval process",
+            "Implement the change immediately without recording it",
+            "Replace the entire team without analysis",
+            "Reject every change regardless of value or impact"
+          ],
+          "after": [
+            "Assess the change and follow the agreed approval process",
+            "Add the feature to the scope baseline before assessing its impact",
+            "Ask the team to implement the feature using existing contingency funds",
+            "Reject the request solely because the baseline is approved"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Correct: A proposed change should be evaluated for effects on scope, cost, schedule and other constraints before approval or rejection under the agreed procedure.",
+            "Unrecorded extra work can lead to cost and schedule overruns.",
+            "Changing team members does not address the decision about the feature.",
+            "Some changes are valuable; the approval process should consider them on their merits."
+          ],
+          "after": [
+            "Correct: A proposed change should be evaluated for effects on scope, cost, schedule and other constraints before approval or rejection under the agreed procedure.",
+            "The scope baseline should change only after review and approval.",
+            "Availability of contingency does not substitute for assessing and approving a requested scope change.",
+            "An approved baseline does not prohibit authorized changes; assess their effects first."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-068",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "A risk event already realized",
+            "A cost baseline",
+            "A list of stakeholder preferences",
+            "A supplier’s marketing brochure"
+          ],
+          "after": [
+            "Actual cost",
+            "A cost baseline",
+            "Risk register",
+            "Cost forecast"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "A risk event is an uncertainty that occurred; it is not the planned budget.",
+            "Correct: The cost baseline is the approved, time-phased spending plan used to track cost performance.",
+            "Preferences describe needs rather than authorized cost expectations.",
+            "A brochure advertises offers rather than establishing the approved project budget."
+          ],
+          "after": [
+            "Actual cost measures spending already incurred, not the approved spending plan.",
+            "Correct: The cost baseline is the approved, time-phased spending plan used to track cost performance.",
+            "A risk register records project uncertainties and responses, not the approved time-phased budget.",
+            "A forecast estimates likely future costs, while the baseline is the approved comparison plan."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-069",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "Procurement contract negotiation",
+            "Stakeholder identification",
+            "Project authorization",
+            "Quality control"
+          ],
+          "after": [
+            "Quality assurance",
+            "Quality planning",
+            "Process improvement",
+            "Quality control"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Negotiation sets purchasing terms and is not the direct activity shown.",
+            "Identifying interested groups does not test whether the system meets requirements.",
+            "Authorization grants permission to undertake the project, rather than testing outputs.",
+            "Correct: Quality control examines deliverables or results against specified quality requirements to detect defects and nonconformities."
+          ],
+          "after": [
+            "Quality assurance primarily evaluates and improves the processes used to produce quality outputs.",
+            "Quality planning specifies relevant requirements and how quality will be achieved.",
+            "Process improvement changes methods to increase effectiveness; these tests directly assess completed outputs.",
+            "Correct: Quality control examines deliverables or results against specified quality requirements to detect defects and nonconformities."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-073",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "Purchase receipt",
+            "Final acceptance certificate",
+            "Employee contact list",
+            "Risk register"
+          ],
+          "after": [
+            "Issue log",
+            "Stakeholder register",
+            "Change log",
+            "Risk register"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "A receipt records a transaction rather than uncertain future events.",
+            "An acceptance certificate records completion or approval of deliverables, not ongoing risk management.",
+            "A contact list stores details of individuals, not risk assessments and responses.",
+            "Correct: A risk register captures identified uncertainties and how they will be monitored or addressed."
+          ],
+          "after": [
+            "An issue log records problems that have already arisen; the listed disruptions are possible future events.",
+            "A stakeholder register records people or groups and related information, not risk-specific assessments and responses.",
+            "A change log tracks proposed or approved changes, not potential disruptions and risk responses.",
+            "Correct: A risk register captures identified uncertainties and how they will be monitored or addressed."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-075",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "Material inventory control",
+            "Equipment maintenance scheduling",
+            "Communication management",
+            "Activity duration estimation"
+          ],
+          "after": [
+            "Resource management",
+            "Risk management",
+            "Communication management",
+            "Schedule management"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Inventory planning concerns obtaining and tracking materials, not information flow.",
+            "Equipment maintenance does not explain project stakeholder communication.",
+            "Correct: Communication management determines what information stakeholders need, who receives it, how it is delivered and when.",
+            "Duration estimation predicts how long work will take, not reporting frequency."
+          ],
+          "after": [
+            "Resource management concerns obtaining and using people, equipment and materials.",
+            "Risk management concerns uncertainty and responses; the scenario specifically sets routine information flows and escalation.",
+            "Correct: Communication management determines what information stakeholders need, who receives it, how it is delivered and when.",
+            "Schedule management concerns activity timing, not who receives project information and how."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-076",
+      "review_group": "c",
+      "fields": {
+        "question": {
+          "before": "Two noncritical tasks are scheduled for the same day and both require the only available technician. The manager moves one task to a later feasible date to resolve the overload. Which scheduling technique is this?",
+          "after": "Two noncritical tasks are scheduled for the same day and require the only available technician. To resolve the resource overload, the manager moves one task to a later feasible date, even if the project completion date must change. Which scheduling technique is this?"
+        }
+      }
+    },
+    {
+      "id": "kid-d-077",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "Iterative and incremental development",
+            "A fixed-asset audit",
+            "A single final-delivery-only approach",
+            "Permanent scope freeze at the outset"
+          ],
+          "after": [
+            "Iterative and incremental development",
+            "Predictive development with a fixed detailed scope",
+            "Sequential development with one final release",
+            "One-pass development with no planned revisions"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Correct: An iterative and incremental approach develops work in repeated cycles and delivers portions progressively.",
+            "Auditing assets is an accounting activity, not a development approach.",
+            "The team delivers usable portions regularly rather than waiting for one final release.",
+            "The feedback is actively used to refine subsequent work, so changes are not permanently excluded."
+          ],
+          "after": [
+            "Correct: An iterative and incremental approach develops work in repeated cycles and delivers portions progressively.",
+            "A predictive approach generally establishes requirements and plans in advance, unlike regular feedback-driven increments.",
+            "The team delivers usable portions regularly, not just a single final release.",
+            "The team repeatedly refines its work using feedback, rather than completing it in one pass."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-d-079",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "Repeat the exact same project regardless of outcome",
+            "Capture lessons learned for future projects",
+            "Exclude all evidence of problems",
+            "Calculate only daily wages"
+          ],
+          "after": [
+            "Conduct a final acceptance test",
+            "Capture lessons learned for future projects",
+            "Establish the next project’s scope baseline",
+            "Calculate the final cost variance"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "The intent is to improve future decisions, not blindly repeat them.",
+            "Correct: Lessons learned document useful experience from success and failure so future teams can avoid repeat mistakes and reuse effective practices.",
+            "Documenting problems honestly is important for learning from experience.",
+            "The review considers decisions, assumptions and improvement rather than payroll alone."
+          ],
+          "after": [
+            "Acceptance testing checks whether deliverables meet specified acceptance criteria.",
+            "Correct: Lessons learned document useful experience from success and failure so future teams can avoid repeat mistakes and reuse effective practices.",
+            "The discussion captures experience rather than approving a new scope baseline.",
+            "Cost variance compares earned value with actual cost; the discussion covers broader experience."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-e-003",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "Are all mobile payments successful?",
+            "What factors influence the adoption of mobile payments among small retailers?",
+            "Do mobile phones exist?",
+            "How can all stores be forced to adopt payments?"
+          ],
+          "after": [
+            "What percentage of small retailers currently accept mobile payments?",
+            "What factors influence the adoption of mobile payments among small retailers?",
+            "How many payment applications are available to small retailers?",
+            "How do small retailers account for cash transactions?"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "It is overly broad and does not identify the relevant group.",
+            "It investigates the proposed differences.",
+            "It does not address adoption among retailers.",
+            "It assumes a policy goal rather than investigating reasons."
+          ],
+          "after": [
+            "This describes current adoption, but it does not investigate the reasons for different adoption rates.",
+            "It investigates the proposed differences.",
+            "This counts available applications, not factors explaining differences in adoption.",
+            "This concerns cash accounting rather than factors influencing mobile-payment adoption."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-e-006",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "Employee training hours.",
+            "The questionnaire used in the study.",
+            "The researcher’s office.",
+            "Individual sales revenue."
+          ],
+          "after": [
+            "Employee training hours.",
+            "Employee tenure.",
+            "Number of training sessions offered.",
+            "Individual sales revenue."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Training hours serve as the independent or predictor variable.",
+            "The questionnaire is an instrument, not the outcome.",
+            "The location does not define the dependent variable.",
+            "It is the predicted outcome."
+          ],
+          "after": [
+            "Training hours serve as the independent or predictor variable.",
+            "Tenure may be a control or additional predictor, but it is not the stated outcome.",
+            "This could be a training-related input, not the sales outcome the study predicts.",
+            "It is the predicted outcome."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-e-008",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "Convenience sampling.",
+            "Data fabrication.",
+            "Deductive reasoning.",
+            "Inductive reasoning."
+          ],
+          "after": [
+            "Abductive reasoning.",
+            "Descriptive research.",
+            "Deductive reasoning.",
+            "Inductive reasoning."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Sampling concerns participant selection, not reasoning.",
+            "There is no evidence of invented data.",
+            "It moves from theory to a testable prediction.",
+            "Induction develops broader patterns from observed data."
+          ],
+          "after": [
+            "Abduction seeks the best explanation for surprising observations rather than starting with a theory to test a prediction.",
+            "Descriptive research summarizes characteristics; the question asks about the direction of reasoning.",
+            "It moves from theory to a testable prediction.",
+            "Induction develops broader patterns from observed data."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-e-025",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "Decrease the number of employees in the sample.",
+            "Expert review of the instrument against the complete duty framework.",
+            "Increase the font size of the questions.",
+            "Ask the same scheduling questions twice."
+          ],
+          "after": [
+            "Increase the sample size without changing the instrument.",
+            "Expert review of the instrument against the complete duty framework.",
+            "Compare responses with an unrelated aptitude test.",
+            "Ask the same scheduling questions twice."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Sample size does not fix missing dimensions.",
+            "This checks whether relevant content is represented.",
+            "Formatting does not resolve incomplete coverage.",
+            "Repetition addresses consistency at most, not content coverage."
+          ],
+          "after": [
+            "A larger sample does not fix missing content dimensions.",
+            "This checks whether relevant content is represented.",
+            "Comparison with an unrelated construct does not establish coverage of the full duty framework.",
+            "Repetition addresses consistency at most, not content coverage."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-e-030",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "Include names in all public charts.",
+            "Use participant codes, store the name-code link securely and restrict access.",
+            "Post the full recordings to an open group.",
+            "Promise no data will ever be stored but keep unrestricted copies."
+          ],
+          "after": [
+            "Remove names from charts but keep the full recordings publicly accessible.",
+            "Use participant codes, store the name-code link securely and restrict access.",
+            "Store full named recordings in a shared folder accessible to all staff.",
+            "Use participant codes but store the name-code link beside the data with unrestricted access."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Publishing identities undermines confidentiality.",
+            "This reduces exposure of identifiable information.",
+            "This discloses identities to unauthorized people.",
+            "This is misleading and provides no protection."
+          ],
+          "after": [
+            "Removing names in charts does not protect identities contained in unrestricted recordings.",
+            "This reduces exposure of identifiable information.",
+            "Broad access exposes identifiable information unnecessarily.",
+            "Unrestricted access to the code link undermines the protection offered by participant codes."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-f-017",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "First-in, first-out",
+            "ABC inventory analysis",
+            "Random spot ordering",
+            "Fixed-position layout"
+          ],
+          "after": [
+            "First-in, first-out",
+            "ABC inventory analysis",
+            "Economic order quantity",
+            "Periodic inventory review"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "FIFO governs the order in which items leave inventory.",
+            "Correct. ABC classification prioritizes inventory control using relative economic importance. A items typically account for a large share of annual inventory value.",
+            "Random ordering does not rank economic importance.",
+            "Fixed-position layout concerns facility arrangement."
+          ],
+          "after": [
+            "FIFO governs the order in which items leave inventory.",
+            "Correct. ABC classification prioritizes inventory control using relative economic importance. A items typically account for a large share of annual inventory value.",
+            "EOQ determines order size based on ordering and holding costs; it does not classify items by annual usage value.",
+            "Periodic review sets review timing but does not itself classify inventory by annual usage value."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-f-022",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "Pareto chart",
+            "Gantt chart",
+            "Organization chart",
+            "Process capacity table"
+          ],
+          "after": [
+            "Pareto chart",
+            "Fishbone diagram",
+            "Control chart",
+            "Scatterplot"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Correct. A Pareto chart ranks categories by frequency or other impact. It helps identify the relatively few categories that account for a large share of problems.",
+            "Gantt charts show task schedules.",
+            "Organization charts display reporting relationships.",
+            "Capacity tables measure production potential."
+          ],
+          "after": [
+            "Correct. A Pareto chart ranks categories by frequency or other impact. It helps identify the relatively few categories that account for a large share of problems.",
+            "A fishbone diagram organizes possible causes; a Pareto chart ranks measured causes by frequency or impact.",
+            "A control chart tracks process measurements over time against control limits.",
+            "A scatterplot shows the relationship between paired numerical variables, not a ranked list of complaint categories."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-f-033",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "All lead times automatically become zero",
+            "Bullwhip effect",
+            "Product spoilage becomes impossible",
+            "Fixed manufacturing costs disappear"
+          ],
+          "after": [
+            "Capacity bottlenecks at every supplier",
+            "Bullwhip effect",
+            "Physical inventory shrinkage",
+            "Fixed manufacturing cost per period"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Sharing information does not eliminate physical travel or production times.",
+            "Correct. The bullwhip effect is the amplification of demand changes upstream. Better demand visibility can reduce unnecessary order fluctuations.",
+            "Perishables may still spoil.",
+            "Manufacturing fixed costs do not disappear simply through information sharing."
+          ],
+          "after": [
+            "Information sharing may improve planning but does not directly remove physical capacity limits.",
+            "Correct. The bullwhip effect is the amplification of demand changes upstream. Better demand visibility can reduce unnecessary order fluctuations.",
+            "Inventory shrinkage concerns loss or discrepancies in stock, not upstream amplification of demand changes.",
+            "Sharing demand information does not directly eliminate fixed manufacturing costs."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-f-034",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "Preventive maintenance",
+            "Corrective maintenance",
+            "No maintenance",
+            "Emergency repair"
+          ],
+          "after": [
+            "Preventive maintenance",
+            "Corrective maintenance",
+            "Condition-based maintenance",
+            "Predictive maintenance"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Correct. Preventive maintenance schedules work before failure to reduce the probability of breakdown.",
+            "Corrective maintenance fixes equipment after failure.",
+            "The filter replacement is maintenance.",
+            "An emergency repair is a response to an urgent breakdown."
+          ],
+          "after": [
+            "Correct. Preventive maintenance schedules work before failure to reduce the probability of breakdown.",
+            "Corrective maintenance fixes equipment after failure.",
+            "Condition-based maintenance is triggered by assessed equipment condition; the scenario specifies a fixed replacement interval.",
+            "Predictive maintenance uses data or trends to anticipate when service is needed; the stated replacement follows a fixed interval."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-f-035",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "Product material defects",
+            "Interest rate risk",
+            "Inventory spoilage",
+            "Demand variability and congestion"
+          ],
+          "after": [
+            "Quality conformance of medical equipment",
+            "Facility layout inefficiency",
+            "Demand forecasting error",
+            "Demand variability and congestion"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "This does not address defects in physical products.",
+            "The scheduling system is not a financial hedge.",
+            "It changes patient arrivals, not physical stock life.",
+            "Correct. Appointment scheduling can reduce peaks in arrivals and balance demand with limited service capacity, lowering congestion."
+          ],
+          "after": [
+            "Appointment scheduling changes the timing of arrivals, not equipment conformance.",
+            "The scenario does not change the physical layout.",
+            "The appointment system distributes arrivals across time; the stated problem is congestion rather than inaccurate demand forecasts.",
+            "Correct. Appointment scheduling can reduce peaks in arrivals and balance demand with limited service capacity, lowering congestion."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-f-041",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "65%",
+            "35%",
+            "140,000%",
+            "53.8%"
+          ],
+          "after": [
+            "65%",
+            "35%",
+            "153.8%",
+            "53.8%"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "This is cost of goods sold as a share of sales.",
+            "Correct. Gross profit = 400,000 − 260,000 = 140,000 birr. Margin = 140,000/400,000 × 100 = 35%.",
+            "140,000 is gross profit in birr, not a percentage.",
+            "This is gross profit divided by cost, not sales."
+          ],
+          "after": [
+            "This is cost of goods sold as a share of sales.",
+            "Correct. Gross profit = 400,000 − 260,000 = 140,000 birr. Margin = 140,000/400,000 × 100 = 35%.",
+            "This divides sales by cost of goods sold, rather than gross profit by sales.",
+            "This is gross profit divided by cost, not sales."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-f-046",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "Follow up promptly on invoices approaching their due dates",
+            "Allow every customer unlimited credit",
+            "Lengthen all credit periods",
+            "Stop sending statements to customers"
+          ],
+          "after": [
+            "Follow up promptly on invoices approaching their due dates",
+            "Increase credit limits for all customers",
+            "Extend the payment period from 30 to 60 days",
+            "Delay invoicing until the end of each month"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Correct. Collection procedures and reminders can accelerate payment, reducing funds tied up in receivables while retaining the sale.",
+            "Unlimited credit can increase collection risk.",
+            "Longer periods tend to delay payment.",
+            "Removing statements makes customers less informed about amounts due."
+          ],
+          "after": [
+            "Correct. Collection procedures and reminders can accelerate payment, reducing funds tied up in receivables while retaining the sale.",
+            "Higher credit limits can increase receivables and do not directly shorten payment time.",
+            "A longer credit period gives customers more time to pay rather than reducing collection time.",
+            "Delayed invoicing can postpone payment rather than accelerate collection."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-f-069",
+      "review_group": "c",
+      "fields": {
+        "options": {
+          "before": [
+            "Split each job among all technicians equally",
+            "Choose one-to-one assignments that optimize the total measure, such as cost",
+            "Assign every job to the same technician",
+            "Avoid any comparison of costs or times"
+          ],
+          "after": [
+            "Allocate fractions of each job among technicians",
+            "Choose one-to-one assignments that optimize the total measure, such as cost",
+            "Minimize each technician’s individual cost without checking other assignments",
+            "Assign jobs by arrival time only"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Splitting violates the one-to-one assumption.",
+            "Correct. Assignment optimization pairs agents and tasks one-to-one. The objective may minimize cost or time while respecting the pairing constraints.",
+            "One technician cannot fill all task assignments.",
+            "Comparing assigned costs or times is central to the model."
+          ],
+          "after": [
+            "The stated assignment requires exactly one technician per job.",
+            "Correct. Assignment optimization pairs agents and tasks one-to-one. The objective may minimize cost or time while respecting the pairing constraints.",
+            "Separate choices may assign multiple technicians to the same job; the assignment model optimizes the total while respecting constraints.",
+            "An arrival-order rule does not generally optimize the stated total cost or time."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-f-071",
+      "review_group": "tail",
+      "fields": {
+        "question": {
+          "before": "A delivery company must select a route from A to D. Travel distances are A–B=4, B–D=8, A–C=5, C–D=3, and direct A–D=10. Which listed route is shortest?",
+          "after": "A delivery company must select a route from A to D. Two-way travel distances are A–B=4, B–D=8, A–C=5, C–D=3, and direct A–D=10. Which listed route is shortest?"
+        }
+      }
+    },
+    {
+      "id": "kid-g-016",
+      "review_group": "tail",
+      "fields": {
+        "options": {
+          "before": [
+            "Create another sales department with an identical sales target.",
+            "Give each department a separate unconnected ordering database.",
+            "Remove all coordination meetings so each function works faster.",
+            "Create a cross-functional order review process with shared delivery information."
+          ],
+          "after": [
+            "Expand the sales department without changing its access to stock information.",
+            "Maintain separate ordering databases and reconcile them at month-end.",
+            "Set independent targets for each function and review each function separately.",
+            "Create a cross-functional order review process with shared delivery information."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "An additional sales department does not resolve the information gap.",
+            "Unconnected databases would make coordination harder.",
+            "Removing coordination would preserve the original problem.",
+            "It links relevant functions around the same order outcome."
+          ],
+          "after": [
+            "More sales staff do not correct the missing shared order and inventory information.",
+            "Monthly reconciliation is too late to reliably coordinate delivery promises as orders arrive.",
+            "Separate targets and reviews do not resolve the cross-functional coordination problem.",
+            "It links relevant functions around the same order outcome."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-g-021",
+      "review_group": "tail",
+      "fields": {
+        "options": {
+          "before": [
+            "Replace the team with another group using the same unavailable parts.",
+            "Increase sanctions without changing the supply process.",
+            "Fix parts availability and reassess performance against achievable targets.",
+            "Remove every performance target permanently."
+          ],
+          "after": [
+            "Recruit additional repair workers under the existing parts supply process.",
+            "Set more detailed individual performance targets before adjusting supplies.",
+            "Fix parts availability and reassess performance against achievable targets.",
+            "Reduce the team’s target without changing the availability of parts."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "New workers would face the same stated obstacle.",
+            "Sanctions cannot make parts available.",
+            "It removes the operational obstacle and supports fair evaluation.",
+            "Targets can remain useful once the supply issue is addressed."
+          ],
+          "after": [
+            "Extra workers still face the same constraint on replacement parts.",
+            "More detailed targets do not make parts available.",
+            "It removes the operational obstacle and supports fair evaluation.",
+            "Reducing the target may reflect current constraints but does not address the identified cause."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-g-036",
+      "review_group": "tail",
+      "fields": {
+        "options": {
+          "before": [
+            "The organization must use only one element of the marketing mix at a time.",
+            "The proposed marketing mix conflicts with the chosen target position.",
+            "The company has too little price information to create any brand logo.",
+            "A product cannot ever be sold through retail stores and online channels."
+          ],
+          "after": [
+            "The firm should maintain premium packaging while revising only the sales forecast.",
+            "The proposed marketing mix conflicts with the chosen target position.",
+            "The main problem is a lack of differentiation between competing notebook brands.",
+            "The firm should prioritize broader distribution without reviewing the intended target position."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Marketing mix elements normally work together.",
+            "The elements do not consistently support the proposed value proposition.",
+            "The evidence concerns strategic inconsistency, not logo design.",
+            "Multiple channels may coexist when they fit the strategy."
+          ],
+          "after": [
+            "A revised forecast does not align its premium packaging and price with affordable positioning.",
+            "The elements do not consistently support the proposed value proposition.",
+            "The scenario identifies inconsistency in the firm’s own mix, rather than insufficient competitor differentiation.",
+            "Distribution is one part of the mix; wider access alone would not resolve incompatible pricing and promotion."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-h-007",
+      "review_group": "tail",
+      "fields": {
+        "options": {
+          "before": [
+            "High agreement between raters, but weak evidence of predictive validity",
+            "Weak agreement between raters, with strong predictive validity",
+            "Both reliability and predictive validity are demonstrated",
+            "Neither reliability nor predictive validity can ever be examined with such data"
+          ],
+          "after": [
+            "High agreement between raters, but weak evidence of predictive validity",
+            "Weak agreement between raters, with strong predictive validity",
+            "Both reliability and predictive validity are demonstrated",
+            "Weak predictive validity prevents any conclusion about agreement between raters."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "The two observations concern separate measurement properties.",
+            "Agreement was high and prediction weak, not the reverse.",
+            "Agreement alone does not establish prediction.",
+            "Both properties can be investigated using suitable ratings and outcome data."
+          ],
+          "after": [
+            "The two observations concern separate measurement properties.",
+            "Agreement was high and prediction weak, not the reverse.",
+            "Agreement alone does not establish prediction.",
+            "Agreement between raters can be assessed independently of predictive validity."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-h-037",
+      "review_group": "tail",
+      "fields": {
+        "question": {
+          "before": "Three workers receive an identical task independently, and their completed units are simply added together. Another team must exchange unfinished designs repeatedly before reaching a common solution. What distinguishes the second team?",
+          "after": "Three workers receive an identical task independently, and their completed units are simply added together. Another team must exchange unfinished designs repeatedly before reaching a common solution. Which statement correctly compares the task interdependence of the second team with that of the first?"
+        }
+      }
+    },
+    {
+      "id": "kid-h-040",
+      "review_group": "tail",
+      "fields": {
+        "options": {
+          "before": [
+            "Give the technician a longer title",
+            "Ask the technician to attend more management meetings",
+            "Increase the number of unrelated administrative positions",
+            "Cross-train additional staff to perform the specialist's critical work"
+          ],
+          "after": [
+            "Formalize the technician’s authority over all maintenance decisions.",
+            "Require regular reporting from the technician on service performance.",
+            "Provide the technician with a larger maintenance budget.",
+            "Cross-train additional staff to perform the specialist's critical work"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "A title does not add alternatives.",
+            "Meetings do not supply backup expertise.",
+            "Unrelated staffing does not replace the specialist's skills.",
+            "Cross-training increases the availability of the scarce capability."
+          ],
+          "after": [
+            "Formal authority does not add alternative sources of expertise.",
+            "Reporting improves oversight but does not create a replacement source of critical skills.",
+            "More resources for the same specialist do not make their expertise easier to replace.",
+            "Cross-training increases the availability of the scarce capability."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-i-009",
+      "review_group": "tail",
+      "fields": {
+        "options": {
+          "before": [
+            "Equity financing guarantees all profits stay with the founders",
+            "The two options have identical ownership consequences",
+            "The loan automatically eliminates all operating risks",
+            "The loan requires repayments even when sales disappoint"
+          ],
+          "after": [
+            "Equity requires scheduled repayments as well as sharing the business’s ownership.",
+            "Debt and equity transfer the same percentage of ownership to the funder.",
+            "The loan makes repayment conditional on achieving a specified sales target.",
+            "The loan requires repayments even when sales disappoint"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Equity gives the investor a share of ownership and possible distributions.",
+            "Debt does not ordinarily transfer ownership; equity does.",
+            "Financing arrangements do not eliminate the venture's operating risks.",
+            "Repayment obligations survive poor sales unless renegotiated under the loan terms."
+          ],
+          "after": [
+            "Equity shares ownership and possible returns but does not ordinarily require loan-style scheduled repayments.",
+            "A conventional loan does not ordinarily transfer equity ownership.",
+            "No sales-dependent repayment condition is stated in the loan offer.",
+            "Repayment obligations survive poor sales unless renegotiated under the loan terms."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-i-013",
+      "review_group": "tail",
+      "fields": {
+        "options": {
+          "before": [
+            "Total cost of producing the empty bottles",
+            "Number of staff who personally favor each flavor",
+            "Number of labels printed before the trial",
+            "Purchase share by flavor among trial customers"
+          ],
+          "after": [
+            "Average customer ratings of packaging appearance.",
+            "Number of staff who personally favor each flavor.",
+            "Production volume planned for each flavor before the trial.",
+            "Purchase share by flavor among trial customers"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Bottle cost is unrelated to which flavor customers prefer.",
+            "Staff opinions may differ from trial customers.",
+            "Label counts are production decisions, not buyer preferences.",
+            "The measure reflects actual choice under comparable conditions."
+          ],
+          "after": [
+            "Packaging ratings do not directly measure flavor choice among trial buyers.",
+            "Staff preferences may differ from customer purchasing behavior.",
+            "Planned production is a management decision, not an observed preference.",
+            "The measure reflects actual choice under comparable conditions."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-i-031",
+      "review_group": "tail",
+      "fields": {
+        "question": {
+          "before": "A low-cost courier considers adding optional personalized delivery reports. Its current price per delivery is 100 birr and variable cost is 70 birr. The new reports would add 12 birr to the cost, while the target customers would pay just 5 birr extra. If delivery volume were unchanged and all other costs remained the same, what would happen to contribution per delivery if the reports were introduced?",
+          "after": "A low-cost courier considers adding optional personalized delivery reports. Its current price per delivery is 100 birr and variable cost is 70 birr. The new reports would add 12 birr to the cost, while the target customers would pay just 5 birr extra. Assuming all deliveries include the report at the higher price, and delivery volume and other costs remain unchanged, what would happen to contribution per delivery if the reports were introduced?"
+        }
+      }
+    },
+    {
+      "id": "kid-i-038",
+      "review_group": "tail",
+      "fields": {
+        "options": {
+          "before": [
+            "It guarantees long-term superiority because it is technologically advanced",
+            "It may improve performance without creating a sustained advantage over rivals",
+            "It creates an advantage that cannot be copied by competitors",
+            "It makes the organization's remaining capabilities irrelevant"
+          ],
+          "after": [
+            "Its advanced technology makes the machine a rare resource in this market.",
+            "It may improve performance without creating a sustained advantage over rivals",
+            "Improved product quality is sufficient to make the machine difficult for rivals to imitate.",
+            "The investment should be assessed solely by the machine’s technical performance."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "Technology alone does not guarantee relative superiority.",
+            "Common access reduces the likelihood of lasting uniqueness.",
+            "The machine can be acquired by rivals.",
+            "People, routines and other complementary capabilities can still determine performance."
+          ],
+          "after": [
+            "The same machine is available to competitors at similar prices, so rarity is not established.",
+            "Common access reduces the likelihood of lasting uniqueness.",
+            "Quality improvement is valuable, but readily available equipment is not difficult to imitate.",
+            "Complementary people, processes and capabilities may determine its strategic value."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-i-066",
+      "review_group": "tail",
+      "fields": {
+        "options": {
+          "before": [
+            "Output completion as proof of benefit realization",
+            "Low adoption as evidence of failed software delivery",
+            "Output delivery versus achievement of intended benefits",
+            "Software completion versus an absence of observable outcomes"
+          ],
+          "after": [
+            "Output completion as proof of benefit realization",
+            "Low adoption as evidence of failed software delivery",
+            "Output delivery versus achievement of intended benefits",
+            "Output delivery versus the assumption that usage cannot be measured"
+          ]
+        },
+        "reasons": {
+          "before": [
+            "A delivered output does not guarantee use or other benefits.",
+            "The low adoption does not erase completion of the software.",
+            "Both the completed deliverable and the currently weak outcome can be recognized.",
+            "Observed usage provides an outcome indicator that can be monitored."
+          ],
+          "after": [
+            "A delivered output does not guarantee use or other benefits.",
+            "The low adoption does not erase completion of the software.",
+            "Both the completed deliverable and the currently weak outcome can be recognized.",
+            "The adoption rate provides an observable outcome indicator."
+          ]
+        }
+      }
+    },
+    {
+      "id": "kid-k-040",
+      "review_group": "tail",
+      "fields": {
+        "options": {
+          "before": [
+            "Delete the cost objective from the model.",
+            "Assume a driver can serve both routes simultaneously.",
+            "Use the schedule because the optimizer found a low cost.",
+            "Add the missing driver availability constraint and solve again."
+          ],
+          "after": [
+            "Replace the cost objective with a total route coverage objective.",
+            "Schedule the same overlapping routes but add an overtime allowance.",
+            "Retain the schedule and review the cost estimates for each route.",
+            "Add the missing driver availability constraint and solve again."
+          ]
+        },
+        "reasons": {
+          "before": [
+            "The objective is valid; the feasibility constraints need correction.",
+            "This contradicts the real constraint.",
+            "The low-cost schedule is operationally infeasible.",
+            "This addresses the identified model omission."
+          ],
+          "after": [
+            "Changing the objective does not resolve the invalid overlap.",
+            "Overtime cannot make one driver available on simultaneous routes.",
+            "Accurate cost estimates do not resolve a missing availability constraint.",
+            "This addresses the identified model omission."
+          ]
+        }
+      }
+    }
+  ]
+}
