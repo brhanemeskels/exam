@@ -1,2 +1,21 @@
 __pycache__/
 *.pyc
+
+# Never commit local credentials or private study exports
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+secrets.json
+secrets.local.*
+*.local.json
+study-backup*.json
+kid-backup*.json
+dag-backup*.json
