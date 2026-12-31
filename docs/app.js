@@ -437,4 +437,4 @@ if(state.lastResult?.rows?.some(row=>!byId.has(row.id))){state.lastResult=null;s
 state.custom=normalizeCustom(state.custom);if(migrateSchedule())save();
 if(active()&&state.session.mode==='mock'&&state.session.deadline<=Date.now())sessionResult('time');render();tick=setInterval(timerUpdate,500);
 if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js').catch(()=>{});}
-}catch(e){main.innerHTML='<div class="card load-error"><h2>Kid could not open the question bank.</h2><p>Check your connection and try again.</p><button class="primary" onclick="location.reload()">Try again</button></div>';renderFooter();}})();
+}catch(e){main.innerHTML='<div class="card load-error"><h2>Kid could not open the question bank.</h2><p>Check your connection and try again.</p><button class="primary" data-action="reload-storage">Try again</button></div>';renderFooter();}})();
