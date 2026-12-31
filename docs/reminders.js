@@ -46,7 +46,7 @@
       try{
         const {app,initData}=identity();
         if(action==='save')await writeAccess(app);
-        const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',body:JSON.stringify({initData,action,...(action==='save'?{schedule:chosen}:{})})});
+        const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',cache:'no-store',redirect:'error',referrerPolicy:'no-referrer',body:JSON.stringify({initData,action,...(action==='save'?{schedule:chosen}:{})})});
         const result=await response.json();
         if(!response.ok||result?.ok!==true)throw Error('Reminder service could not complete the request. Reopen Kid in Telegram and try again.');
         if(result.schedule!==null&&!valid(result.schedule))throw Error('Reminder service returned an unexpected response. Try again.');
