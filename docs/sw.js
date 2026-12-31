@@ -3,8 +3,8 @@
  * URL query/hash values (including Telegram launch data) are never cache keys. */
 const SCOPE=new URL(self.registration.scope);
 const PREFIX='kid-study:'+encodeURIComponent(SCOPE.pathname)+':';
-const CACHE=PREFIX+'pilot-13';
-const FILES=['./','./index.html','./styles.css','./app.js','./storage.js','./telegram.js','./questions.json','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png'];
+const CACHE=PREFIX+'pilot-14';
+const FILES=['./','./index.html','./styles.css','./app.js','./storage.js','./telegram.js','./reminders.js','./questions.json','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png'];
 const OWN=new Set(FILES.map(file=>new URL(file,SCOPE).href));
 const SHELL=new URL('./index.html',SCOPE).href;
 function canonical(input){
