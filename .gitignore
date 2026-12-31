@@ -19,3 +19,4 @@ secrets.local.*
 study-backup*.json
 kid-backup*.json
 dag-backup*.json
+*-study-backup*.json
