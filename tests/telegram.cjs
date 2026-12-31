@@ -163,8 +163,17 @@ async function harness({hash='',search='',sdk=null,proxy=false}={}){
     assert.equal(safeHarness.run('screen'),'reminders');
     assert(safeHarness.elements.main.innerHTML.includes('Allow access and check settings'));
     assert.equal(safe.calls.profileReads,0);
-    safe.back();assert.equal(safeHarness.run('screen'),'home');
+    safe.back();assert.equal(safeHarness.run('screen'),'settings');safe.back();assert.equal(safeHarness.run('screen'),'home');
     failure.click('reminders');assert(failure.elements.main.innerHTML.includes('Telegram is not ready'));
+  });
+  check('redesigned study navigation opens real settings, progress, and subject routes',()=>{
+    safeHarness.click('home');assert(safeHarness.elements.main.innerHTML.includes('aria-label="Main navigation"'));
+    assert(safeHarness.elements.main.innerHTML.includes('Continue studying'));
+    safeHarness.click('settings');assert(safeHarness.elements.main.innerHTML.includes('Study reminders'));assert(safeHarness.elements.main.innerHTML.includes('Export backup'));
+    safeHarness.click('progress');assert(safeHarness.elements.main.innerHTML.includes('Progress by subject'));
+    safeHarness.click('home');safeHarness.click('subject','Fundamentals & Marketing');assert.equal(safeHarness.run('screen'),'courses');
+    safeHarness.click('home');safeHarness.click('continue');assert.equal(safeHarness.run('screen'),'quiz');
+    assert(!safeHarness.elements.main.innerHTML.includes('aria-label="Main navigation"'));
   });
   console.log('\n'+groups+' Telegram adapter test groups passed.');
 })().catch(err=>{console.error(err);process.exit(1);});

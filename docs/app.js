@@ -58,10 +58,29 @@ function migrateSchedule(){
 }
 function dueIds(now=Date.now()){return Object.keys(state.schedule).filter(id=>byId.has(id)&&state.attempts[id]&&state.schedule[id].dueAt<=now).sort((a,b)=>state.schedule[a].dueAt-state.schedule[b].dueAt||a.localeCompare(b));}
 const record=(id,selected,uncertain=false,now=Date.now())=>{const q=byId.get(id);if(!q||!Number.isInteger(selected)||selected<0||selected>3)return;const isCorrect=selected===q.correct;let a=state.attempts[id]||{count:0,correctCount:0,firstCorrect:isCorrect};a.count++;a.correctCount+=isCorrect?1:0;a.lastCorrect=isCorrect;a.lastSelected=selected;state.attempts[id]=a;updateSchedule(id,isCorrect,uncertain,now);};
+const READING_SIZE_KEY='kid-reading-size-v1';
+const READING_SIZES=[50,60,70,80,90,100,110,120,130,140,150];
+let readingSize=100,readingSizeSaved=true;
+try{const stored=Number(localStorage.getItem(READING_SIZE_KEY));if(READING_SIZES.includes(stored))readingSize=stored;}catch(_){readingSizeSaved=false;}
+function applyReadingSize(){document.documentElement?.setAttribute?.('data-reading-size',String(readingSize));}
+applyReadingSize();
+function readingControls(){
+ return `<div id="reading-controls" class="reading-controls" role="group" aria-label="App font size">${btn('A−','reading-smaller','','secondary',`aria-label="Decrease app font size" ${readingSize===50?'disabled':''}`)}<span class="reading-value" role="status" aria-live="polite">${readingSize}%</span>${btn('A+','reading-larger','','secondary',`aria-label="Increase app font size" ${readingSize===150?'disabled':''}`)}${btn('Reset','reading-reset','','quiet','aria-label="Reset app font size to 100 percent"')}${readingSizeSaved?'':'<small class="reading-unsaved" role="status">Size could not be saved on this device.</small>'}</div>`;
+}
+function adjustReading(delta){
+ if(screen!=='settings')return;
+ const i=READING_SIZES.indexOf(readingSize);
+ readingSize=delta===0?100:READING_SIZES[Math.max(0,Math.min(READING_SIZES.length-1,i+delta))];
+ try{localStorage.setItem(READING_SIZE_KEY,String(readingSize));readingSizeSaved=true;}catch(_){readingSizeSaved=false;}
+ preserveScroll(render);
+ const action=delta===0?'reading-reset':delta>0?'reading-larger':'reading-smaller';
+ const control=document.querySelector(`button[data-action="${action}"]`);
+ (control?.disabled?document.querySelector('button[data-action="reading-reset"]'):control)?.focus({preventScroll:true});
+}
 const telegramContext=()=>window.KidTelegram?.isTelegram()===true;
 const remindersController=window.KidReminders?.create();
 const storageNote=()=>telegramContext()?'Progress is stored locally in this Telegram webview and may be separate from your regular browser.':'Progress is stored on this device/browser.';
-const renderFooter=()=>{footer.innerHTML=`<p><strong>Kid · Study prototype</strong> · ${storageNote()}</p>${storageRecoveryMessage&&storageRecoveryMessage!==storageMessage?`<p class="notice" role="status">${esc(storageRecoveryMessage)}</p>`:''}${storageMessage||!storageOK?`<p class="error" role="status">${esc(storageMessage||'Browser storage is unavailable. Progress may be lost when you leave.')}${storageConflict?' Unsaved work in this tab may be lost on reload. Export a backup from My progress before reloading if needed.':''}</p>${storageConflict?btn('Reload latest progress','reload-storage','','secondary wide'):''}`:''}<p>Original practice questions, not official past exam papers. ${btn('About this bank','about','','quiet','style="min-height:44px;padding:0 3px;font-size:.79rem;text-decoration:underline"')}</p>`;};
+const renderFooter=()=>{footer.innerHTML=`<p><strong>Kid</strong> · ${storageNote()}</p>${storageRecoveryMessage&&storageRecoveryMessage!==storageMessage?`<p class="notice" role="status">${esc(storageRecoveryMessage)}</p>`:''}${storageMessage||!storageOK?`<p class="error" role="status">${esc(storageMessage||'Browser storage is unavailable. Progress may be lost when you leave.')}${storageConflict?' Unsaved work in this tab may be lost on reload. Export a backup from My progress before reloading if needed.':''}</p>${storageConflict?btn('Reload latest progress','reload-storage','','secondary wide'):''}`:''}<p>${bank.length} original practice questions, not official exam papers. ${['home','progress','settings','about','reminders'].includes(screen)?'':btn('About Kid','about','','quiet','style="min-height:44px;padding:0 3px;font-size:.79rem;text-decoration:underline"')}</p>`;};
 const preserveScroll=fn=>{const y=window.scrollY;fn();window.scrollTo(0,y);};
 function show(next,focus=true){screen=next;render();if(focus){window.scrollTo({top:0,behavior:'instant'});main.focus({preventScroll:true});}}
 // In-app confirmation: actions only run after the learner explicitly accepts.
@@ -211,19 +230,24 @@ function timerUpdate(){
 }
 function pageTitle(title,sub,back='home'){return `<div class="page-title">${btn('Back',''+back,'','back')}<h1>${title}</h1><p>${sub}</p></div>`;}
 function statsCards(){const s=stats();return `<div class="stats"><div class="stat"><strong>${s.attempted}/${bank.length}</strong><span>Questions tried</span></div><div class="stat"><strong>${s.attempted?percent(s.firstCorrect,s.attempted)+'%':'—'}</strong><span>First-attempt accuracy</span></div><div class="stat"><strong>${s.wrong}</strong><span>Mistakes to review</span></div></div>`;}
-function action(icon,title,detail,action,value='',count=''){return `<button class="action-card" ${attrs(action,value)}><span class="action-icon" aria-hidden="true">${icon}</span><span class="action-copy"><strong>${title}</strong><span>${detail}</span></span>${count!==''?`<span class="action-count">${count}</span>`:''}</button>`;}
+function action(icon,title,detail,action,value='',count=''){return `<button class="action-card" ${attrs(action,value)}><span class="action-icon" aria-hidden="true">${icon}</span><span class="action-copy"><strong>${title}</strong>${detail?`<span>${detail}</span>`:''}</span>${count!==''?`<span class="action-count">${count}</span>`:''}</button>`;}
 function dueCard(){
   const count=dueIds().length;
   return `<section class="card due-card"><div><h2>Due review · ${count}</h2><p>${count?'Revisit your oldest due questions before learning more.':'No questions due now. Try new questions or keep studying.'}</p></div><div class="due-actions">${count?btn('Start '+Math.min(10,count)+' due questions','start-due','10','primary'):btn('Custom practice','custom-open','','secondary')}${count>10?btn('Start '+Math.min(20,count)+' due questions','start-due','20','secondary'):''}</div><p class="notice">Simple review schedule, not an adaptive model or a guarantee of exam success.</p></section>`;
 }
 function home(){
   const s=state.session;
-  const continuation=active()? `<p>${esc(s.label)} · ${modeName(s)} · Question ${s.index+1} of ${s.ids.length}</p>${btn('Continue studying','continue','','primary wide')}`:`<p>Choose to learn with feedback after each question or take a test with feedback at the end.</p>${btn('Start mixed practice','start-mixed','','primary wide')}`;
-  return `<div class="page"><section class="hero"><p class="label">Your learning companion</p><h1>Small steps.<br>Big confidence.</h1>${continuation}</section><section aria-label="Your progress"><div class="section-heading"><h2>Your progress</h2><p>On this device</p></div>${statsCards()}</section>${dueCard()}<section><div class="section-heading"><h2>Study your way</h2></div><div class="actions">${action('▤','Practice by subject','Choose from five themes','subjects')}${action('☷','Custom practice','Choose your topics and questions','custom-open')}${action('◷',fullMockReady()?'Mock exams':'Short mock exam',fullMockReady()?'20 or 100 questions · timed':'20 questions · 30 minutes','mock-intro')}${action('↻','Review mistakes','Learn from what you missed','review','wrong',stats().wrong)}${action('☆','Saved questions','Revisit tricky concepts','review','saved',stats().saved)}${action('◷','Study reminders','Optional Telegram messages','reminders')}</div></section><div class="notice">${bank.length} original practice questions across 16 BA Management courses.</div></div>`;
+  const continuation=active()?`<section class="focus-card"><div class="focus-copy"><span class="label">Continue studying</span><h2>${esc(s.label)}</h2><p>${modeName(s)} · Question ${s.index+1} of ${s.ids.length}</p></div><div class="progress-track" role="progressbar" aria-label="Question position" aria-valuemin="0" aria-valuemax="${s.ids.length}" aria-valuenow="${s.index+1}"><span style="width:${percent(s.index+1,s.ids.length)}%"></span></div>${btn('Continue <span aria-hidden="true">→</span>','continue','','primary wide')}</section>`:`<section class="focus-card"><h1>Ready to study?</h1>${btn('Start mixed practice <span aria-hidden="true">→</span>','start-mixed','','primary wide')}</section>`;
+  return `<div class="page study-home">${continuation}<section><div class="section-heading"><h2>Subjects</h2></div><div class="subj subject-list">${subjectCards(true)}</div></section><section><div class="section-heading"><h2>Practice & review</h2></div><div class="actions">${action('☷','Custom practice','','custom-open')}${action('◷',fullMockReady()?'Mock exams':'Short mock exam',fullMockReady()?'20 or 100 questions · timed':'20 questions · 30 minutes','mock-intro')}${action('↻','Review mistakes','','review','wrong',stats().wrong)}${action('☆','Saved questions','','review','saved',stats().saved)}</div></section>${dueIds().length?dueCard():''}</div>`;
+}
+function settings(){return `<div class="page">${pageTitle('Settings','Manage your study tools and local data.')}<section class="card reading-settings"><h2>Font size</h2><p>Applies to the whole app. Choose a size that is comfortable to read.</p>${readingControls()}</section><section class="actions">${action('◷','Study reminders','Optional Telegram messages','reminders')}${action('ⓘ','About Kid','Question bank, privacy and references','about')}</section>${backupCard()}</div>`;}
+function bottomNav(){const tab=screen==='progress'?'progress':['settings','reminders','about'].includes(screen)?'settings':'home';
+  const items=[['home','Study','<path d="M3 5c4-2 6-1 9 1v15c-3-2-5-3-9-1zM21 5c-4-2-6-1-9 1v15c3-2 5-3 9-1z"/>'],['progress','Progress','<path d="M5 19v-6M12 19V8M19 19V4"/>'],['settings','Settings','<circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/>']];
+  return `<nav class="bottom-nav" aria-label="Main navigation">${items.map(([id,label,icon])=>btn(`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${icon}</svg><span>${label}</span>`,id,'','nav-tab',tab===id?'aria-current="page"':'')).join('')}</nav>`;
 }
 function reminders(){
   const r=remindersController?.status();
-  const title=pageTitle('Study reminders','Choose when Kid should send you a study reminder in Telegram.');
+  const title=pageTitle('Study reminders','Choose when Kid should send you a study reminder in Telegram.','settings');
   const privacy='<p>Reminders are optional. With your permission, Kid sends your signed Telegram session to the reminder service to verify your account. The server stores your Telegram chat ID and chosen schedule only; study answers and progress stay on this device. Turning reminders off deletes the stored reminder data.</p>';
   if(!telegramContext())return `<div class="page">${title}<section class="card custom-form">${privacy}<p>Reminders work through Telegram messages, not browser notifications.</p><a class="primary wide" href="https://t.me/KidExamBot" target="_blank" rel="noopener noreferrer">Open @KidExamBot</a></section></div>`;
   if(!r||!window.KidReminders.available())return `<div class="page">${title}<section class="card custom-form">${privacy}<p role="status">Telegram is not ready for reminders. Close and reopen Kid using @KidExamBot, or update Telegram.</p>${btn('Try again','reminders','','secondary wide')}</section></div>`;
@@ -248,8 +272,8 @@ async function reminderAction(action){
   render();await work;
   if(screen==='reminders')render();
 }
-function subjectCards(){return THEMES.map((t,i)=>{const qs=bank.filter(q=>q.theme===t);const tried=qs.filter(q=>state.attempts[q.id]).length;return `<button class="subject-card" ${attrs('subject',t)} ${qs.length?'':'disabled'}><span><strong>${esc(t)}</strong><small>${qs.length} practice questions · ${WEIGHTS[i]}% of 2015 blueprint</small></span><span class="action-count">${tried}/${qs.length}</span><span class="small-track" aria-hidden="true"><i style="width:${percent(tried,qs.length)}%"></i></span></button>`;}).join('');}
-function subjects(){return `<div class="page">${pageTitle('Choose a subject','Choose a theme, then choose when you want to see your answers. Your progress is kept as you study.')}<div class="subj">${subjectCards()}</div><div class="notice">Weights follow a 2015 E.C. reference blueprint, not a verified current official exam distribution. Use the latest official guidance from your institution to confirm current exam coverage.</div></div>`;}
+function subjectCards(compact=false){return THEMES.map((t,i)=>{const qs=bank.filter(q=>q.theme===t);const tried=qs.filter(q=>state.attempts[q.id]).length;return `<button class="subject-card" ${attrs('subject',t)} ${qs.length?'':'disabled'}><span><strong>${esc(t)}</strong>${compact?'':`<small>${WEIGHTS[i]}% of 2015 blueprint</small>`}</span><span class="action-count" aria-label="${tried} of ${qs.length} questions tried">${tried}/${qs.length}</span>${!compact||tried?`<span class="small-track" aria-hidden="true"><i style="width:${percent(tried,qs.length)}%"></i></span>`:''}</button>`;}).join('');}
+function subjects(){return `<div class="page">${pageTitle('Choose a subject','Choose a theme, then a course.')}<div class="subj">${subjectCards()}</div><div class="notice">2015 E.C. reference weights. Current official exam distribution is not confirmed.</div></div>`;}
 function courses(){
   const theme=courseTheme,themeQuestions=bank.filter(q=>q.theme===theme),total=themeQuestions.length,seen=themeQuestions.filter(q=>state.attempts[q.id]).length;
   const cs=COURSES.filter(c=>c.theme===theme).map(c=>({c,ids:courseQuestions(c)})).filter(x=>x.ids.length);
@@ -257,17 +281,17 @@ function courses(){
   return `<div class="page">${pageTitle(esc(theme),'Study the entire theme or focus on one course.',courseBack)}
   <button class="action-card" ${attrs('whole-theme',theme)}><span class="action-icon" aria-hidden="true">▤</span><span class="action-copy"><strong>All theme questions</strong><span>${label(total)} across all courses · ${seen} tried</span></span><span class="action-count">${total}</span></button>
   <section><div class="section-heading"><h2>Choose a course</h2><p>${cs.length} available</p></div><div class="subj">${cs.map(({c,ids})=>{const tried=ids.filter(id=>state.attempts[id]).length;return `<button class="subject-card" ${attrs('course',c.name)}><span><strong>${esc(c.name)}</strong><small>${label(ids.length)} · ${tried} tried</small></span><span class="action-count">${tried}/${ids.length}</span><span class="small-track" aria-hidden="true"><i style="width:${percent(tried,ids.length)}%"></i></span></button>`;}).join('')}</div></section>
-  <div class="notice">The question bank is for practice, not an official examination paper.</div></div>`;
+  <div class="notice">Original practice questions, not official exam papers.</div></div>`;
 }
 function modePicker(){
   const mixed=modeSet==='mixed',total=modeIds().length,n=mixed?Math.min(20,total):total;
   const title=mixed?'Mixed practice':esc(modeSet),setLabel=mixed?'Mixed themes':THEMES.includes(modeSet)?'All questions in this theme':'All questions in this course';
-  return `<div class="page">${pageTitle(title,'Choose when you want to see your answers.',modeBack)}
-  <div class="mode-set"><span class="chip">${n} question${n===1?'':'s'} · ${setLabel}</span><p>Both modes are untimed. Your progress is saved on this device.</p></div>
+  return `<div class="page">${pageTitle(title,'Choose how to study.',modeBack)}
+  <div class="mode-set"><span class="chip">${n} question${n===1?'':'s'} · ${setLabel}</span><p>Both modes are untimed.</p></div>
   <section class="mode-choices" aria-label="Choose study mode">
-    <button class="mode-card" ${attrs('begin-mode','practice')}><span class="mode-card-top"><span class="action-icon" aria-hidden="true">✓</span><span class="mode-pill">After each question</span></span><strong>Learn mode</strong><span class="mode-desc">Check each answer as you go. See the correct answer and why every other option is wrong immediately.</span><span class="mode-start">Start learning</span></button>
-    <button class="mode-card" ${attrs('begin-mode','test')}><span class="mode-card-top"><span class="action-icon test-symbol" aria-hidden="true">▤</span><span class="mode-pill">After all questions</span></span><strong>Test mode</strong><span class="mode-desc">Answer the full set without seeing corrections. Submit when ready to see your total score and review every answer.</span><span class="mode-start">Start test</span></button>
-  </section><div class="notice">You can skip, revisit and change answers during Test mode. Explanations stay hidden until you submit. A timed mock exam is available separately.</div></div>`;
+    <button class="mode-card" ${attrs('begin-mode','practice')}><span class="mode-card-top"><span class="action-icon" aria-hidden="true">✓</span><span class="mode-pill">After each question</span></span><strong>Learn mode</strong><span class="mode-desc">Check answers as you go, with explanations for every choice.</span><span class="mode-start">Start learning</span></button>
+    <button class="mode-card" ${attrs('begin-mode','test')}><span class="mode-card-top"><span class="action-icon test-symbol" aria-hidden="true">▤</span><span class="mode-pill">After all questions</span></span><strong>Test mode</strong><span class="mode-desc">See your score and explanations after submitting the full set.</span><span class="mode-start">Start test</span></button>
+  </section><div class="notice">In Test mode, skip, revisit or change answers before submitting.</div></div>`;
 }
 function customOption(value,label,selected){return `<option value="${esc(value)}" ${value===selected?'selected':''}>${esc(label)}</option>`;}
 function customField(key,label,items){return `<div class="field"><label for="custom-${key}">${label}</label><select id="custom-${key}" name="${key}" data-custom="${key}">${items.map(([value,text])=>customOption(value,text,state.custom[key])).join('')}</select></div>`;}
@@ -403,15 +427,19 @@ function telegramBack(){
   if(screen==='courses'){show(courseBack);return;}
   if(screen==='custom'){show(customBack);return;}
   if(screen==='result-question'){show('result');return;}
+  if(screen==='reminders'||screen==='about'){show('settings');return;}
   show('home');
 }
-function render(){const views={home,subjects,courses,custom,quiz,'mode-picker':modePicker,'mock-intro':mockIntro,'mock-summary':mockSummary,result,review,'result-question':resultQuestion,progress,about,reminders};main.innerHTML=(views[screen]||home)();renderFooter();window.KidTelegram?.setBack(screen!=='home',telegramBack);}
+function render(){applyReadingSize();const views={home,subjects,courses,custom,quiz,'mode-picker':modePicker,'mock-intro':mockIntro,'mock-summary':mockSummary,result,review,'result-question':resultQuestion,progress,about,reminders,settings};main.innerHTML=(views[screen]||home)()+(['home','progress','settings','about','reminders'].includes(screen)?bottomNav():'');renderFooter();window.KidTelegram?.setBack(screen!=='home',telegramBack);}
 document.addEventListener('click',e=>{
   const b=e.target.closest('button[data-action]');if(!b||b.disabled)return;const action=b.dataset.action,v=b.dataset.value;
   if(action==='confirm-cancel'||action==='confirm-accept'){resolveConfirm(action==='confirm-accept');return;}
   if(pendingConfirm)return;
-  if(['home','subjects','courses','custom','mock-intro','mock-summary','result','progress','about','reminders'].includes(action)){show(action);return;}
+  if(['home','subjects','courses','custom','mock-intro','mock-summary','result','progress','about','reminders','settings'].includes(action)){show(action);return;}
   switch(action){
+    case 'reading-smaller':adjustReading(-1);break;
+    case 'reading-larger':adjustReading(1);break;
+    case 'reading-reset':adjustReading(0);break;
     case 'reminders-get':reminderAction('get');break;
     case 'reminders-save':reminderAction('save');break;
     case 'reminders-delete':askConfirm('Turn off reminders?','Your Telegram reminder schedule and chat ID will be removed from the reminder service. Your study progress will stay on this device.','Turn off',()=>reminderAction('delete'));break;

@@ -15,7 +15,21 @@ class ExpansionTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.raw=(ROOT/'docs/questions.json').read_bytes()
-        cls.approved=json.loads(cls.raw)[:BASE_SIZE]
+        records=json.loads(cls.raw)
+        cls.approved=records[:BASE_SIZE]
+        # Editorial releases preserve the historic base in the auditable before/after log.
+        # Reconstruct that test fixture only after confirming each revised field matches the log.
+        # Never loosen the historical 500-record digest check itself.
+        if ordered_digest(cls.approved)!=BASE_RECORDS_SHA:
+            log=json.loads((ROOT/'research/kid-exam-style-changelog.json').read_text())
+            by_id={q['id']:q for q in records}
+            for change in log['changes']:
+                q=by_id[change['id']]
+                for field,values in change['fields'].items():
+                    assert q[field]==values['after'], (q['id'],field,'editorial log mismatch')
+                    q[field]=values['before']
+            cls.approved=records[:BASE_SIZE]
+        verify_approved_base(cls.approved)
 
     @staticmethod
     def synthetic_batches():
