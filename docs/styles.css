@@ -296,3 +296,47 @@ main,.header-inner,.footer{min-width:0;max-width:min(760px,100%)}
 .reminder-days legend{font-weight:650;margin-bottom:6px}
 .reminder-days label{display:flex;align-items:center;gap:5px;min-height:44px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;cursor:pointer;flex-wrap:wrap;overflow-wrap:anywhere;max-width:100%}
 .reminder-days input{accent-color:var(--primary);width:1.15rem;height:1.15rem;flex:none}
+
+/* Design review: Calm Focus × Modern Exam. Keep the proven responsive
+   mechanics and accessible interactions, refine only visual hierarchy. */
+:root{--bg:#f9f6ef;--paper:#fffdf8;--ink:#182e28;--muted:#52635a;--primary:#075149;--accent:#c6ec70;--line:#d9ded2;--subtle:#f0f1e6;--radius:14px;--shadow:none}
+.header{background:var(--bg);border-bottom:1px solid var(--line)}
+.header-inner{padding-block:8px}
+.brand-mark{background:var(--accent);color:var(--primary);border-radius:11px}
+.brand-mark span{color:var(--primary)}
+.head-progress{background:transparent;border:1px solid var(--line)}
+.focus-card{display:grid;gap:10px;padding:16px;border:1px solid var(--line);background:var(--subtle);border-radius:var(--radius)}
+.focus-card h1{font-size:1.55rem;line-height:1.2}
+.focus-card h2{font-size:1.25rem;line-height:1.35}
+.focus-copy{display:grid;gap:4px}
+.focus-card .label{color:var(--primary);font-size:.76rem}
+.focus-card .primary{justify-content:space-between}
+.progress-track{background:#dfe3d8;height:8px}
+.progress-track span{background:#79a92b}
+.subject-list{gap:0;border-block:1px solid var(--line)}
+.subject-list .subject-card{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;padding:12px 2px;min-height:56px}
+.subject-list .subject-card:last-child{border-bottom:0}
+.subject-list .subject-card .small-track{height:3px}
+.subject-list .subject-card .action-count{font-size:.85rem}
+.subject-list .subject-card strong{font-size:.98rem}
+.action-card{background:var(--paper);box-shadow:none}
+.action-icon{background:var(--accent);color:var(--primary)}
+.card,.mode-card,.question-card{box-shadow:none}
+.question-card{background:transparent;border:0;padding:0;gap:14px}
+.question{font-size:1.22rem;font-weight:730;line-height:1.42}
+.option{background:var(--paper);border:1px solid #b9c5b8;border-radius:12px;min-height:54px}
+.option.selected{background:#edf5d8;border-color:var(--primary);box-shadow:inset 0 0 0 1px var(--primary)}
+.option.selected .letter{background:var(--primary);color:white}
+.option.correct{background:var(--goodbg);border-color:#8fc29d}
+.option.incorrect{background:var(--badbg);border-color:#d7a4a5}
+.letter{background:transparent;border-color:transparent;color:var(--primary);font-size:.96rem}
+.study-head{padding-bottom:12px;border-bottom:1px solid var(--line)}
+.study-meta{font-size:.9rem}
+.actions-bottom .primary{background:var(--primary)}
+.bottom-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:fixed;bottom:0;left:0;right:0;background:var(--paper);border-top:1px solid var(--line);z-index:8;padding:4px max(10px,var(--tg-right,0px)) calc(4px + var(--safe)) max(10px,var(--tg-left,0px));gap:4px}
+.nav-tab{min-width:0;min-height:54px;display:grid;justify-items:center;align-content:center;gap:3px;border:0;padding:4px 6px;font-size:.8rem;line-height:1.25;color:var(--muted);font-weight:650;border-radius:10px;overflow-wrap:anywhere}
+.nav-tab svg{width:22px;height:22px}
+.nav-tab[aria-current=page]{color:var(--primary);background:#edf2db;box-shadow:inset 0 -3px 0 var(--accent)}
+body:has(.bottom-nav) .footer{padding-bottom:calc(88px + var(--safe))}
+@media(max-width:599px){.study-home{gap:18px}.study-home .section-heading{margin-bottom:7px}.focus-card{padding:13px}.question{font-size:1.15rem}.option{min-height:50px;padding:9px 11px}.study-head{gap:7px}.head-progress{display:none}.bottom-nav{padding-inline:max(12px,var(--tg-left,0px)) max(12px,var(--tg-right,0px))}}
+@media(min-width:600px){.bottom-nav{max-width:760px;margin-inline:auto;border-inline:1px solid var(--line);border-radius:12px 12px 0 0}.subject-list{grid-template-columns:minmax(0,1fr)}.subject-list .subject-card:last-child:nth-child(odd){grid-column:auto}}
